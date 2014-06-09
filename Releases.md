@@ -6,35 +6,17 @@ sha256sum output for each tarball is provided below.
 
 ##Release 2014-05-06
 
-[checkpolicy-2.3.tar.gz](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/releases/20140506/checkpolicy-2.3.tar.gz)
+[checkpolicy-2.3.tar.gz](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/releases/20140506/checkpolicy-2.3.tar.gz) 90632d11afecb66997971d4c5c5d70dfb02d3969ec610ee2918ba6df99c8207b
 
-90632d11afecb66997971d4c5c5d70dfb02d3969ec610ee2918ba6df99c8207b
-checkpolicy-2.3.tar.gz
+[libselinux-2.3.tar.gz](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/releases/20140506/libselinux-2.3.tar.gz) 0b1e0b43ecd84a812713d09564019b08e7c205d89072b5cbcd07b052cd8e77b2
 
-[libselinux-2.3.tar.gz](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/releases/20140506/libselinux-2.3.tar.gz)
+[libsemanage-2.3.tar.gz](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/releases/20140506/libsemanage-2.3.tar.gz) 03e09e35e611c286e446bef92b6023ef2623815996f5a53394bb02e49a312e4b
 
-0b1e0b43ecd84a812713d09564019b08e7c205d89072b5cbcd07b052cd8e77b2
-libselinux-2.3.tar.gz
+[libsepol-2.3.tar.gz](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/releases/20140506/libsepol-2.3.tar.gz) cc8d8642c3b7b95d6928d65dcbca2ab0627abc1c05166637851e63c1a6eae68f
 
-[libsemanage-2.3.tar.gz](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/releases/20140506/libsemanage-2.3.tar.gz)
+[policycoreutils-2.3.tar.gz](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/releases/20140506/policycoreutils-2.3.tar.gz) 864cfaee58b5d2f15b140c354e59666e57143293c89f2b2e85bc0d0e4beefcd2
 
-03e09e35e611c286e446bef92b6023ef2623815996f5a53394bb02e49a312e4b
-libsemanage-2.3.tar.gz
-
-[libsepol-2.3.tar.gz](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/releases/20140506/libsepol-2.3.tar.gz)
-
-cc8d8642c3b7b95d6928d65dcbca2ab0627abc1c05166637851e63c1a6eae68f
-libsepol-2.3.tar.gz
-
-[policycoreutils-2.3.tar.gz](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/releases/20140506/policycoreutils-2.3.tar.gz)
-
-864cfaee58b5d2f15b140c354e59666e57143293c89f2b2e85bc0d0e4beefcd2
-policycoreutils-2.3.tar.gz
-
-[sepolgen-1.2.1.tar.gz](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/releases/20140506/sepolgen-1.2.1.tar.gz)
-
-438c246bdc6b3cf1b12116831f4c601aaae6e93decb007dddab212a3c88781b0
-sepolgen-1.2.1.tar.gz
+[sepolgen-1.2.1.tar.gz](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/releases/20140506/sepolgen-1.2.1.tar.gz) 438c246bdc6b3cf1b12116831f4c601aaae6e93decb007dddab212a3c88781b0
 
 ##Release 2013-10-30
 
@@ -74,35 +56,17 @@ Changes in this release include:
     for file name transitions.
 -   All: Man page fixes/updates and Makefile improvements.
 
-[checkpolicy-2.2.tar.gz](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/releases/20131030/checkpolicy-2.2.tar.gz)
+[checkpolicy-2.2.tar.gz](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/releases/20131030/checkpolicy-2.2.tar.gz) 9ff6698f4d4cb59c9c916e348187d533ada4107f90c253ef7304905934e9adf8
 
-9ff6698f4d4cb59c9c916e348187d533ada4107f90c253ef7304905934e9adf8
-checkpolicy-2.2.tar.gz
+[libselinux-2.2.2.tar.gz](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/releases/20131030/libselinux-2.2.2.tar.gz) 30ab363416806da907b86b97f1d31c252473e3200358bb1570f563c8312b5a3e
 
-[libselinux-2.2.2.tar.gz](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/releases/20131030/libselinux-2.2.2.tar.gz)
+[libsemanage-2.2.tar.gz](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/releases/20131030/libsemanage-2.2.tar.gz) 11f60bfa0f1c6063cd9bd99ce0cb4acc9d6d9e9b8d7743d39e847bcd7803bd75
 
-30ab363416806da907b86b97f1d31c252473e3200358bb1570f563c8312b5a3e
-libselinux-2.2.2.tar.gz
+[libsepol-2.2.tar.gz](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/releases/20131030/libsepol-2.2.tar.gz) 77a4b27006295805bdbd7f240038cb32a49be1d60847d413899501702933fc0f
 
-[libsemanage-2.2.tar.gz](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/releases/20131030/libsemanage-2.2.tar.gz)
+[policycoreutils-2.2.5.tar.gz](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/releases/20131030/policycoreutils-2.2.5.tar.gz) bbf850a8c3c2f371f439d6525663eecdd3a737acd594d2f27f8d8f3a07830cc4
 
-11f60bfa0f1c6063cd9bd99ce0cb4acc9d6d9e9b8d7743d39e847bcd7803bd75
-libsemanage-2.2.tar.gz
-
-[libsepol-2.2.tar.gz](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/releases/20131030/libsepol-2.2.tar.gz)
-
-77a4b27006295805bdbd7f240038cb32a49be1d60847d413899501702933fc0f
-libsepol-2.2.tar.gz
-
-[policycoreutils-2.2.5.tar.gz](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/releases/20131030/policycoreutils-2.2.5.tar.gz)
-
-bbf850a8c3c2f371f439d6525663eecdd3a737acd594d2f27f8d8f3a07830cc4
-policycoreutils-2.2.5.tar.gz
-
-[sepolgen-1.2.1.tar.gz](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/releases/20131030/sepolgen-1.2.1.tar.gz)
-
-438c246bdc6b3cf1b12116831f4c601aaae6e93decb007dddab212a3c88781b0
-sepolgen-1.2.1.tar.gz
+[sepolgen-1.2.1.tar.gz](https://raw.githubusercontent.com/wiki/TresysTechnology/setools3/files/releases/20131030/sepolgen-1.2.1.tar.gz) 438c246bdc6b3cf1b12116831f4c601aaae6e93decb007dddab212a3c88781b0
 
 ##Release 2013-04-23
 
