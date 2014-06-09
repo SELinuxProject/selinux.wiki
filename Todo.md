@@ -1,5 +1,3 @@
-#Todo List
-
 ## libselinux Man pages
 
 ``` {.wiki}
