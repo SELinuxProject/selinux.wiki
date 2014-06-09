@@ -1,6 +1,6 @@
-* [[Contributing]]
 * [[Home]]
+* [[Contributing]]
 * [[Releases]]
 * [[Todo]]
-* [[Tools]]
 * [[Userspace Packages]]
+* [[Tools]]
