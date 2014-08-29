@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Contributing]]
 * [[Releases]]
-* [[Todo]]
+* [[Userspace Todo]]
 * [[Userspace Packages]]
+* [[Kernel Todo]]
 * [[Tools]]
