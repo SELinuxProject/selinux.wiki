@@ -318,7 +318,7 @@ Note: the 1.0 stable branch will no longer have releases.
 
 [sepolgen-1.0.16](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20090403/devel/sepolgen-1.0.16.tar.gz)
 
-Release 2008-09-09 {#Release2008-09-09}
+Release 2008-09-09
 ------------------
 
 This is primarily a bug fix release. New features included are:
