@@ -30,11 +30,11 @@ At the moment most of the work items have been taken from an older SELinux todo 
 * Investigate SELinux security policy for cgroups
  * https://en.wikipedia.org/wiki/Cgroups
 
-##Resolved ?
+##Resolved (???) Items
 * Fix error propagation for policydb_read to reflect actual errors rather than the default of -EINVAL.
 * Kernel memory leak detector flags SELinux on policy reload. This may be due to {new,old}policydb being on the stack and memcpy'd into the data section policydb (aka probably false positive).
 
-##Carryover Items from the Old Todo List
+##Carryover Items from the Old List
 * Reduce SELinux memory footprint, both static and dynamic.
 
 > PM: We all agree this is important, but too generic for a todo item.
