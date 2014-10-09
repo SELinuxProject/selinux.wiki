@@ -37,7 +37,7 @@ At the moment most of the work items have been taken from an older SELinux todo 
 ##Carryover Items from the Old Todo List
 * Reduce SELinux memory footprint, both static and dynamic.
 
-> PM: We all agree this is important, but too generic for a todo item
+> PM: We all agree this is important, but too generic for a todo item.
 
 * Audit hooks to ensure that we don't have any more cases where DAC can be weakened.
 * Fix the performance issue apparently related to syscall audit which Linus keeps whining about.
@@ -45,11 +45,11 @@ At the moment most of the work items have been taken from an older SELinux todo 
 * UBIFS support.
 * Add LTP tests for recent kernel changes.
 
-> PM: A good item, but needs to be more specific
+> PM: A good item, but needs to be more specific.
 
 * Reduce size of critical sections and use of GFP_ATOMIC.
 
-> PM: A good item, but needs to be more specific
+> PM: A good item, but needs to be more specific.
 
 * Add a 'map' check on mmap and mprotect so that we can distinguish memory mapped access (since it has different implications for revocation).
 
