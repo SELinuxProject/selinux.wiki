@@ -23,6 +23,12 @@ At the moment most of the work items have been taken from an older SELinux todo 
 * Improve the scripts/selinux/mdp script to generate a more useful and flexible minimal policy
 * Distinguish access(2) from open(2) auditing
  * https://bugzilla.redhat.com/show_bug.cgi?id=495211
+* Develop a mechanism to automatically detect new syscalls in RC kernels and determine SELinux coverage
+* APIs for getting and setting security contexts of sockets and IPC objects
+* Ensure that socket context is kept consistent on socket inode and sock structures
+* Increased granularity for Generic Netlink access controls
+* Investigate SELinux security policy for cgroups
+ * https://en.wikipedia.org/wiki/Cgroups
 
 ##Resolved ?
 * Fix error propagation for policydb_read to reflect actual errors rather than the default of -EINVAL.
@@ -45,21 +51,58 @@ At the moment most of the work items have been taken from an older SELinux todo 
 
 > PM: A good item, but needs to be more specific
 
-* Investigate security policy for cgroups.
 * Add a 'map' check on mmap and mprotect so that we can distinguish memory mapped access (since it has different implications for revocation).
+
+> PM: More detail/clarification please.
+
 * Add support for CRFS (Coherent Remote File System). (?)
-* Automate checking for new syscalls in kernels (-mm, -rc etc).
+
+> PM: Doesn't appear to be maintained anymore?
+
 * Fine-grained labeling for USBFS and other pseudo filesystems of interest.
+
+> PM: Let's try to identify specific filesystems that we care about first, although a general solution that would work across a variety of pseudo-filesystems would be ideal.
+
 * Revoke memory-mapped file access upon policy change or setxattr.
+
+> PM: How feasible is this?
+
 * Real device labeling and access control (i.e. bind a label to a device in the kernel irrespective of what device node is used to access it so that a process that can create any device nodes at all can't effectively bypass all device access controls just by creating an arbitrary node to any device in a type accessible to it).
-* Full APIs for getting and setting security contexts of sockets and IPC objects. Ensure that socket context is kept consistent on socket inode and sock structures when changed.
+
+> PM: Labeling a device seems like it might not be too bad, implementing reasonable access controls seems like  it might be a nightmare depending on your security goals.  What exactly would we want to control?  Just device creation/management?
+
 * Polyinstantiated ports based on security label.
-* Increased granularity for Generic Netlink.
+
+> PM: Not feasible as long as the network maintainers remains hostile to LSMs/SELinux.
+
 * CIFS support for single-context clients (also has xattrs & Karl says it's better than NFS).
+
+> PM: The single-context client seems a lot like a "context=" mount, is this worth pursuing?
+
 * Crypto policy for domains & object handling.
+
+> PM: We need more detail on this item.
+
 * Expand LTP as a full regression testuite for every permission & class.
+
+> PM: Perhaps we are better suited expanding the SELinux testsuite.
+
 * Update performance testing & profiling, try to characterize SELinux performance overhead and identify performance hotspots for improvement.
+
+> PM: It would be nice if we could document or script some sort of relatively simple performance measurement as a first step towards regular performance testing.
+
 * Better controls for posix message queues. (?)
+
+> PM: Clarification please.
+
 * Move *mem permissions to a new memprotect class. May require a bump in the policy version.
-* Better support for FS whose labelling behaviour is not specified in policy. If nothing from policy just test for xattr support and use it if it is there (in progress at RH, patch reverted due to fuse deadlocks). 
+
+> PM: What is the motivation behind this?  What problems does this help us solve?
+
+* Better support for FS whose labelling behaviour is not specified in policy. If nothing from policy just test for xattr support and use it if it is there (in progress at RH, patch reverted due to fuse deadlocks).
+
+> PM: Is this inherently not possible or just something that is problematic with FUSE?  If the latter, why can't we simply blacklist FUSE?
+
 * Better validation of classes/perms on policy reload. Warn if any permissions are defined in a kernel class in the policy that are not defined in the kernel's classmap.
+
+> PM: Is this still a problem?  I haven't checked lately.
