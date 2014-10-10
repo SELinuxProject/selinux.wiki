@@ -54,6 +54,8 @@ At the moment most of the work items have been taken from an older SELinux todo 
 
 > PM: How feasible is this?
 
+> SDS:  revoke(2) seems to be an ever-recurring topic on lkml.  However, even with a revoke(2) implementation on regular files, it isn't quite what we want, as it would revoke all open references to the file, whereas ideally we'd like it to revalidate all open references to the file under the new policy or file security context and only revoke the ones which no longer are allowed by policy.  However, for cross-domain solutions / assured pipelines without data copying, a simple revoke(2) would be better than nothing; the program would know that it needed to close and re-open its references to the file upon calling revoke(2) and any other process that is trying to access the file would correctly be deprived of its access.
+
 * Real device labeling and access control (i.e. bind a label to a device in the kernel irrespective of what device node is used to access it so that a process that can create any device nodes at all can't effectively bypass all device access controls just by creating an arbitrary node to any device in a type accessible to it).
 
 > PM: Labeling a device seems like it might not be too bad, implementing reasonable access controls seems like  it might be a nightmare depending on your security goals.  What exactly would we want to control?  Just device creation/management?
