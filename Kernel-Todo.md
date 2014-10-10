@@ -80,10 +80,6 @@ At the moment most of the work items have been taken from an older SELinux todo 
 
 > PM: It would be nice if we could document or script some sort of relatively simple performance measurement as a first step towards regular performance testing.
 
-* Better controls for posix message queues. (?)
-
-> PM: Clarification please.
-
 * Move *mem permissions to a new memprotect class. May require a bump in the policy version.
 
 > PM: What is the motivation behind this?  What problems does this help us solve?
