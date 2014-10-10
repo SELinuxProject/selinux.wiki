@@ -92,3 +92,5 @@ At the moment most of the work items have been taken from an older SELinux todo 
 * Better validation of classes/perms on policy reload. Warn if any permissions are defined in a kernel class in the policy that are not defined in the kernel's classmap.
 
 > PM: Is this still a problem?  I haven't checked lately.
+
+> SDS:  We warn on classes/perms defined in the kernel classmap that are not defined in the policy being loaded (and handle them in accordance with handle_unknown=allow|deny|reject).  But we don't do the reverse.  So you can silently load a policy that defines and uses some new kernel class or permission and there won't be any indication that the kernel doesn't know about it.  OTOH, we rarely will want to fail in that scenario as it is common for policy to pick up new classes/perms before they show up in the currently used kernel.
