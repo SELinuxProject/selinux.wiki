@@ -65,6 +65,8 @@ At the moment most of the work items have been taken from an older SELinux todo 
 
 > PM: The single-context client seems a lot like a "context=" mount, is this worth pursuing?
 
+> SDS:  Was this for supporting storage of SELinux contexts on a CIFS server and exposing it to clients, while treating all processes on the client as having a single security context?  Dunno.  Labeled NFS is now in mainline, so maybe this is OBE?
+
 * Crypto policy for domains & object handling.
 
 > PM: We need more detail on this item.
@@ -79,9 +81,13 @@ At the moment most of the work items have been taken from an older SELinux todo 
 
 > PM: What is the motivation behind this?  What problems does this help us solve?
 
+> SDS:  Maybe to make it easier to see in policy what is being allowed relative to memory permissions?  And to free up some space in the process access vector?  Not sure.  Probably can drop.
+
 * Better support for FS whose labelling behaviour is not specified in policy. If nothing from policy just test for xattr support and use it if it is there (in progress at RH, patch reverted due to fuse deadlocks).
 
 > PM: Is this inherently not possible or just something that is problematic with FUSE?  If the latter, why can't we simply blacklist FUSE?
+
+> SDS:  FUSE is used widely in distributions (and Android), and the current lack of support for passing through file security contexts prevents granular control of files backed via FUSE filesystems.  Also, the fact that the kernel fuse implementation does not convey the process security context to the FUSE userspace daemon makes it impossible to implement any SELinux userspace access controls in the FUSE userspace daemon based on calling process, an issue in e.g. the Android sdcard daemon.
 
 * Better validation of classes/perms on policy reload. Warn if any permissions are defined in a kernel class in the policy that are not defined in the kernel's classmap.
 
