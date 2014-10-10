@@ -43,6 +43,7 @@ At the moment most of the work items have been taken from an older SELinux todo 
 * Add a 'map' check on mmap and mprotect so that we can distinguish memory mapped access (since it has different implications for revocation).
 
 > PM: More detail/clarification please.
+> SDS: When a file is read or written via syscalls ala read(2)/write(2), we revalidate access on each operation via selinux_file_permission() and therefore can revoke access if the process context, the file context, or the policy changes in such a manner that access is no longer allowed.  When a file is memory mapped via mmap(2) and then subsequently read or written directly via memory access, we presently have no way to revalidate or revoke access.  The notion of a map permission check on mmap(2) is to permit policy to prohibit memory mapping of specific files for which we need to ensure that every access is revalidated.  I think this is only needed on mmap itself when first mapping a file, not on mprotect, contrary to the current todo item description.
 
 * Add support for CRFS (Coherent Remote File System). (?)
 
