@@ -34,7 +34,8 @@ At the moment most of the work items have been taken from an older SELinux todo 
 > PM: We all agree this is important, but too generic for a todo item.
 
 * Fix signal inheritance controls (possibly drop some or all, or only enforce in policy for certain domains).
-* UBIFS support.
+
+* Ensure that all filesystems of interest that support security.* xattrs also call security_inode_init_security() to initialize newly allocated inodes with security labels.  Otherwise, newly created files will not be assigned a security context automatically.  Same should be true of POSIX ACLs.
 
 * Reduce size of critical sections and use of GFP_ATOMIC.
 
