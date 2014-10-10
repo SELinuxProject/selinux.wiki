@@ -8,6 +8,7 @@ At the moment most of the work items have been taken from an older SELinux todo 
 ##New Items
 * Enable btrfs to support per-subvolume context= mounts.  This blocks using btrfs as the backend storage for Docker when SELinux is enabled.  Suggested technical approach:  Extend btrfs to accept a subvol_context= mount option when subvol= is used, hang that context value off of the subvolume root, and then return that value if set from btrfs_getxattr() to SELinux.  Then SELinux will see all files within that subvolume as having that context, and each subvolume can have its own value assigned.  Needs to be handled within btrfs because only btrfs knows about subvolumes; they are not exposed to the vfs or SELinux.
 * Enable overlayfs and/or union mounts to support context= mounts.  This blocks using overlayfs or union mounts as the backend storage for Docker when SELinux is enabled.  Not entirely clear here on exactly what this looks like or requires myself.
+* Extend SELinux to support distinctions among more (all?) socket (domain,type,protocol) triples by defining new socket security classes in policy and updating the kernel logic to map them correctly. In the kernel, add the classes to security/selinux/include/classmap.h and update security/selinux/hooks.c:socket_type_to_security_class() to map the socket domain to its class. In the policy, add the classes to security_classes and access_vectors and add allow rules as appropriate.  Otherwise, many sockets get mapped to the generic socket class and are indistinguishable in policy.  Example: bluetooth sockets.
 * Labeling and access controls for namespace operations
 * Support for RFC5570, aka CALIPSO
  * http://tools.ietf.org/html/rfc5570
@@ -29,7 +30,6 @@ At the moment most of the work items have been taken from an older SELinux todo 
 * Increased granularity for Generic Netlink access controls
 * Investigate SELinux security policy for cgroups
  * https://en.wikipedia.org/wiki/Cgroups
-* Extend SELinux to support distinctions among more (all?) address families by defining new socket security classes in policy and updating the kernel logic to map them correctly. In the kernel, add the classes to security/selinux/include/classmap.h and update security/selinux/hooks.c:socket_type_to_security_class() to map the socket domain to its class. In the policy, add the classes to security_classes and access_vectors and add allow rules as appropriate.  Otherwise, many sockets get mapped to the generic socket class and are indistinguishable in policy.  Example: bluetooth sockets.
 
 ##Carryover Items from the Old List
 * Reduce SELinux memory footprint, both static and dynamic.
