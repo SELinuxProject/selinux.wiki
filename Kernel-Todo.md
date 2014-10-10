@@ -29,6 +29,7 @@ At the moment most of the work items have been taken from an older SELinux todo 
 * Increased granularity for Generic Netlink access controls
 * Investigate SELinux security policy for cgroups
  * https://en.wikipedia.org/wiki/Cgroups
+* Extend SELinux to support distinctions among more (all?) address families by defining new socket security classes in policy and updating the kernel logic to map them correctly. In the kernel, add the classes to security/selinux/include/classmap.h and update security/selinux/hooks.c:socket_type_to_security_class() to map the socket domain to its class. In the policy, add the classes to security_classes and access_vectors and add allow rules as appropriate.  Otherwise, many sockets get mapped to the generic socket class and are indistinguishable in policy.  Example: bluetooth sockets.
 
 ##Carryover Items from the Old List
 * Reduce SELinux memory footprint, both static and dynamic.
