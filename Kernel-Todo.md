@@ -33,7 +33,6 @@ At the moment most of the work items have been taken from an older SELinux todo 
 
 > PM: We all agree this is important, but too generic for a todo item.
 
-* Audit hooks to ensure that we don't have any more cases where DAC can be weakened.
 * Fix the performance issue apparently related to syscall audit which Linus keeps whining about.
 * Fix signal inheritance controls (possibly drop some or all, or only enforce in policy for certain domains).
 * UBIFS support.
