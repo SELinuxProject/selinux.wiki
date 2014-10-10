@@ -42,14 +42,6 @@ At the moment most of the work items have been taken from an older SELinux todo 
 
 * Add a 'map' check on mmap so that we can distinguish memory mapped access (since it has different implications for revocation)  When a file is opened and then read or written via syscalls like read(2)/write(2), we revalidate access on each read/write operation via selinux_file_permission() and therefore can revoke access if the process context, the file context, or the policy changes in such a manner that access is no longer allowed.  When a file is opened and then memory mapped via mmap(2) and then subsequently read or written directly in memory, we presently have no way to revalidate or revoke access.  The purpose of a separate map permission check on mmap(2) is to permit policy to prohibit memory mapping of specific files for which we need to ensure that every access is revalidated, particularly useful for scenarios where we expect the file to be relabeled at runtime in order to reflect state changes (e.g. cross-domain solution, assured pipeline without data copying).
 
-* Add support for CRFS (Coherent Remote File System). (?)
-
-> PM: Doesn't appear to be maintained anymore?
-
-* Fine-grained labeling for USBFS and other pseudo filesystems of interest.
-
-> PM: Let's try to identify specific filesystems that we care about first, although a general solution that would work across a variety of pseudo-filesystems would be ideal.
-
 * Revoke memory-mapped file access upon policy change or setxattr.
 
 > PM: How feasible is this?
