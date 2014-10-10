@@ -35,9 +35,6 @@ At the moment most of the work items have been taken from an older SELinux todo 
 
 * Fix signal inheritance controls (possibly drop some or all, or only enforce in policy for certain domains).
 * UBIFS support.
-* Add LTP tests for recent kernel changes.
-
-> PM: A good item, but needs to be more specific.
 
 * Reduce size of critical sections and use of GFP_ATOMIC.
 
@@ -75,9 +72,7 @@ At the moment most of the work items have been taken from an older SELinux todo 
 
 > PM: We need more detail on this item.
 
-* Expand LTP as a full regression testuite for every permission & class.
-
-> PM: Perhaps we are better suited expanding the SELinux testsuite.
+* Expand selinux-testsuite as a full regression testuite for every permission & class.
 
 * Update performance testing & profiling, try to characterize SELinux performance overhead and identify performance hotspots for improvement.
 
