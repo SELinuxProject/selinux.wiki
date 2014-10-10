@@ -21,8 +21,6 @@ At the moment most of the work items have been taken from an older SELinux todo 
 * Dynamic discovery of initial SIDs
  * Similar to dynamic discovery of classes/perms, map kernel initial SIDs to policy initial SIDs by string name rather than requiring identical index values, handle unknown initial SIDs cleanly (map to unlabeled), and allow future extensibility without causing problems (start regular SIDs at some fixed offset, e.g. 100, or start from the highest legal value and decrement, so that policy reload that changes the number of initial SIDs won't affect them).
 * Improve the scripts/selinux/mdp script to generate a more useful and flexible minimal policy
-* Distinguish access(2) from open(2) auditing
- * https://bugzilla.redhat.com/show_bug.cgi?id=495211
 * Develop a mechanism to automatically detect new syscalls in RC kernels and determine SELinux coverage
 * APIs for getting and setting security contexts of sockets and IPC objects
 * Ensure that socket context is kept consistent on socket inode and sock structures
