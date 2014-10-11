@@ -62,12 +62,6 @@ At the moment most of the work items have been taken from an older SELinux todo 
 
 > PM: Not feasible as long as the network maintainers remains hostile to LSMs/SELinux.
 
-* CIFS support for single-context clients (also has xattrs & Karl says it's better than NFS).
-
-> PM: The single-context client seems a lot like a "context=" mount, is this worth pursuing?
-
-> SDS:  Was this for supporting storage of SELinux contexts on a CIFS server and exposing it to clients, while treating all processes on the client as having a single security context?  Dunno.  Labeled NFS is now in mainline, so maybe this is OBE?
-
 * Crypto policy for domains & object handling.
 
 > PM: We need more detail on this item.
