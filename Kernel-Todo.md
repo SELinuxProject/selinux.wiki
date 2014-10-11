@@ -68,12 +68,6 @@ At the moment most of the work items have been taken from an older SELinux todo 
 
 > PM: It would be nice if we could document or script some sort of relatively simple performance measurement as a first step towards regular performance testing.
 
-* Move *mem permissions to a new memprotect class. May require a bump in the policy version.
-
-> PM: What is the motivation behind this?  What problems does this help us solve?
-
-> SDS:  Maybe to make it easier to see in policy what is being allowed relative to memory permissions?  And to free up some space in the process access vector?  Not sure.  Probably can drop.
-
 * Better support for FS whose labelling behaviour is not specified in policy. If nothing from policy just test for xattr support and use it if it is there (in progress at RH, patch reverted due to fuse deadlocks).
 
 > PM: Is this inherently not possible or just something that is problematic with FUSE?  If the latter, why can't we simply blacklist FUSE?
