@@ -58,10 +58,6 @@ At the moment most of the work items have been taken from an older SELinux todo 
 
 > SDS:  The problem today is that any process that can create device nodes (i.e. has mknod capability and create to chr_file or blk_file) is free to create an alias to any device in a type for which it has create permission, and thus can effectively gain read/write to any device.  If only udev ever created device nodes, then this would be a relatively minor concern; we would just need to verify that udev always creates the device node with the correct type and then everything else follows.  But in practice, many programs create device nodes, and currently all such programs have to be fully trusted not to misuse that power to gain access to arbitrary devices.  What we want is a tighter binding or validation between the label used for checking read/write access and the underlying device.  That could be implemented as some kind of associate check between the device node security context and some security context associated with the driver or major/minor or some other identifier in the kernel, or as a separate device access control layer.  Not sure of the best approach.  
 
-* Polyinstantiated ports based on security label.
-
-> PM: Not feasible as long as the network maintainers remains hostile to LSMs/SELinux.
-
 * Crypto policy for domains & object handling.
 
 > PM: We need more detail on this item.
