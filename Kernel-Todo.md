@@ -7,9 +7,9 @@ At the moment most of the work items have been taken from an older SELinux todo 
 
 ##New Items
 * **Enable btrfs to support per-subvolume "context=" mounts**
- * This blocks using btrfs as the backend storage for Docker when SELinux is enabled.  Suggested technical approach:  Extend btrfs to accept a subvol_context= mount option when subvol= is used, hang that context value off of the subvolume root, and then return that value if set from btrfs_getxattr() to SELinux.  Then SELinux will see all files within that subvolume as having that context, and each subvolume can have its own value assigned.  Needs to be handled within btrfs because only btrfs knows about subvolumes; they are not exposed to the vfs or SELinux.  Needs to use an option name other than context= because that option is directly consumed and interpreted by SELinux and never reaches btrfs at all.
+ * This blocks using btrfs as the backend storage for Docker when SELinux is enabled.
 * **Enable overlayfs and/or union mounts to support "context=" mounts**
- * This blocks using overlayfs or union mounts as the backend storage for Docker when SELinux is enabled.  Not entirely clear here on exactly what this looks like or requires myself.
+ * This blocks using overlayfs or union mounts as the backend storage for Docker when SELinux is enabled.
 * **Labeling and access controls for namespace operations**
 * **Support for RFC5570, aka CALIPSO**
  * http://tools.ietf.org/html/rfc5570
