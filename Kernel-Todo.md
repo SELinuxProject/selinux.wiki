@@ -35,17 +35,9 @@ At the moment most of the work items have been taken from an older SELinux todo 
  * Extend SELinux to support distinctions among more (all?) address families by defining new socket security classes in policy and updating the kernel logic to map them correctly. In the kernel, add the classes to security/selinux/include/classmap.h and update security/selinux/hooks.c:socket_type_to_security_class() to map the socket domain to its class. In the policy, add the classes to security_classes and access_vectors and add allow rules as appropriate.  Otherwise, many sockets get mapped to the generic socket class and are indistinguishable in policy.  Example: bluetooth sockets.
 
 ##Carryover Items from the Old List
-* Reduce SELinux memory footprint, both static and dynamic.
-
-> PM: We all agree this is important, but too generic for a todo item.
-
 * Fix signal inheritance controls (possibly drop some or all, or only enforce in policy for certain domains).
 
 * Ensure that all filesystems of interest that support security.* xattrs also call security_inode_init_security() to initialize newly allocated inodes with security labels.  Otherwise, newly created files will not be assigned a security context automatically.  Same should be true of POSIX ACLs.
-
-* Reduce size of critical sections and use of GFP_ATOMIC.
-
-> PM: A good item, but needs to be more specific.
 
 * Add a 'map' check on mmap so that we can distinguish memory mapped access (since it has different implications for revocation)  When a file is opened and then read or written via syscalls like read(2)/write(2), we revalidate access on each read/write operation via selinux_file_permission() and therefore can revoke access if the process context, the file context, or the policy changes in such a manner that access is no longer allowed.  When a file is opened and then memory mapped via mmap(2) and then subsequently read or written directly in memory, we presently have no way to revalidate or revoke access.  The purpose of a separate map permission check on mmap(2) is to permit policy to prohibit memory mapping of specific files for which we need to ensure that every access is revalidated, particularly useful for scenarios where we expect the file to be relabeled at runtime in order to reflect state changes (e.g. cross-domain solution, assured pipeline without data copying).
 
