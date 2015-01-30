@@ -12,10 +12,12 @@ information on mailing lists, documentation, and other resources.
 
 ##Reporting Bugs
 
-New Ticket is available in the menu above for everyone (no need to
-register). Please always add versions of SELinux related libraries and
-tools (libsepol, libselinux, libsemanage, checkpoolicy) and if you are
-using a custom policy please include it.
+All bugs and patches should be submitting to the [SELinux mailing
+list](selinux@tycho.nsa.gov). Github issues and pull requests may not be seen.
+
+When reports bugs please include versions of SELinux related libraries and
+tools (libsepol, libselinux, libsemanage, checkpoolicy). If you are
+using a custom policy please include it as well.
 
 ##Compiling
 
@@ -34,12 +36,11 @@ The tools and libraries can be built from the top level with make:
 
 After obtaining the code of the repository (see below), create a patch
 against the repository, and post that patch to the [SELinux mailing
-list](http://www.nsa.gov/research/selinux/list.shtml). When preparing
+list](selinux@tycho.nsa.gov). When preparing
 patches, please follow these guidelines:
 
 -   Patches should apply with -P1
--   Must apply against HEAD of the master branch (or HEAD of the
-    stable\_1\_0 branch if you are writing a patch for stable)
+-   Must apply against HEAD of the master branch
 -   Separate large patches in to logical patches
 
 When adding new, large features or tools it is best to discuss the
