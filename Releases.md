@@ -4,19 +4,19 @@ Releases from the SELinux userspace project are in the form of source
 tarballs. For binary packages please refer to your distribution. The
 sha256sum output for each tarball is provided below.
 
-## Release 2014-08-26-rc7
+## Release 2015-02-02
 
-[checkpolicy-2.4-rc7.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20140826/checkpolicy-2.4-rc7.tar.gz) a7f8d44f6276b348ef99e9920c7dfd3a8409704e2fc1e993d777759478434ada
+[checkpolicy-2.4.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20150202/checkpolicy-2.4.tar.gz) 9bbdac28a88de4c405c769730863f3adcd266adbfa45881a5de67e3a4895bcd4
 
-[libselinux-2.4-rc7.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20140826/libselinux-2.4-rc7.tar.gz) a48d03289cfbde051c59b9dcce39eabd36d14bf6093264fbb98c334e8b4f8ff8
+[libselinux-2.4.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20150202/libselinux-2.4.tar.gz) 46043091f4c5ba4f43e8d3715f30d665a2d571c9126c1f03945c9ea4ed380f7b
 
-[libsemanage-2.4-rc7.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20140826/libsemanage-2.4-rc7.tar.gz) 7ea902f829fa76856292c0fcc09334c528bd25db5bd95224aa1a00b32cee7f60
+[libsemanage-2.4.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20150202/libsemanage-2.4.tar.gz) 1a4cace4ef16786531ec075c0e7b2f961e2fee5dc86c5f983a689058899a6484
 
-[libsepol-2.4-rc7.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20140826/libsepol-2.4-rc7.tar.gz) e84c29025ab6a455fe233bfe64e8154c827c6770cf34017fc273cb65b22807c5
+[libsepol-2.4.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20150202/libsepol-2.4.tar.gz) 299015d59932404c6b69d365fdecffe5c0e2f9c44e08b47286a4bfc02ee49659
 
-[policycoreutils-2.4-rc7.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20140826/policycoreutils-2.4-rc7.tar.gz) 2842f089b0c407e7e691a8bc2105563c4f32d68b74be07fd6451c825ab09b086
+[policycoreutils-2.4.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20150202/policycoreutils-2.4.tar.gz) b819f876f12473783ccce9f63b9a79cd77177477cd6d46818441f808cc4c3479
 
-[sepolgen-1.2.2-rc7.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20140826/sepolgen-1.2.2-rc7.tar.gz) f7262aa6fb1d391f90b412b04b186ce1cb27dcf9722f07a8c967f1fa231396b1
+[sepolgen-1.2.2.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20150202/sepolgen-1.2.2.tar.gz) bebda8eeb2d386d26823d724ea320508a02b50828d44aff47c3f907cf54c2324
 
 ##Release 2014-05-06
 
