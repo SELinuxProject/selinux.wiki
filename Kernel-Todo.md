@@ -6,6 +6,9 @@ This is a list of potential work items that relate to the SELinux kernel compone
 At the moment most of the work items have been taken from an older SELinux todo list which was not well maintained, and as a result many of the items are no longer applicable.  We will be going through this older list to capture items that are still relevant, moving them to the "New Items" list below, but this will likely take some time.
 
 ##New Items
+* **Improved coverage in the SELinux testsuite**
+ * https://github.com/SELinuxProject/selinux-testsuite
+ * Among other things, the SELinux testsuite is used as a regression test and having full/improved coverage of the SELinux access controls would be very helpful.
 * **Enable btrfs to support per-subvolume "context=" mounts**
  * This blocks using btrfs as the backend storage for Docker when SELinux is enabled.
 * **Enable overlayfs and/or union mounts to support "context=" mounts**
