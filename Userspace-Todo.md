@@ -1,27 +1,15 @@
-## libselinux Man pages
+## Write missing libselinux man pages
 
 ``` {.wiki}
-matchpathcon_checkmatches
-matchpathcon_filespec_add
-matchpathcon_filespec_destroy
-matchpathcon_filespec_eval
-matchpathcon_index
-matchpathcon_init_prefix
-print_access_vector
 security_canonicalize_context
-security_disable
 security_set_boolean_list
 selinux_check_passwd_access
 selinux_customizable_types_path
-selinux_file_context_cmp
-selinux_file_context_verify
 selinux_get_callback
 selinux_init_load_policy
-selinux_lsetfilecon_default
 selinux_mkload_policy
 selinux_raw_to_trans_context
 selinux_trans_to_raw_context
 selinux_translations_path
 selinux_users_path
-set_selinuxmnt
 ```
