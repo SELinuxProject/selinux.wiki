@@ -4,7 +4,7 @@
 
 * libselinux: Flush class/perm cache on policy reload.
 
- libsepol:  fix port modify logic to support modifying ports in base policy
+* libsepol:  fix port modify logic to support modifying ports in base policy
 
 * libselinux: Write missing man pages
 
