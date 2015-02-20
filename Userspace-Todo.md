@@ -1,3 +1,11 @@
+* libsemanage:  Avoid module re-link on changes to other policy components.
+
+* libsepol: Report original source allow rule on neverallow failures.
+
+* libselinux: Flush class/perm cache on policy reload.
+
+ libsepol:  fix port modify logic to support modifying ports in base policy
+
 * libselinux: Write missing man pages
 
 ``` {.wiki}
