@@ -12,11 +12,11 @@ information on mailing lists, documentation, and other resources.
 
 ##Reporting Bugs
 
-All bugs and patches should be submitting to the [SELinux mailing
+All bugs and patches should be submitted to the [SELinux mailing
 list](https://www.nsa.gov/research/selinux/list.shtml) at selinux@tycho.nsa.gov. Github issues and pull requests may not be seen.
 
-When reports bugs please include versions of SELinux related libraries and
-tools (libsepol, libselinux, libsemanage, checkpoolicy). If you are
+When reporting bugs please include versions of SELinux related libraries and
+tools (libsepol, libselinux, libsemanage, checkpolicy). If you are
 using a custom policy please include it as well.
 
 ##Compiling
