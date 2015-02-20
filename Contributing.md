@@ -4,7 +4,7 @@ Contributing to the SELinux userspace project is a similar process to
 other open source projects. Bug reports, new features to the existing
 code, additional tools, or updated documentation are all welcome.
 
-The [Todo page](Userpace-Todo) has a list of requested changes.
+The [Todo page](Userspace-Todo) has a list of requested changes.
 
 See the selinuxproject.org [user resources
 page](http://selinuxproject.org/page/User_Resources) for more
