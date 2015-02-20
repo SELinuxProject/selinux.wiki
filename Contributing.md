@@ -4,7 +4,7 @@ Contributing to the SELinux userspace project is a similar process to
 other open source projects. Bug reports, new features to the existing
 code, additional tools, or updated documentation are all welcome.
 
-The [Todo page](Todo) has a list of requested changes.
+The [Todo page](Userpace-Todo) has a list of requested changes.
 
 See the selinuxproject.org [user resources
 page](http://selinuxproject.org/page/User_Resources) for more
@@ -39,9 +39,9 @@ against the repository, and post that patch to the [SELinux mailing
 list](https://www.nsa.gov/research/selinux/list.shtml) at selinux@tycho.nsa.gov. When preparing
 patches, please follow these guidelines:
 
--   Patches should apply with -P1
+-   Patches should apply with -p1
 -   Must apply against HEAD of the master branch
--   Separate large patches in to logical patches
+-   Separate large patches into logical patches
 
 When adding new, large features or tools it is best to discuss the
 design on the mailing list prior to submitting the patch.
