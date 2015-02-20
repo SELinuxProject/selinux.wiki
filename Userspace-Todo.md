@@ -1,4 +1,4 @@
-## Write missing libselinux man pages
+* libselinux: Write missing man pages
 
 ``` {.wiki}
 security_canonicalize_context
