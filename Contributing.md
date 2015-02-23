@@ -4,7 +4,7 @@ Contributing to the SELinux userspace project is a similar process to
 other open source projects. Bug reports, new features to the existing
 code, additional tools, or updated documentation are all welcome.
 
-The [Todo page](Userspace-Todo) has a list of requested changes.
+The [Todo page](Userspace-Todo) has a list of suggested changes.
 
 See the selinuxproject.org [user resources
 page](http://selinuxproject.org/page/User_Resources) for more
@@ -24,13 +24,11 @@ using a custom policy please include it as well.
 There are a number of dependencies required to build the userspace
 tools/libraries. On a Fedora system you can install them with yum:
 
-\# yum install pcre-devel ustr-devel bzip2-devel bison flex flex-devel
-python-devel setools-devel libcgroup-devel libcap-ng-devel glib2-devel
-dbus-devel dbus-glib-devel
+\# yum install audit-libs-devel bison bzip2-devel dbus-devel dbus-glib-devel flex flex-devel flex-static glib2-devel libcap-devel libcap-ng-devel pam-devel pcre-devel python-devel setools-devel swig ustr-devel
 
-The tools and libraries can be built from the top level with make:
+The tools and libraries can be built and installed under a private directory from the top level with make, e.g.
 
-\$ make
+$ make DESTDIR=~/obj install install-pywrap
 
 ##Contributing Code
 
