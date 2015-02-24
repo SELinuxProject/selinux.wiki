@@ -5,7 +5,7 @@ This is a list of potential work items that relate to the SELinux userspace comp
 
 * libselinux:  Port selabel_partial_match and selabel_lookup_best_match APIs and label_file backend support from Android.
 
-* libselinux:  Modify setrans_client.c to only try connecting once, then skip on subsequent operations if not running mcstransd.
+* libselinux:  Modify setrans_client.c to cache the connected socket so that it does not need to be created and connected each time, and if the connect fails, to not keep trying to connect each time.
 
 * libsemanage:  Avoid module re-link on changes to other policy components.
 
