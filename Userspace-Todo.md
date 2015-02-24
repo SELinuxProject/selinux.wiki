@@ -3,13 +3,17 @@ This is a list of potential work items that relate to the SELinux userspace comp
 [SELinux Developer's Mailing List Subscription Page](https://www.nsa.gov/research/selinux/list.shtml)<br/>
 [SELinux Developer's Mailing List Archive](http://marc.info/?l=selinux)
 
+* libselinux:  Port selabel_partial_match and selabel_lookup_best_match APIs and label_file backend support from Android.
+
+* libselinux:  Modify setrans_client.c to only try connecting once, then skip on subsequent operations if not running mcstransd.
+
 * libsemanage:  Avoid module re-link on changes to other policy components.
 
-* libsepol: Report original source allow rule on neverallow failures.
+* libsepol: Provide traceback to the original source allow rule on neverallow failures.
 
 * libselinux: Flush class/perm cache on policy reload.
 
-* libsepol:  fix port modify logic to support modifying ports in base policy
+* libsepol:  Fix the port modify logic to support modifying ports in base policy.
 
 * libselinux: Write missing man pages
 
