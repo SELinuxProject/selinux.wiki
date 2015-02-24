@@ -7,7 +7,7 @@ This is a list of potential work items that relate to the SELinux userspace comp
 
 * libsepol: Provide traceback to the original source allow rule on neverallow failures.
 
-* libselinux: Flush class/perm cache on policy reload.
+* libselinux: Flush and reload discover_class_cache on policy reload.
 
 * libselinux:  Port selabel_partial_match and selabel_lookup_best_match APIs and label_file backend support from Android.  Look into leveraging in systemd/udev in the same manner as Android init and ueventd.
 
