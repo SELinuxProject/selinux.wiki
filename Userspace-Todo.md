@@ -3,13 +3,13 @@ This is a list of potential work items that relate to the SELinux userspace comp
 [SELinux Developer's Mailing List Subscription Page](https://www.nsa.gov/research/selinux/list.shtml)<br/>
 [SELinux Developer's Mailing List Archive](http://marc.info/?l=selinux)
 
-* libselinux:  Port selabel_partial_match and selabel_lookup_best_match APIs and label_file backend support from Android.
-
 * libsemanage:  Avoid module re-link on changes to other policy components.
 
 * libsepol: Provide traceback to the original source allow rule on neverallow failures.
 
 * libselinux: Flush class/perm cache on policy reload.
+
+* libselinux:  Port selabel_partial_match and selabel_lookup_best_match APIs and label_file backend support from Android.  Look into leveraging in systemd/udev in the same manner as Android init and ueventd.
 
 * libsepol:  Fix the port modify logic to support modifying ports in base policy.
 
