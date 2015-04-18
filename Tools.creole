@@ -73,7 +73,7 @@ Relabeling tools are used to relabel files given different kinds of inputs. Some
 | Tool name | Description | Source |
 | chcon | change the context or part of a context on a file | coreutils |
 | fixfiles | relabel files or verify file labels based on rpm package name or path; uses active file_context file | policycoreutils |
-| relpkg | relabel files based on gentoo package (gentoo specific) | gentoo |
+| rlpkg | relabel files based on gentoo package (gentoo specific) | gentoo |
 | restorecon | relabel files based on path | policycoreutils |
 | restorecond | daemon that uses inotify to relabel files at runtime | policycoreutils |
 | setfilecon | set the context of a path | libselinux |
