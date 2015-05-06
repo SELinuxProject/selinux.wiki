@@ -13,6 +13,7 @@ At the moment most of the work items have been taken from an older SELinux todo 
  * This blocks using btrfs as the backend storage for Docker when SELinux is enabled.
 * **Improve overlayfs/LSM integration**
  * This blocks using overlayfs as the backend storage for Docker when SELinux is enabled.
+* **Add security class and nlmsgtab entries for NETLINK_NETFILTER and other netlink protocols for which we currently lack the finer-grained nlmsg_read/write controls.  Could reuse the obsolete netlink_firewall class.
 * **Labeling and access controls for namespace operations**
 * **Support for RFC5570, aka CALIPSO**
  * http://tools.ietf.org/html/rfc5570
