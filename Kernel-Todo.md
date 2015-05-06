@@ -9,10 +9,10 @@ At the moment most of the work items have been taken from an older SELinux todo 
 * **Improved coverage in the SELinux testsuite**
  * https://github.com/SELinuxProject/selinux-testsuite
  * Among other things, the SELinux testsuite is used as a regression test and having full/improved coverage of the SELinux access controls would be very helpful.
-* **Enable btrfs to support per-subvolume "context=" mounts**
+* **Introduce btrfs subvolume label assignment support**
  * This blocks using btrfs as the backend storage for Docker when SELinux is enabled.
-* **Enable overlayfs and/or union mounts to support "context=" mounts**
- * This blocks using overlayfs or union mounts as the backend storage for Docker when SELinux is enabled.
+* **Improve overlayfs/LSM integration**
+ * This blocks using overlayfs as the backend storage for Docker when SELinux is enabled.
 * **Labeling and access controls for namespace operations**
 * **Support for RFC5570, aka CALIPSO**
  * http://tools.ietf.org/html/rfc5570
