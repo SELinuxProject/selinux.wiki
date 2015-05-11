@@ -6,6 +6,13 @@ sha256sum output for each tarball is provided below.
 
 ## Release 2015-02-02
 
+This release includes a change of location of the SELinux
+module store, which now defaults to /var/lib/selinux/. Updating to this
+release requires migrating the old policy store to this new location
+before policy can be managed with tools like semanage and semodule.
+Detailed information about the migration process is available on the
+[Policy Store Migration wiki page](https://github.com/SELinuxProject/selinux/wiki/Policy-Store-Migration).
+
 [checkpolicy-2.4.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20150202/checkpolicy-2.4.tar.gz) 9bbdac28a88de4c405c769730863f3adcd266adbfa45881a5de67e3a4895bcd4
 
 [libselinux-2.4.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20150202/libselinux-2.4.tar.gz) 46043091f4c5ba4f43e8d3715f30d665a2d571c9126c1f03945c9ea4ed380f7b
