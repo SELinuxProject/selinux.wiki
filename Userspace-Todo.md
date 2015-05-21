@@ -3,8 +3,6 @@ This is a list of potential work items that relate to the SELinux userspace comp
 [SELinux Developer's Mailing List Subscription Page](https://www.nsa.gov/research/selinux/list.shtml)<br/>
 [SELinux Developer's Mailing List Archive](http://marc.info/?l=selinux)
 
-* libselinux: Rework context translation support to avoid overhead in the common case where mcstransd is not installed/active by default.
-
 * libselinux:  Deprecate and eliminate legacy interfaces and compatibility code.  Update all legacy users to newer interfaces, e.g. replace calls to matchpathcon interfaces with calls to selabel interfaces, replace most if not all SELinux userspace permission checks (security_compute_av, avc_has_perm) with calls to selinux_check_access, etc.
 
 * libsemanage:  Avoid module re-link on changes to other policy components.
