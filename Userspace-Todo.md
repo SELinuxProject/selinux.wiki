@@ -7,10 +7,6 @@ This is a list of potential work items that relate to the SELinux userspace comp
 
 * libsemanage:  Avoid module re-link on changes to other policy components.
 
-* libsepol: Provide traceback to the original source allow rule on neverallow failures.
-
-* libselinux: Flush and reload discover_class_cache on policy reload.
-
 * libsepol:  Fix the port modify logic to support modifying ports in base policy.
 
 * libselinux: Write missing man pages
