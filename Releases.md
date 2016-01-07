@@ -4,6 +4,22 @@ Releases from the SELinux userspace project are in the form of source
 tarballs. For binary packages please refer to your distribution. The
 sha256sum output for each tarball is provided below.
 
+## Release 2016-01-07
+
+[checkpolicy-2.5-rc1.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20160107/checkpolicy-2.5-rc1.tar.gz) 19edb45101db81b7c9e8a63ffe7369c89ef19acf361f29063519bac386fc8274
+
+[libselinux-2.5-rc1.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20160107/libselinux-2.5-rc1.tar.gz) 1355ecf9a9ed12a4bc773fa3b57d8057cd3d7b6a9a5745e98af79e73585eb08a
+
+[libsemanage-2.5-rc1.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20160107/libsemanage-2.5-rc1.tar.gz) 8872381da615eaa1874dcd5a64f99013555ec18ac0264cccc0fb65d62d0229d0
+
+[libsepol-2.5-rc1.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20160107/libsepol-2.5-rc1.tar.gz) 52c6a0de46d7f18e3186414ee5ffc33ad2f0457820feb611a6d8e3b7b3e9d748
+
+[policycoreutils-2.5-rc1.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20160107/policycoreutils-2.5-rc1.tar.gz) 8ab99175b167b8c15030d335b8320dcfe9d8210e22fbed1e91dc42fa171f5012
+
+[secilc-2.5-rc1.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20160107/secilc-2.5-rc1.tar.gz) e97e88ff8b852d57bc9f66d5843d693d86c501b304d4a6a21a7d70ae6f21ed06
+
+[sepolgen-1.2.3-rc1.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20160107/sepolgen-1.2.3-rc1.tar.gz) 62b47c79719098a55624306f1b87a80edb4442ea1ba1d49287795798411ea1e6
+
 ## Release 2015-02-02
 
 This release includes a change of location of the SELinux
