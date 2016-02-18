@@ -20,6 +20,8 @@ At the moment most of the work items have been taken from an older SELinux todo 
  * http://tools.ietf.org/html/rfc5570
 * **Proper support for SCTP**
  * https://en.wikipedia.org/wiki/Stream_Control_Transmission_Protocol
+ * RFC patchset from Richard Haines
+   * https://marc.info/?l=linux-sctp&m=142219887901738&w=2
 * **Access controls for generic AF_INET/AF_INET6 traffic and SOCK_RAW sockets**
 * **Access controls for AF_VSOCK sockets**
  * http://lxr.free-electrons.com/source/net/vmw_vsock/af_vsock.c
