@@ -4,21 +4,21 @@ Releases from the SELinux userspace project are in the form of source
 tarballs. For binary packages please refer to your distribution. The
 sha256sum output for each tarball is provided below.
 
-## Release 2016-01-07
+## Release 2016-02-23
 
-[checkpolicy-2.5-rc1.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20160107/checkpolicy-2.5-rc1.tar.gz) 19edb45101db81b7c9e8a63ffe7369c89ef19acf361f29063519bac386fc8274
+[checkpolicy-2.5.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20160223/checkpolicy-2.5.tar.gz) 33af9f3eb19135a7e6536ecd3fbb9686323000016cd51eb88346346ed7546001
 
-[libselinux-2.5-rc1.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20160107/libselinux-2.5-rc1.tar.gz) 1355ecf9a9ed12a4bc773fa3b57d8057cd3d7b6a9a5745e98af79e73585eb08a
+[libselinux-2.5.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20160223/libselinux-2.5.tar.gz) 94c9e97706280bedcc288f784f67f2b9d3d6136c192b2c9f812115edba58514f
 
-[libsemanage-2.5-rc1.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20160107/libsemanage-2.5-rc1.tar.gz) 8872381da615eaa1874dcd5a64f99013555ec18ac0264cccc0fb65d62d0229d0
+[libsemanage-2.5.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20160223/libsemanage-2.5.tar.gz) 46e2f36254369b6e91d1eea0460c262b139361b055a3a67d3ceea2d8ef72e006
 
-[libsepol-2.5-rc1.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20160107/libsepol-2.5-rc1.tar.gz) 52c6a0de46d7f18e3186414ee5ffc33ad2f0457820feb611a6d8e3b7b3e9d748
+[libsepol-2.5.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20160223/libsepol-2.5.tar.gz) 2bdeec56d0a08b082b93b40703b4b3329cc5562152f7254d8f6ef6b56afe850a
 
-[policycoreutils-2.5-rc1.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20160107/policycoreutils-2.5-rc1.tar.gz) 8ab99175b167b8c15030d335b8320dcfe9d8210e22fbed1e91dc42fa171f5012
+[policycoreutils-2.5.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20160223/policycoreutils-2.5.tar.gz) 329382cfe9fa977678abf541dcd8fe3847cf0c83b24654c8f7322343907078a1
 
-[secilc-2.5-rc1.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20160107/secilc-2.5-rc1.tar.gz) e97e88ff8b852d57bc9f66d5843d693d86c501b304d4a6a21a7d70ae6f21ed06
+[secilc-2.5.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20160223/secilc-2.5.tar.gz) 4303d911c06ee5c207e00f778ca786c1a6efa2554a562f5d014dbc0d2f4cc4a4
 
-[sepolgen-1.2.3-rc1.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20160107/sepolgen-1.2.3-rc1.tar.gz) 62b47c79719098a55624306f1b87a80edb4442ea1ba1d49287795798411ea1e6
+[sepolgen-1.2.3.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20160223/sepolgen-1.2.3.tar.gz) 3ee1745257fa55301070219c77978c7c9eeb9aa595ce0b6b29c3baa4687d5cf0
 
 ## Release 2015-02-02
 
