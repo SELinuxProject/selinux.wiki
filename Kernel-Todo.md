@@ -6,8 +6,6 @@ This is a list of potential work items that relate to the SELinux kernel compone
 At the moment most of the work items have been taken from an older SELinux todo list which was not well maintained, and as a result many of the items are no longer applicable.  We will be going through this older list to capture items that are still relevant, moving them to the "New Items" list below, but this will likely take some time.
 
 ##New Items
-* ~~**LSM/SELinux hooks for kdbus**~~
- * ~~This will also require matching userspace and policy changes; [Paul](https://github.com/pcmoore) is currently working on an updated version of the LSM/SELinux kernel hooks.~~ PM: The kdbus code is currently being reworked and we have little idea what the new version will look like, pause this effort until we better understand the status of kdbus.
 * **Improved coverage in the SELinux testsuite**
  * https://github.com/SELinuxProject/selinux-testsuite
  * Among other things, the SELinux testsuite is used as a regression test and having full/improved coverage of the SELinux access controls would be very helpful.
@@ -43,6 +41,8 @@ At the moment most of the work items have been taken from an older SELinux todo 
 * **Investigate supporting both SOL_IP/IP_PASSEC and SOL_SOCKET/SO_PASSEC on both datagram and stream sockets**
 * **Remove the SECURITY_SELINUX_POLICYDB_VERSION_MAX Kconfig option**
  * This was only necessary for Fedora 3 and 4, it now just causes problems.
+* ~~**LSM/SELinux hooks for kdbus**~~
+ * ~~This will also require matching userspace and policy changes; [Paul](https://github.com/pcmoore) is currently working on an updated version of the LSM/SELinux kernel hooks.~~ PM: The kdbus code is currently being reworked and we have little idea what the new version will look like, pause this effort until we better understand the status of kdbus.
 
 ##Carryover Items from the Old List
 * Fix signal inheritance controls (possibly drop some or all, or only enforce in policy for certain domains).
