@@ -6,6 +6,8 @@ This is a list of potential work items that relate to the SELinux kernel compone
 At the moment most of the work items have been taken from an older SELinux todo list which was not well maintained, and as a result many of the items are no longer applicable.  We will be going through this older list to capture items that are still relevant, moving them to the "New Items" list below, but this will likely take some time.
 
 ##New Items
+* **Extend SELinux /proc/pid labeling**
+ * Extend SELinux /proc/pid labeling support to support derived types on specific /proc/pid files based on both the associated task context and the file name, e.g. name-based type transitions. This would allow applying different restrictions to different /proc/pid files of the same process via SELinux.
 * **Mark the LSM hook structure as read only post-init**
  * See the Openwall Kernel Hardening archive [patchset](http://www.openwall.com/lists/kernel-hardening/2016/02/17/14) for details.
 * **Allow a domain to have a bounded relationship with multiple domains**
