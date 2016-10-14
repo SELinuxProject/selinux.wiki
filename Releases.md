@@ -4,20 +4,21 @@ Releases from the SELinux userspace project are in the form of source
 tarballs. For binary packages please refer to your distribution. The
 sha256sum output for each tarball is provided below.
 
-## Release 2016-10-06
-[checkpolicy-2.6-rc2.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20161006/checkpolicy-2.6-rc2.tar.gz) bc2dbbfbbea8d1c7d0cfc45c97d846c428e300c6f82421a3e525f59eafd63d02
+## Release 2016-10-14
 
-[libselinux-2.6-rc2.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20161006/libselinux-2.6-rc2.tar.gz) c0e297a046a2e07f9dbe14ef0ea8a36b44afeaf798fd51189638939eea741be7
+[checkpolicy-2.6.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20161014/checkpolicy-2.6.tar.gz) 0bebd18688ca8027b1b3b4ff1532c0626f1fe49883ae6cb74d9d385940e74157
 
-[libsemanage-2.6-rc2.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20161006/libsemanage-2.6-rc2.tar.gz) 672bd1c3c6faeca483d90515a03ac9b65b6596064f49cd4cfbbb53c186d08a47
+[libselinux-2.6.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20161014/libselinux-2.6.tar.gz) 4ea2dde50665c202253ba5caac7738370ea0337c47b251ba981c60d24e1a118a
 
-[libsepol-2.6-rc2.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20161006/libsepol-2.6-rc2.tar.gz) 6c68aebc6fadc69e396d2d113b0862be64215231c39fdbacff552ee5b4b678a4
+[libsemanage-2.6.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20161014/libsemanage-2.6.tar.gz) 4f81541047290b751f2ffb926fcd381c186f22db18d9fe671b0b4a6a54e8cfce
 
-[policycoreutils-2.6-rc2.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20161006/policycoreutils-2.6-rc2.tar.gz) 1090a736d111bbc61cdf3d5ddec55febd7cd69bbeb07998dd121ede5c399d63d
+[libsepol-2.6.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20161014/libsepol-2.6.tar.gz) d856d6506054f52abeaa3543ea2f2344595a3dc05d0d873ed7f724f7a16b1874
 
-[secilc-2.6-rc2.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20161006/secilc-2.6-rc2.tar.gz) 3a1b993edb6f135e49b00890b1d2ab9ad983db60ae23f2be175c031f913636f8
+[policycoreutils-2.6.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20161014/policycoreutils-2.6.tar.gz) 68891b376f5048edc53c6ccb2fca44da3dc7f4563f4b6894e201d70c04a05a29
 
-[sepolgen-2.6-rc2.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20161006/sepolgen-2.6-rc2.tar.gz) 06c6e9d78b3628bfc056ace4a9f0aca4a5f62ea4283c3867e971cf485ebcb6cc
+[secilc-2.6.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20161014/secilc-2.6.tar.gz) a84838c15bb7b0141238b48294b15ff0e1618107f547541a0067d1ddabcc9502
+
+[sepolgen-2.6.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20161014/sepolgen-2.6.tar.gz) 6a327b1576d914e57ad796a541a7a9bcceefb14c445355559993de0fdb8e7a60
 
 ## Release 2016-02-23
 
