@@ -1,6 +1,6 @@
 This is a list of potential work items that relate to the SELinux kernel component.  If you are interested in helping out with one of these items, or have something you would like to add, please contact the SELinux development team using the mailing list below.
 
-[SELinux Developer's Mailing List Subscription Page](https://www.nsa.gov/research/selinux/list.shtml)<br/>
+[SELinux Developer's Mailing List Subscription Page](https://www.nsa.gov/what-we-do/research/selinux/mailing-list.shtml)<br/>
 [SELinux Developer's Mailing List Archive](http://marc.info/?l=selinux)
 
 This list is being migrated to https://github.com/SELinuxProject/selinux-kernel/issues.  The old list is below until we have finished migrating.
