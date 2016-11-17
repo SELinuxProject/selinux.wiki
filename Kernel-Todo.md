@@ -6,6 +6,8 @@ This is a list of potential work items that relate to the SELinux kernel compone
 At the moment most of the work items have been taken from an older SELinux todo list which was not well maintained, and as a result many of the items are no longer applicable.  We will be going through this older list to capture items that are still relevant, moving them to the "New Items" list below, but this will likely take some time.
 
 ##New Items
+* **Fix selinuxfs handling of post-load errors**
+ * selinuxfs can fail after the policydb has been loaded when creating booleans or other updating of selinuxfs nodes, and this can leave the system in an incomplete state.  We even lack logging of such errors to help debug them.
 * **Split the open permission**
  * Split the open permission into open_read and open_write so that we can better distinguish them in policy.  Presently we rely upon the fact that we already check read and write permissions in addition to open; however, this is not sufficient because we sometimes have to allow read or write permission for a descriptor inherited across execve or received over IPC, but still do not want to allow direct open(2) with those permissions.
 * **Fix CAP_DAC_OVERRIDE checking**
