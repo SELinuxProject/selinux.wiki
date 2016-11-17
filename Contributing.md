@@ -4,7 +4,9 @@ Contributing to the SELinux userspace project is a similar process to
 other open source projects. Bug reports, new features to the existing
 code, additional tools, or updated documentation are all welcome.
 
-The [Todo page](Userspace-Todo) has a list of suggested changes.
+You can find a list of open issues where you might contribute to the SELinux kernel code at
+https://github.com/SELinuxProject/selinux-kernel/issues or to the SELinux userspace code at
+https://github.com/SELinuxProject/selinux/issues.
 
 See the selinuxproject.org [user resources
 page](http://selinuxproject.org/page/User_Resources) for more
