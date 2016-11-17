@@ -8,26 +8,16 @@ This list is being migrated to https://github.com/SELinuxProject/selinux-kernel/
 At the moment most of the work items have been taken from an older SELinux todo list which was not well maintained, and as a result many of the items are no longer applicable.  We will be going through this older list to capture items that are still relevant, moving them to the "New Items" list below, but this will likely take some time.
 
 ##New Items
-* **Fix selinuxfs handling of post-load errors**
- * selinuxfs can fail after the policydb has been loaded when creating booleans or other updating of selinuxfs nodes, and this can leave the system in an incomplete state.  We even lack logging of such errors to help debug them.
-* **Split the open permission**
- * Split the open permission into open_read and open_write so that we can better distinguish them in policy.  Presently we rely upon the fact that we already check read and write permissions in addition to open; however, this is not sufficient because we sometimes have to allow read or write permission for a descriptor inherited across execve or received over IPC, but still do not want to allow direct open(2) with those permissions.
-* **Fix CAP_DAC_OVERRIDE checking**
- * At present, CAP_DAC_OVERRIDE is checked by the kernel first even if only read/search access is requested, and then CAP_DAC_READ_SEARCH is checked if CAP_DAC_OVERRIDE is not allowed.  This causes SELinux to audit dac_override denials in many cases where dac_override is not truly required, which leads to overly liberal policy.  Also, since capable() does not provide the inode information, dac_override and dac_read_search denials do not provide information about the relevant path unless system call auditing is enabled and a filter is defined.  However, the kernel now calls capable_wrt_inode_uidgid() for these checks, so we could pass down the inode to the security hook in those cases and allow auditing of the file with the avc denial itself.
-* **Generalize filesystem labeling behavior logic**
- * Generalize the current hardcoded tests of specific filesystem type names used to determine whether to support setting per-file security contexts via setxattr on a genfscon-labeled filesystem and whether to initially label the files from policy based on pathname from the root of the filesystem. The former is only safe if the filesystem either implements its own setxattr handler for security labels or the filesystem pins its inodes in memory, as otherwise the label may not be preserved for the lifetime of the file. The latter is only safe if the filesystem does not permit userspace to modify the directory tree (i.e. no .create/.link/.rename methods or filesystem is not mountable by userspace), as otherwise userspace can potentially cause files to move in and out of a given label or to be accessible under different labels depending on which path is first looked up. We currently permit the former for sysfs (implements its own handler that saves/restores the value when the inode is evicted and later re-created from a backing data structure), and for pstore, debugfs, and rootfs (all of which pin their inodes in memory). We currently permit the latter for debugfs, sysfs, and pstore, as the first two do not permit any userspace manipulation of directories and the latter only permits unlink, which causes no issues by itself. We either need some way to detect which filesystems are safe to use in the kernel or specify the whitelists of filesystem type names in the policy.
-* **Extend SELinux /proc/pid labeling**
- * Extend SELinux /proc/pid labeling support to support derived types on specific /proc/pid files based on both the associated task context and the file name, e.g. name-based type transitions. This would allow applying different restrictions to different /proc/pid files of the same process via SELinux.
 * **Mark the LSM hook structure as read only post-init**
  * See the Openwall Kernel Hardening archive [patchset](http://www.openwall.com/lists/kernel-hardening/2016/02/17/14) for details.
 * **Allow a domain to have a bounded relationship with multiple domains**
- * The bounded domain transition restriction when NNP is enabled is resulting in an increase in requests for bounded domain transitions in policy and the current 1-to-1 bounding relationship is starting to be a limiting factor.
+ * The bounded domain transition restriction when NNP is enabled is resulting in an increase in requests for bounded domain transitions in policy and the current 1-to-1 bounding relationship is starting to be a limiting factor. (sds: I don't really agree with this one.)
 * **Improved coverage in the SELinux testsuite**
  * https://github.com/SELinuxProject/selinux-testsuite
  * Among other things, the SELinux testsuite is used as a regression test and having full/improved coverage of the SELinux access controls would be very helpful.
 * **Labeling and access controls for namespace operations**
 * **Support for RFC5570, aka CALIPSO**
- * http://tools.ietf.org/html/rfc5570
+ * http://tools.ietf.org/html/rfc5570 (done?)
 * **Proper support for SCTP**
  * https://en.wikipedia.org/wiki/Stream_Control_Transmission_Protocol
  * RFC patchset from Richard Haines
@@ -38,26 +28,20 @@ At the moment most of the work items have been taken from an older SELinux todo 
 * **Add netmasks to the SELinux network node cache**
 * **Add addresses to the SELinux network port object to match the normal triple (addr/proto/port) to improve the connect() and bind() access controls**
 * **Display bad/deferred file labels in AVC audit records**
-* **Add the FD number in AVC records generated by flush_unauthorized_files()/file_has_perm() to make life easier for the policy developers**
-* **Dynamic discovery of initial SIDs**
- * Similar to dynamic discovery of classes/perms, map kernel initial SIDs to policy initial SIDs by string name rather than requiring identical index values, handle unknown initial SIDs cleanly (map to unlabeled), and allow future extensibility without causing problems (start regular SIDs at some fixed offset, e.g. 100, or start from the highest legal value and decrement, so that policy reload that changes the number of initial SIDs won't affect them).
+* **Add the FD number in AVC records generated by flush_unauthorized_files()/file_has_perm() to make life easier for the policy developers (sds - why is this helpful?)**
 * **Improve the scripts/selinux/mdp script to generate a more useful and flexible minimal policy**
 * **Develop a mechanism to automatically detect new syscalls in RC kernels and determine SELinux coverage**
-* **APIs for getting and setting security contexts of sockets and IPC objects**
+* **APIs for getting and setting security contexts of IPC objects**
 * **Ensure that socket context is kept consistent on socket inode and sock structures**
 * **Increased granularity for Generic Netlink access controls**
 * **Investigate SELinux security policy for cgroups**
  * https://en.wikipedia.org/wiki/Cgroups
-* **Improve support for the different network address families with more socket classes**
- * Extend SELinux to support distinctions among more (all?) address families by defining new socket security classes in policy and updating the kernel logic to map them correctly. In the kernel, add the classes to security/selinux/include/classmap.h and update security/selinux/hooks.c:socket_type_to_security_class() to map the socket domain to its class. In the policy, add the classes to security_classes and access_vectors and add allow rules as appropriate.  Otherwise, many sockets get mapped to the generic socket class and are indistinguishable in policy.  Example: bluetooth sockets.
 * **Investigate supporting both SOL_IP/IP_PASSEC and SOL_SOCKET/SO_PASSEC on both datagram and stream sockets**
 * **LSM/SELinux hooks for bus1**
  * bus1 seems to be on a path to upstreaming.  The bus1 developers are including a set of LSM hooks based on the binder hooks and discussions with them; we will ultimately need to validate those hooks and implement them for SELinux, along with corresponding policy changes.
 
 ##Carryover Items from the Old List
 * Fix signal inheritance controls (possibly drop some or all, or only enforce in policy for certain domains).
-
-* Ensure that all filesystems of interest that support security.* xattrs also call security_inode_init_security() to initialize newly allocated inodes with security labels.  Otherwise, newly created files will not be assigned a security context automatically.  Same should be true of POSIX ACLs.
 
 * Add a 'map' check on mmap so that we can distinguish memory mapped access (since it has different implications for revocation)  When a file is opened and then read or written via syscalls like read(2)/write(2), we revalidate access on each read/write operation via selinux_file_permission() and therefore can revoke access if the process context, the file context, or the policy changes in such a manner that access is no longer allowed.  When a file is opened and then memory mapped via mmap(2) and then subsequently read or written directly in memory, we presently have no way to revalidate or revoke access.  The purpose of a separate map permission check on mmap(2) is to permit policy to prohibit memory mapping of specific files for which we need to ensure that every access is revalidated, particularly useful for scenarios where we expect the file to be relabeled at runtime in order to reflect state changes (e.g. cross-domain solution, assured pipeline without data copying).
 
