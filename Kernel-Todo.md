@@ -3,6 +3,8 @@ This is a list of potential work items that relate to the SELinux kernel compone
 [SELinux Developer's Mailing List Subscription Page](https://www.nsa.gov/research/selinux/list.shtml)<br/>
 [SELinux Developer's Mailing List Archive](http://marc.info/?l=selinux)
 
+This list is being migrated to https://github.com/SELinuxProject/selinux-kernel/issues.  The old list is below until we have finished migrating.
+
 At the moment most of the work items have been taken from an older SELinux todo list which was not well maintained, and as a result many of the items are no longer applicable.  We will be going through this older list to capture items that are still relevant, moving them to the "New Items" list below, but this will likely take some time.
 
 ##New Items
