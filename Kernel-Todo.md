@@ -49,9 +49,8 @@ At the moment most of the work items have been taken from an older SELinux todo 
 * **Improve support for the different network address families with more socket classes**
  * Extend SELinux to support distinctions among more (all?) address families by defining new socket security classes in policy and updating the kernel logic to map them correctly. In the kernel, add the classes to security/selinux/include/classmap.h and update security/selinux/hooks.c:socket_type_to_security_class() to map the socket domain to its class. In the policy, add the classes to security_classes and access_vectors and add allow rules as appropriate.  Otherwise, many sockets get mapped to the generic socket class and are indistinguishable in policy.  Example: bluetooth sockets.
 * **Investigate supporting both SOL_IP/IP_PASSEC and SOL_SOCKET/SO_PASSEC on both datagram and stream sockets**
- * This was only necessary for Fedora 3 and 4, it now just causes problems.
-* ~~**LSM/SELinux hooks for kdbus**~~
- * ~~This will also require matching userspace and policy changes; [Paul](https://github.com/pcmoore) is currently working on an updated version of the LSM/SELinux kernel hooks.~~ PM: The kdbus code is currently being reworked and we have little idea what the new version will look like, pause this effort until we better understand the status of kdbus.
+* ~~**LSM/SELinux hooks for bus1**~~
+ * bus1 seems to be on a path to upstreaming.  The bus1 developers are including a set of LSM hooks based on the binder hooks and discussions with them; we will ultimately need to validate those hooks and implement them for SELinux, along with corresponding policy changes.
 
 ##Carryover Items from the Old List
 * Fix signal inheritance controls (possibly drop some or all, or only enforce in policy for certain domains).
