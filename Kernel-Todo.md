@@ -22,8 +22,6 @@ At the moment most of the work items have been taken from an older SELinux todo 
 * **Investigate SELinux security policy for cgroups**
  * https://en.wikipedia.org/wiki/Cgroups
 * **Investigate supporting both SOL_IP/IP_PASSEC and SOL_SOCKET/SO_PASSEC on both datagram and stream sockets**
-* **LSM/SELinux hooks for bus1**
- * bus1 seems to be on a path to upstreaming.  The bus1 developers are including a set of LSM hooks based on the binder hooks and discussions with them; we will ultimately need to validate those hooks and implement them for SELinux, along with corresponding policy changes.
 
 ##Carryover Items from the Old List
 * Revoke memory-mapped file access upon policy change or setxattr.
