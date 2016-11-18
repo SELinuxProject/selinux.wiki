@@ -13,8 +13,6 @@ At the moment most of the work items have been taken from an older SELinux todo 
 * **APIs for getting and setting security contexts of IPC objects**
 * **Ensure that socket context is kept consistent on socket inode and sock structures**
 * **Increased granularity for Generic Netlink access controls**
-* **Investigate SELinux security policy for cgroups**
- * https://en.wikipedia.org/wiki/Cgroups
 
 ##Carryover Items from the Old List
 * Revoke memory-mapped file access upon policy change or setxattr.
