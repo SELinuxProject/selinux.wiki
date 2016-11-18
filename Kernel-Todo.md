@@ -19,8 +19,6 @@ At the moment most of the work items have been taken from an older SELinux todo 
  * https://github.com/SELinuxProject/selinux-testsuite
  * Among other things, the SELinux testsuite is used as a regression test and having full/improved coverage of the SELinux access controls would be very helpful.
 * **Labeling and access controls for namespace operations**
-* **Support for RFC5570, aka CALIPSO**
- * http://tools.ietf.org/html/rfc5570 (done?)
 * **Access controls for generic AF_INET/AF_INET6 traffic and SOCK_RAW sockets**
 * **Access controls for AF_VSOCK sockets**
  * http://lxr.free-electrons.com/source/net/vmw_vsock/af_vsock.c
