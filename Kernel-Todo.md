@@ -13,9 +13,6 @@ At the moment most of the work items have been taken from an older SELinux todo 
 
 > SDS: I don't agree with this one.  Drop?
 
-* **Improved coverage in the SELinux testsuite**
- * https://github.com/SELinuxProject/selinux-testsuite
- * Among other things, the SELinux testsuite is used as a regression test and having full/improved coverage of the SELinux access controls would be very helpful.
 * **Labeling and access controls for namespace operations**
 * **Access controls for generic AF_INET/AF_INET6 traffic and SOCK_RAW sockets**
 * **Access controls for AF_VSOCK sockets**
