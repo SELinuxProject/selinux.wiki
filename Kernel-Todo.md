@@ -13,7 +13,6 @@ At the moment most of the work items have been taken from an older SELinux todo 
 
 > SDS: I don't agree with this one.  Drop?
 
-* **Labeling and access controls for namespace operations**
 * **Access controls for generic AF_INET/AF_INET6 traffic and SOCK_RAW sockets**
 * **Access controls for AF_VSOCK sockets**
  * http://lxr.free-electrons.com/source/net/vmw_vsock/af_vsock.c
