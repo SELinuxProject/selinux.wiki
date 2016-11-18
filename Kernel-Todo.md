@@ -8,8 +8,6 @@ This list is being migrated to https://github.com/SELinuxProject/selinux-kernel/
 At the moment most of the work items have been taken from an older SELinux todo list which was not well maintained, and as a result many of the items are no longer applicable.  We will be going through this older list to capture items that are still relevant, moving them to the "New Items" list below, but this will likely take some time.
 
 ##New Items
-* **Mark the LSM hook structure as read only post-init**
- * See the Openwall Kernel Hardening archive [patchset](http://www.openwall.com/lists/kernel-hardening/2016/02/17/14) for details.
 * **Allow a domain to have a bounded relationship with multiple domains**
  * The bounded domain transition restriction when NNP is enabled is resulting in an increase in requests for bounded domain transitions in policy and the current 1-to-1 bounding relationship is starting to be a limiting factor.
 
