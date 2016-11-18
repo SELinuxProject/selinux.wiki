@@ -8,9 +8,6 @@ This list is being migrated to https://github.com/SELinuxProject/selinux-kernel/
 At the moment most of the work items have been taken from an older SELinux todo list which was not well maintained, and as a result many of the items are no longer applicable.  We will be going through this older list to capture items that are still relevant, moving them to the "New Items" list below, but this will likely take some time.
 
 ##New Items
-* **Access controls for generic AF_INET/AF_INET6 traffic and SOCK_RAW sockets**
-* **Access controls for AF_VSOCK sockets**
- * http://lxr.free-electrons.com/source/net/vmw_vsock/af_vsock.c
 * **Add netmasks to the SELinux network node cache**
 * **Add addresses to the SELinux network port object to match the normal triple (addr/proto/port) to improve the connect() and bind() access controls**
 * **Display bad/deferred file labels in AVC audit records**
@@ -21,7 +18,6 @@ At the moment most of the work items have been taken from an older SELinux todo 
 * **Increased granularity for Generic Netlink access controls**
 * **Investigate SELinux security policy for cgroups**
  * https://en.wikipedia.org/wiki/Cgroups
-* **Investigate supporting both SOL_IP/IP_PASSEC and SOL_SOCKET/SO_PASSEC on both datagram and stream sockets**
 
 ##Carryover Items from the Old List
 * Revoke memory-mapped file access upon policy change or setxattr.
