@@ -4,32 +4,33 @@ Releases from the SELinux userspace project are in the form of source
 tarballs. For binary packages please refer to your distribution. The
 sha256sum output for each tarball is provided below.
 
-## Release Candidate 2017-06-30 (2.7-rc4)
-[checkpolicy-2.7-rc4.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170630/checkpolicy-2.7-rc4.tar.gz) 1a5e9c680c5b7904bfce983b4d5ffe209ccae3d3a650f7dd0b59c47d12728065
+## Release Candidate 2017-07-18 (2.7-rc5)
 
-[libselinux-2.7-rc4.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170630/libselinux-2.7-rc4.tar.gz) 27c1780d6c623ab70ccf6923b8c8f386f8984ec99b7b4734f7b23d3d25809970
+[checkpolicy-2.7-rc5.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170718/checkpolicy-2.7-rc5.tar.gz) 13818b6b98e97082f7d8a58a953f225ea7ff8825a05cd677045e4cf289f8efbe
 
-[libsemanage-2.7-rc4.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170630/libsemanage-2.7-rc4.tar.gz) 92c052fcc385471965ac22a6031573947cce8a685146aa6c7b404ba688277280
+[libselinux-2.7-rc5.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170718/libselinux-2.7-rc5.tar.gz) b002ec2fc5ab74041a5138ebc680e5bc2045c7a5089699f39c494ac1f0b482b2
 
-[libsepol-2.7-rc4.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170630/libsepol-2.7-rc4.tar.gz) a0425da4a5a8e08687383b64b90c903a99a8e3db9d3b703ff529d3154f922207
+[libsemanage-2.7-rc5.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170718/libsemanage-2.7-rc5.tar.gz) 1157538b67b77bdff14592c7b23d43181fad747307452009b4cfa53b07a94e6a
 
-[mcstrans-2.7-rc4.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170630/mcstrans-2.7-rc4.tar.gz) 0548cc928609b17a2cfe0cac62146b79c44f86ec553ba41d8a9dae7876a9ae2b
+[libsepol-2.7-rc5.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170718/libsepol-2.7-rc5.tar.gz) d598027322e2b2f94b262f2de9d8199f1c4ddd8e3de7b80fedb730f8412d6944
 
-[policycoreutils-2.7-rc4.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170630/policycoreutils-2.7-rc4.tar.gz) d68f7cfbdb5539c13f35aba4e506b4f5aff54cc426810d96eac14fc84aa26e5f
+[mcstrans-2.7-rc5.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170718/mcstrans-2.7-rc5.tar.gz) 726b1727ddfa43f34dcf9f68dee29792b1cfb075f3202c9828c0b2c45570d9e6
 
-[restorecond-2.7-rc4.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170630/restorecond-2.7-rc4.tar.gz) b8ebd7ba6d988442f6c24f43867d0ed4e9573975540ef4726adccf897db4a5c4
+[policycoreutils-2.7-rc5.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170718/policycoreutils-2.7-rc5.tar.gz) 8f4ebdafd7efb0b61d4bbc2d706be88ec1a5104573e83a30fff257823c657b52
 
-[secilc-2.7-rc4.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170630/secilc-2.7-rc4.tar.gz) f1015c509eae73599922751ab966be35ec0e4c3e3517f1e8758e28ce23f0ffde
+[restorecond-2.7-rc5.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170718/restorecond-2.7-rc5.tar.gz) 659fa414a56f001eee449ae876e4903a1e9bd139cbacaad2fa786adc3185c62b
 
-[selinux-dbus-2.7-rc4.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170630/selinux-dbus-2.7-rc4.tar.gz) 2a4812db4cf54008959b712aed0aae8d8b7b8ea5e81247f5fbc4a333430f7f46
+[secilc-2.7-rc5.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170718/secilc-2.7-rc5.tar.gz) 0dc2bb26f32aeb345bf4074c2c74c55ee85cfcc29c6b74a247acb5f22f4bdc44
 
-[selinux-gui-2.7-rc4.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170630/selinux-gui-2.7-rc4.tar.gz) d84e3c33afa36f444fb3031610dcd9bd0a7a9d594f9ec02f02dd03b99752e5c6
+[selinux-dbus-2.7-rc5.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170718/selinux-dbus-2.7-rc5.tar.gz) ed5ba23bfb3d80df5a9a8843a01bf74eb653fcaad6eec477ab0cafeb2b53012c
 
-[selinux-python-2.7-rc4.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170630/selinux-python-2.7-rc4.tar.gz) e6e1ae9aaebc7450f470df807b8a3913d751f15ce555c39b6bc4a50a712cc0ad
+[selinux-gui-2.7-rc5.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170718/selinux-gui-2.7-rc5.tar.gz) 798f4241b2fcccb1070cb69922f3eec2c05fe029ba000f72cb20786678e2be4d
 
-[selinux-sandbox-2.7-rc4.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170630/selinux-sandbox-2.7-rc4.tar.gz) 01745e43b8d7f68bc91f83f2491ef666d46a53b2ffa1553b1eedb9e8e6f7b7d3
+[selinux-python-2.7-rc5.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170718/selinux-python-2.7-rc5.tar.gz) 05821b09514276a26f0d71959ba8a78e8a4a7d890300063a7f0f8822e448ee72
 
-[semodule-utils-2.7-rc4.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170630/semodule-utils-2.7-rc4.tar.gz) 91a76625538d0e5faea3828b5401c1fbce634cfb8101262006063a91c0fbf26c
+[selinux-sandbox-2.7-rc5.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170718/selinux-sandbox-2.7-rc5.tar.gz) b5177c59ebeda6b8aa25159ee51f7ed8e2fe39a33adf0039f7a552ef81aa308b
+
+[semodule-utils-2.7-rc5.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170718/semodule-utils-2.7-rc5.tar.gz) 2f056cf4075805f63c89c82a455455dc3540ebe5779234e37e9b9e7bc9a1f22c
 
 ## Release 2016-10-14
 
