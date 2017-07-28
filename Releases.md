@@ -1,4 +1,4 @@
-#Releases
+# Releases
 
 Releases from the SELinux userspace project are in the form of source
 tarballs. For binary packages please refer to your distribution. The
@@ -85,7 +85,7 @@ Detailed information about the migration process is available on the
 
 [sepolgen-1.2.2.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20150202/sepolgen-1.2.2.tar.gz) bebda8eeb2d386d26823d724ea320508a02b50828d44aff47c3f907cf54c2324
 
-##Release 2014-05-06
+## Release 2014-05-06
 
 [checkpolicy-2.3.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20140506/checkpolicy-2.3.tar.gz) 90632d11afecb66997971d4c5c5d70dfb02d3969ec610ee2918ba6df99c8207b
 
@@ -99,7 +99,7 @@ Detailed information about the migration process is available on the
 
 [sepolgen-1.2.1.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20140506/sepolgen-1.2.1.tar.gz) 438c246bdc6b3cf1b12116831f4c601aaae6e93decb007dddab212a3c88781b0
 
-##Release 2013-10-30
+## Release 2013-10-30
 
 Updated on 2013-12-30 with libselinux-2.2.2 bug fix update.
 
@@ -149,7 +149,7 @@ Changes in this release include:
 
 [sepolgen-1.2.1.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20131030/sepolgen-1.2.1.tar.gz) 438c246bdc6b3cf1b12116831f4c601aaae6e93decb007dddab212a3c88781b0
 
-##Release 2013-04-23
+## Release 2013-04-23
 
 Changes in this release include:
 
@@ -178,7 +178,7 @@ b6881741f9f9988346a73bfeccb0299941dc117349753f0ef3f23ee86f06c1b5
 [sepolgen-1.1.9.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20130423/sepolgen-1.1.9.tar.gz)
 8a1c6d3a78c9b6ad3555c74def555f65a62950bf21c111c585bfc382fec3a645
 
-##Release 2012-09-24
+## Release 2012-09-24
 
 Changes in this release include:
 
@@ -210,7 +210,7 @@ Changes in this release include:
 [sepolgen-1.1.8.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20120924/sepolgen-1.1.8.tar.gz)
 b5f56130619672b782658c0c9e32d621a1dcaaa6f7d3cffc10f47c4e5a625aeb
 
-##Release 2012-02-16
+## Release 2012-02-16
 
 Changes in this release include:
 
@@ -238,7 +238,7 @@ Changes in this release include:
 
 [sepolgen-1.1.5](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20120216/sepolgen-1.1.5.tar.gz)
 
-##Release 2011-07-27
+## Release 2011-07-27
 
 New features in this release include:
 
@@ -273,7 +273,7 @@ New features in this release include:
 
 [sepolgen-1.1.0](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20110727/devel/sepolgen-1.1.0.tar.gz)
 
-##Release 2010-12-21
+## Release 2010-12-21
 
 New features in this release include:
 
@@ -298,7 +298,7 @@ New features in this release include:
 
 [sepolgen-1.0.23](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20101221/devel/sepolgen-1.0.23.tar.gz)
 
-##Release 2010-05-25
+## Release 2010-05-25
 
 New features in this release include:
 
@@ -366,7 +366,7 @@ New features in this release include:
 
 [sepolgen-1.0.17](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20090731/devel/sepolgen-1.0.17.tar.gz)
 
-##Release 2009-04-03
+## Release 2009-04-03
 
 This is primarily a bug fix release. New features included are:
 
@@ -387,8 +387,7 @@ Note: the 1.0 stable branch will no longer have releases.
 
 [sepolgen-1.0.16](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20090403/devel/sepolgen-1.0.16.tar.gz)
 
-Release 2008-09-09
-------------------
+## Release 2008-09-09
 
 This is primarily a bug fix release. New features included are:
 
