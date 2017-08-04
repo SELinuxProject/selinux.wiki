@@ -51,20 +51,20 @@ transitions to occur under no_new_privs (NNP) or on nosuid mounts if
 the corresponding permission (nnp_transition for NNP,
 nosuid_transition for nosuid; both in the newly defined process2
 security class / access vector) is allowed between the old and new
-contexts.  This change was motivated by the increasing use of NNP by
-systemd for confining system services and the desire to be able to
-leverage NNP/nosuid-provided protections in combination with SELinux
-rather than having to make undesirable tradeoffs in security. With
-this policy capability enabled and the corresponding permissions
-allowed where required, it should be possible to use upstream systemd
-unit files without modification on SELinux-enabled systems.
-NB: Allowing nnp_transition between two contexts opens up the
-potential for the old context to subvert the new context by
-installing seccomp filters before the execve.  Allowing
-nosuid_transition between two contexts opens up the potential for
-a context transition to occur on a file from an untrusted
-filesystem (e.g. removable media or remote filesystem).  Use with
-care.
+contexts.  Linux kernel support for this policy capability is expected
+to be included in Linux v4.14 and later.  This change was motivated by
+the increasing use of NNP by systemd for confining system services and
+the desire to be able to leverage NNP/nosuid-provided protections in
+combination with SELinux rather than having to make undesirable
+tradeoffs in security. With this policy capability enabled and the
+corresponding permissions allowed where required, it should be
+possible to use upstream systemd unit files without modification on
+SELinux-enabled systems.  NB: Allowing nnp_transition between two
+contexts opens up the potential for the old context to subvert the new
+context by installing seccomp filters before the execve.  Allowing
+nosuid_transition between two contexts opens up the potential for a
+context transition to occur on a file from an untrusted filesystem
+(e.g. removable media or remote filesystem).  Use with care.
 
 * checkpolicy now supports generating CIL or policy.conf from a
 kernel binary policy.  Sample usage is checkpolicy -M -C -b policy.N -o
