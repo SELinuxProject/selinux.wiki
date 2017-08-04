@@ -6,6 +6,8 @@ sha256sum output for each tarball is provided below.
 
 ## Release 2017-08-04
 
+[Release Notes](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170804/RELEASE-20170824.txt)
+
 [full log](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170804/log-20170824.txt)
 
 [short log](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20170804/shortlog-20170824.txt)
