@@ -92,14 +92,15 @@ behaviors in checkpolicy and secilc.
 * checkpolicy/checkmodule now treats it as an error if a type is
 declared as an attribute or vice versa in a require block.  Such
 mismatches between declarations and require statements are an error in
-policy and should be corrected in policy; refpolicy master should
-already be fixed.
+policy and should be corrected in policy; refpolicy master and
+the refpolicy 2.20170805 release should already be fixed.
 
 * A change to libsepol-internal data structures breaks the build of
 setools4.  This is fixed by setools4 commit
-743d2a0eaaae7d99302dd3099549ca7ad868eab on the master branch.  The
-change was to align the libsepol structures with the kernel in order to
-allow direct comparison of libsepol-generated policy files against
+743d2a0eaaae7d99302dd3099549ca7ad868eab on the master branch, and
+included in the setools 4.1.1 release.  The change was to align the
+libsepol structures with the kernel in order to allow direct
+comparison of libsepol-generated policy files against
 /sys/fs/selinux/policy after normalizing them through checkpolicy.
 
 * audit2why now understands type bounds failures and reports them as
