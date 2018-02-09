@@ -7,14 +7,14 @@ This list is being migrated to https://github.com/SELinuxProject/selinux-kernel/
 
 At the moment most of the work items have been taken from an older SELinux todo list which was not well maintained, and as a result many of the items are no longer applicable.  We will be going through this older list to capture items that are still relevant, moving them to the "New Items" list below, but this will likely take some time.
 
-##New Items
+## New Items
 * **Improve the scripts/selinux/mdp script to generate a more useful and flexible minimal policy**
 * **Develop a mechanism to automatically detect new syscalls in RC kernels and determine SELinux coverage**
 * **APIs for getting and setting security contexts of IPC objects**
 * **Ensure that socket context is kept consistent on socket inode and sock structures**
 * **Increased granularity for Generic Netlink access controls**
 
-##Carryover Items from the Old List
+## Carryover Items from the Old List
 * Revoke memory-mapped file access upon policy change or setxattr.
 
 > PM: How feasible is this?
