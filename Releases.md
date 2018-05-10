@@ -12,7 +12,7 @@ sha256sum output for each tarball is provided below.
 
 [short log](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180510/shortlog-20180510.txt)
 
-checkpolicy-2.8-rc3.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180510/checkpolicy-2.8-rc3.tar.gz) 9557e4beee7a337132a4a5650f1579f03c0bf385b2734b61835053e2edc4115d
+[checkpolicy-2.8-rc3.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180510/checkpolicy-2.8-rc3.tar.gz) 9557e4beee7a337132a4a5650f1579f03c0bf385b2734b61835053e2edc4115d
 
 [libselinux-2.8-rc3.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180510/libselinux-2.8-rc3.tar.gz) f02438051faf1273de1ae7b2bc7ca0cda3789986e74607a71cfbd840b03efc21
 
