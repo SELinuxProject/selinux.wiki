@@ -1,4 +1,4 @@
-RELEASE 2.8-rc3
+RELEASE 20180524 (2.8)
 
 User-visible changes:
 
