@@ -4,40 +4,39 @@ Releases from the SELinux userspace project are in the form of source
 tarballs. For binary packages please refer to your distribution. The
 sha256sum output for each tarball is provided below.
 
-## Release Candidate 2.8-rc3
+## Release 2018-05-24
 
-[Release Notes](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180510/RELEASE-20180510.txt)
+[Release Notes](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180524/RELEASE-20180524.txt)
 
-[full log](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180510/log-20180510.txt)
+[full log](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180524/log-20180524.txt)
 
-[short log](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180510/shortlog-20180510.txt)
+[short log](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180524/shortlog-20180524.txt)
+## Release 2018-05-24
+[checkpolicy-2.8.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180524/checkpolicy-2.8.tar.gz) 9dec811c24b88e58c3bf741365eacf1dbb945531a2fcb8f284aacf68098194c8
 
-[checkpolicy-2.8-rc3.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180510/checkpolicy-2.8-rc3.tar.gz) 9557e4beee7a337132a4a5650f1579f03c0bf385b2734b61835053e2edc4115d
+[libselinux-2.8.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180524/libselinux-2.8.tar.gz) 31db96ec7643ce10912b3c3f98506a08a9116dcfe151855fd349c3fda96187e1
 
-[libselinux-2.8-rc3.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180510/libselinux-2.8-rc3.tar.gz) f02438051faf1273de1ae7b2bc7ca0cda3789986e74607a71cfbd840b03efc21
+[libsemanage-2.8.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180524/libsemanage-2.8.tar.gz) 1c0de8d2c51e5460926c21e371105c84a39087dfd8f8e9f0cc1d017e4cbea8e2
 
-[libsemanage-2.8-rc3.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180510/libsemanage-2.8-rc3.tar.gz) eec0b4f456e19af2ffb914395bf7cafe4fd71c966386b546c652968f41d6a5ed
+[libsepol-2.8.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180524/libsepol-2.8.tar.gz) 3ad6916a8352bef0bad49acc8037a5f5b48c56f94e4cb4e1959ca475fa9d24d6
 
-[libsepol-2.8-rc3.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180510/libsepol-2.8-rc3.tar.gz) b6771cff179cf0c8795eb8031484b1df15cb8c5e8a5c3d4dd3395ca3b93951d5
+[mcstrans-2.8.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180524/mcstrans-2.8.tar.gz) ec6ea65660550ed6bbd2a834725ba7526ac53599753d7b95072e4afd4afc14e4
 
-[mcstrans-2.8-rc3.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180510/mcstrans-2.8-rc3.tar.gz) 0f1bbeaf693c5360386bec2a63074e0c4088e70758a1b013113d75faca12bea9
+[policycoreutils-2.8.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180524/policycoreutils-2.8.tar.gz) 986553a235f27bee7ad7c2b7c35ea51eb2ee68e2cf03b661b1585de101bc1099
 
-[policycoreutils-2.8-rc3.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180510/policycoreutils-2.8-rc3.tar.gz) d57c0dad48851a588fc14d600a7fcdea31264a05ac5fb6552be9b588e6e89acb
+[restorecond-2.8.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180524/restorecond-2.8.tar.gz) 323cab1128e5308cd85fea0e5c98e3c8973e1ada0b659f2fce76187e192271bf
 
-[restorecond-2.8-rc3.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180510/restorecond-2.8-rc3.tar.gz) 992ed5b9003dbe8730f9c3219dc5c8f8e8a6de5fd33022933d2964533e20b422
+[secilc-2.8.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180524/secilc-2.8.tar.gz) cfe15f2e06b3013c9dfc46cf42234ff07fb61866c4c29d739eb8858f83b214d4
 
-[secilc-2.8-rc3.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180510/secilc-2.8-rc3.tar.gz) 5d2a3adb82fda101478b1bf5e30d9de90850ab5389de980d1632abcef538787a
+[selinux-dbus-2.8.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180524/selinux-dbus-2.8.tar.gz) 3339cb9cd77579bab6158afc054409c3bf952e282ef957ea732b19c9f4697bc6
 
-[selinux-dbus-2.8-rc3.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180510/selinux-dbus-2.8-rc3.tar.gz) a6692408e5e92f4464907730b84c6163413c3c09c311a6f15226ef862c5fedf3
+[selinux-gui-2.8.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180524/selinux-gui-2.8.tar.gz) 17acd3004f01f92b288cc1322317d7964f5039fb26ba1542b6713a7147a2351d
 
-[selinux-gui-2.8-rc3.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180510/selinux-gui-2.8-rc3.tar.gz) f2bc5551855f0790df89f26d17609841919b77264fa27eebd06fa81068a9d880
+[selinux-python-2.8.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180524/selinux-python-2.8.tar.gz) e69f5e24820cb247a3d881a9c90efba1e64d76af863c82fb81bc3b87ed71e238
 
-[selinux-python-2.8-rc3.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180510/selinux-python-2.8-rc3.tar.gz) 8bb4de21bafa92a26e11967285b321018d456d732b0bd3e9a2591ff146f76817
+[selinux-sandbox-2.8.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180524/selinux-sandbox-2.8.tar.gz) 025f84f76e07b7bfc9ba1e9215f4ddb646d41a2e935a65e07560feaa6fc20ef3
 
-[selinux-sandbox-2.8-rc3.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180510/selinux-sandbox-2.8-rc3.tar.gz) 7ddb40cd7405285afdd7ae4addf5f0fab7917337f52cc5fc0e680324abe03ef7
-
-[semodule-utils-2.8-rc3.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180510/semodule-utils-2.8-rc3.tar.gz) 33cedd6d95d44a57402b894aa210800ddfe5321e47d52896ad735de466ad2a7e
-
+[semodule-utils-2.8.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180524/semodule-utils-2.8.tar.gz) 44f59c13070c637440b143ceab4dfe1efb9018b1e47828dd8789def74c1ccadf
 
 ## Release 2017-08-04
 
