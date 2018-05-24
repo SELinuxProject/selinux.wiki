@@ -4,14 +4,14 @@ Releases from the SELinux userspace project are in the form of source
 tarballs. For binary packages please refer to your distribution. The
 sha256sum output for each tarball is provided below.
 
-## Release 2018-05-24
+## Release 20180524 / 2.8
 
 [Release Notes](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180524/RELEASE-20180524.txt)
 
 [full log](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180524/log-20180524.txt)
 
 [short log](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180524/shortlog-20180524.txt)
-## Release 2018-05-24
+
 [checkpolicy-2.8.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180524/checkpolicy-2.8.tar.gz) 9dec811c24b88e58c3bf741365eacf1dbb945531a2fcb8f284aacf68098194c8
 
 [libselinux-2.8.tar.gz](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180524/libselinux-2.8.tar.gz) 31db96ec7643ce10912b3c3f98506a08a9116dcfe151855fd349c3fda96187e1
