@@ -15,7 +15,7 @@ information on mailing lists, documentation, and other resources.
 ## Reporting Bugs
 
 All bugs and patches should be submitted to the [SELinux mailing
-list](https://www.nsa.gov/what-we-do/research/selinux/mailing-list.shtml) at selinux@tycho.nsa.gov.
+list](https://lore.kernel.org/selinux) at selinux@vger.kernel.org.
 
 When reporting bugs please include versions of SELinux related libraries and
 tools (libsepol, libselinux, libsemanage, checkpolicy). If you are
@@ -40,7 +40,7 @@ $ make DESTDIR=~/obj install install-pywrap
 
 After obtaining the code of the repository (see below), create a patch
 against the repository, and post that patch to the [SELinux mailing
-list](https://www.nsa.gov/research/selinux/list.shtml) at selinux@tycho.nsa.gov. When preparing
+list](https://lore.kernel.org/selinux) at selinux@vger.kernel.org. When preparing
 patches, please follow these guidelines:
 
 -   Patches should apply with -p1
