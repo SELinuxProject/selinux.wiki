@@ -4,6 +4,40 @@ Releases from the SELinux userspace project are in the form of source
 tarballs. For binary packages please refer to your distribution. The
 sha256sum output for each tarball is provided below.
 
+## Release 2019-01-25
+
+[Release Notes](https://github.com/SELinuxProject/selinux/releases/download/20190125/RELEASE-20190125.txt)
+
+[full log](https://github.com/SELinuxProject/selinux/releases/download/20190125/log-20190125.txt)
+
+[short log](https://github.com/SELinuxProject/selinux/releases/download/20190125/shortlog-20190125.txt)
+
+[checkpolicy-2.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20190125/checkpolicy-2.9-rc1.tar.gz) 92445df50229da324cc890d76fd14d997f4527b653f16ec2db3e926b81856b98
+
+[libselinux-2.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20190125/libselinux-2.9-rc1.tar.gz) b08919fc2b8a75fbdf0b9b2d848b277aac0d8ce6cbdfd6a3b330ed55dbb26294
+
+[libsemanage-2.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20190125/libsemanage-2.9-rc1.tar.gz) c2b76e3fa3f7237b2d118b81ad1858eba6e466c80ee9c6a41b9ff9f20e716a71
+
+[libsepol-2.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20190125/libsepol-2.9-rc1.tar.gz) ce3cecbb801803f6f4cef4b57939c5c12ef96dba883a6307500602aa7ffa69d0
+
+[mcstrans-2.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20190125/mcstrans-2.9-rc1.tar.gz) 165d93f5c2aeb2b29d5366fee145d4781dbf997c0f3d2584a0aa3d4fd8df80fe
+
+[policycoreutils-2.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20190125/policycoreutils-2.9-rc1.tar.gz) 1e06aab0f10e218be072e8c0971648b2d3489ef17b836ace7682404cea96851d
+
+[restorecond-2.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20190125/restorecond-2.9-rc1.tar.gz) 566a34ffce1ec2f15f46cb96a252aff6962527eec02f2275656775dc4d03a20b
+
+[secilc-2.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20190125/secilc-2.9-rc1.tar.gz) 46ce7004d461d80f825b97be96ee13bb6d706dd033ddc7b87b31e53c4f366f24
+
+[selinux-dbus-2.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20190125/selinux-dbus-2.9-rc1.tar.gz) 9107b3ce557390d37fd74d10bbcac895ee69cdc66c9db117f7a5f6dabbeb5a7d
+
+[selinux-gui-2.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20190125/selinux-gui-2.9-rc1.tar.gz) ab767d16572f5679eb7ae6c8df67f8ca393d3a6a07a311e8c4a35b5153870dea
+
+[selinux-python-2.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20190125/selinux-python-2.9-rc1.tar.gz) 12ccd8d8073263b188bb5f63c1caf9b66ba6f5a3f68a4af584cc5454580d37b4
+
+[selinux-sandbox-2.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20190125/selinux-sandbox-2.9-rc1.tar.gz) db08cf30e99c4d6fae9564c9d0e3a0b8ff1019857bf38e4f2fd0b04cfa39a6c0
+
+[semodule-utils-2.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20190125/semodule-utils-2.9-rc1.tar.gz) da52834b4d9663fbaaa88296c54d392e380b8728e1a112273ceb4a4c5fc9a1b7
+
 ## Release 20180524 / 2.8
 
 [Release Notes](https://raw.githubusercontent.com/wiki/SELinuxProject/selinux/files/releases/20180524/RELEASE-20180524.txt)
