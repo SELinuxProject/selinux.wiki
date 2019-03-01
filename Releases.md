@@ -39,7 +39,7 @@ sha256sum output for each tarball is provided below.
 [semodule-utils-2.9-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20190301/semodule-utils-2.9-rc2.tar.gz) b02a2481c493dc0ae5b505d28aec4d546efc86ebc7ac2e820d97322eda235146
 
 
-## Release 2019-01-25
+## Release 2019-01-25 / 2.9-rc1
 
 [Release Notes](https://github.com/SELinuxProject/selinux/releases/download/20190125/RELEASE-20190125.txt)
 
