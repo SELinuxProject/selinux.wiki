@@ -4,74 +4,39 @@ Releases from the SELinux userspace project are in the form of source
 tarballs. For binary packages please refer to your distribution. The
 sha256sum output for each tarball is provided below.
 
-## Release 2019-11-22 / 3.0-rc2
+## Release 2019-12-04 / 3.0
 
-[Release Notes](https://github.com/SELinuxProject/selinux/releases/download/20191122/RELEASE-20191122.txt)
+[Release Notes](https://github.com/SELinuxProject/selinux/releases/download/20191204/RELEASE-20191204.txt)
 
-[full log](https://github.com/SELinuxProject/selinux/releases/download/20191122/log-20191122.txt)
+[full log](https://github.com/SELinuxProject/selinux/releases/download/20191204/log-20191204.txt)
 
-[short log](https://github.com/SELinuxProject/selinux/releases/download/20191122/shortlog-20191122.txt)
+[short log](https://github.com/SELinuxProject/selinux/releases/download/20191204/shortlog-20191204.txt)
 
-[checkpolicy-3.0-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191122/checkpolicy-3.0-rc2.tar.gz) 2528452c77fefb67060dc3c130be1497cd728b44cacd5755dc746e232098f004
+[checkpolicy-3.0.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191204/checkpolicy-3.0.tar.gz) c88c719a141dd5c1202d49c378c7f063349d630522d5e04dc6e0c53da81aa4f8
 
-[libselinux-3.0-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191122/libselinux-3.0-rc2.tar.gz) 5410a3b643342769164986e58f94fec17c5a8e216e922612e96dbbf5e9b305e8
+[libselinux-3.0.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191204/libselinux-3.0.tar.gz) 2ea2b30f671dae9d6b1391cbe8fb2ce5d36a3ee4fb1cd3c32f0d933c31b82433
 
-[libsemanage-3.0-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191122/libsemanage-3.0-rc2.tar.gz) fb0748f902200b27b9a06d34c754265daebbb897d7b2e298cffbc999b2fdf532
+[libsemanage-3.0.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191204/libsemanage-3.0.tar.gz) a497b0720d54eac427f1f3f618eed417e50ed8f4e47ed0f7a1d391bd416e84cf
 
-[libsepol-3.0-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191122/libsepol-3.0-rc2.tar.gz) c6e0c1df0f82af7035a45866bb1c3d4a18322fa3903c1f7af2dbe3c003478aa9
+[libsepol-3.0.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191204/libsepol-3.0.tar.gz) 5b7ae1881909f1048b06f7a0c364c5c8a86ec12e0ec76e740fe9595a6033eb79
 
-[mcstrans-3.0-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191122/mcstrans-3.0-rc2.tar.gz) fdeb4fc1b7fb8d876598e9d77733c38db5586a47f6af0c14c228111a1ed1c42d
+[mcstrans-3.0.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191204/mcstrans-3.0.tar.gz) 0992b8e7c4de1ba5f98a82547b02418370be5a5f588fc6d5f1cd2c7824bda87e
 
-[policycoreutils-3.0-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191122/policycoreutils-3.0-rc2.tar.gz) 9707f463d998bfd976027f4724968daa8c1bc48814e18252f41164f99ce29013
+[policycoreutils-3.0.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191204/policycoreutils-3.0.tar.gz) 3379c9bd722e36be9bf8856c6fa373bfa9b33305ac9da5fc807cfe7fa605f489
 
-[restorecond-3.0-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191122/restorecond-3.0-rc2.tar.gz) 4793439cbfdeabbbbf69884d9d6d7d2395ce7f47057622f9fd391fb6f57f8dfb
+[restorecond-3.0.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191204/restorecond-3.0.tar.gz) 32a92c9f4bf48c613f9f467ced58d8c369eec8892239cd44d5d0e139b41926dc
 
-[secilc-3.0-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191122/secilc-3.0-rc2.tar.gz) 4a4fb6bf58a80107b93dccc652eb2b19824feba8a5cd85ed5a099874d8c658f5
+[secilc-3.0.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191204/secilc-3.0.tar.gz) 78fafc4a8a8a212663d3d1e181047f5605430f0a0577ff772a4bb7fecd2b42b0
 
-[selinux-dbus-3.0-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191122/selinux-dbus-3.0-rc2.tar.gz) 6f701ea682bbad5f2403ddcde77fe756508107008e1c0589787e60f08c576a00
+[selinux-dbus-3.0.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191204/selinux-dbus-3.0.tar.gz) 95d75603444c3eeaebf25da3de6febb6e1567d5f5d93cde5a4b73c88ef6c4f28
 
-[selinux-gui-3.0-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191122/selinux-gui-3.0-rc2.tar.gz) e408dd58571e7407a4f5d040c3bf293aedb7472a6458f3bd66aae4e98b47faeb
+[selinux-gui-3.0.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191204/selinux-gui-3.0.tar.gz) e9e9b599950a30857b0954bf10853ea50efb7de68a5ae756a27b8d03ccc44348
 
-[selinux-python-3.0-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191122/selinux-python-3.0-rc2.tar.gz) d0be504cdb725f4dbc045513e4a5fabf23d3592db4485841de79fa98de44ec32
+[selinux-python-3.0.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191204/selinux-python-3.0.tar.gz) 43c08fa881ccc64251d396b1ac6c56b354bf98421b4ec937d54a8db190135494
 
-[selinux-sandbox-3.0-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191122/selinux-sandbox-3.0-rc2.tar.gz) d8ffa6739bedb9cdb56853380347fe106e3cd7c472508cdd8d067da844a3b46d
+[selinux-sandbox-3.0.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191204/selinux-sandbox-3.0.tar.gz) 66fb4ea3a9e3d1e6004f13666b8390be751dd226a8496b995ed0332788758d0a
 
-[semodule-utils-3.0-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191122/semodule-utils-3.0-rc2.tar.gz) c32744321d06372354f955a97e2e8631611cdc970da50220b069c03195568fbd
-
-
-## Release 2019-10-31 / 3.0-rc1
-
-[Release Notes](https://github.com/SELinuxProject/selinux/releases/download/20191031/RELEASE-20191031.txt)
-
-[full log](https://github.com/SELinuxProject/selinux/releases/download/20191031/log-20191031.txt)
-
-[short log](https://github.com/SELinuxProject/selinux/releases/download/20191031/shortlog-20191031.txt)
-
-[checkpolicy-3.0-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191031/checkpolicy-3.0-rc1.tar.gz) 853415ed20b6288c5049e90b38a58e0abc9edda47887fd7073680cf2d76992ed
-
-[libselinux-3.0-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191031/libselinux-3.0-rc1.tar.gz) 973b690c5bc3faa35600689f26cc7a7147b41e57c2c8ddeb3a99978202108681
-
-[libsemanage-3.0-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191031/libsemanage-3.0-rc1.tar.gz) b6f85a009fa967fad04c92fcf7cbab30629cc7b1ae6ab03394d3eb62da5cca0d
-
-[libsepol-3.0-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191031/libsepol-3.0-rc1.tar.gz) 94240759783744efde424d884e3de8ffb7375a35b854497069fa053eb6f23fd1
-
-[mcstrans-3.0-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191031/mcstrans-3.0-rc1.tar.gz) b1eed89ee4aa0a13139f440e4c79e3d61aa62aed0b44f5bab717d8d6983eca3f
-
-[policycoreutils-3.0-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191031/policycoreutils-3.0-rc1.tar.gz) c7879a087056040ec13b3159b3b0d76ad4a4c7d6cb0bc3c2e385fdf9906b72fc
-
-[restorecond-3.0-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191031/restorecond-3.0-rc1.tar.gz) a1e032999356fd2f3c55a032033121b6942896645a8be98716e21eb254f7441f
-
-[secilc-3.0-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191031/secilc-3.0-rc1.tar.gz) fc565542d74ff8475e3509934844aaa76264b59fa7dd5e9ef44a17d5537f5b8d
-
-[selinux-dbus-3.0-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191031/selinux-dbus-3.0-rc1.tar.gz) 1f9afd4699df35d65bc60897122ea1e5455279eae9f771e79fdb65a1688155bb
-
-[selinux-gui-3.0-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191031/selinux-gui-3.0-rc1.tar.gz) 98a6861aa6bea3331f6280ff867c93d704a8caba70de4c351cc4650dbe05650c
-
-[selinux-python-3.0-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191031/selinux-python-3.0-rc1.tar.gz) 7d22a99532f8b127a8c67c17fe694cd8485647a527ca160d92292103d4cdd411
-
-[selinux-sandbox-3.0-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191031/selinux-sandbox-3.0-rc1.tar.gz) d6d41f922900aae6f9e52afb264695e81c3620c36b825d2b002a828b99ada051
-
-[semodule-utils-3.0-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191031/semodule-utils-3.0-rc1.tar.gz) d58fa3ea84e876bd80d2edc7739360df9c538352617774ae54e559e045c6e9e6
+[semodule-utils-3.0.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/20191204/semodule-utils-3.0.tar.gz) 14ee2db21f36766ffbbb65770f8e7236d21675db9f0f5d40f50974711da598cf
 
 ## Release 2019-03-15 / 2.9
 
