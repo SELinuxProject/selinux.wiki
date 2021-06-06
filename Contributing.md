@@ -14,7 +14,7 @@ information on mailing lists, documentation, and other resources.
 
 ## IRC
 
-The official SELinux IRC channel is \#selinux on [Libera.Chat](https://libera.chat/)
+The official SELinux IRC channel is [\#selinux](https://web.libera.chat/?channel=#selinux) on [Libera.Chat](https://libera.chat/)
 
 ## Reporting Bugs
 
