@@ -12,6 +12,10 @@ See the selinuxproject.org [user resources
 page](http://selinuxproject.org/page/User_Resources) for more
 information on mailing lists, documentation, and other resources.
 
+## IRC
+
+The official SELinux IRC channel is \#selinux on [Libera.Chat](https://libera.chat/)
+
 ## Reporting Bugs
 
 All bugs and patches should be submitted to the [SELinux mailing
