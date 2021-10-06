@@ -4,6 +4,45 @@ Releases from the SELinux userspace project are in the form of source
 tarballs. For binary packages please refer to your distribution. The
 sha256sum output for each tarball is provided below.
 
+## Release 3.3-rc3
+
+[Release Notes](https://github.com/SELinuxProject/selinux/releases/download/3.3-rc3/RELEASE-3.3-rc3.txt)
+
+[full log](https://github.com/SELinuxProject/selinux/releases/download/3.3-rc3/log-3.3-rc3.txt)
+
+[short log](https://github.com/SELinuxProject/selinux/releases/download/3.3-rc3/shortlog-3.3-rc3.txt)
+
+[checkpolicy-3.3-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.3-rc3/checkpolicy-3.3-rc3.tar.gz) 9906da506b6f36904517689d78f2f1779b7b5121b7736e4bc2694c45a1c83224
+
+[libselinux-3.3-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.3-rc3/libselinux-3.3-rc3.tar.gz) 0e39a39c0231081745c5fa7f09d80784c3c7081733193adf667f3ffedf4e910e
+
+[libsemanage-3.3-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.3-rc3/libsemanage-3.3-rc3.tar.gz) c11d06ebf5df69df88d3ab29a5f076a886650831d5afa81cc8a4c82c1db0a55b
+
+[libsepol-3.3-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.3-rc3/libsepol-3.3-rc3.tar.gz) b77ed5f42aa1323085ebfb14f70276e87a1378bf43da4e5edf5bba9bba425729
+
+[mcstrans-3.3-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.3-rc3/mcstrans-3.3-rc3.tar.gz) 436e556d5dd9a77cb5ef2d876f31a16b479ede1315bc5da28ae641632944be77
+
+[policycoreutils-3.3-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.3-rc3/policycoreutils-3.3-rc3.tar.gz) a22948a4e337e905e15ac24ba1495a463eff095d6629b19015dda3f4019f56e5
+
+[restorecond-3.3-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.3-rc3/restorecond-3.3-rc3.tar.gz) 5252b6c49297771234941db71649a2a9b18eb14cfb38a71fba1d47360c236607
+
+[secilc-3.3-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.3-rc3/secilc-3.3-rc3.tar.gz) 1851b975fd44646c6b270082bfed9bf0e1008056977bec684a31180f6da0da05
+
+[selinux-dbus-3.3-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.3-rc3/selinux-dbus-3.3-rc3.tar.gz) 9292b3f979c074ed0b5fe6ec848ba4b5ae7fae1cf9db6983e6d71d9ca0adf2fc
+
+[selinux-gui-3.3-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.3-rc3/selinux-gui-3.3-rc3.tar.gz) 6d90069f31a03e42d105adeff4a8c889ae0449630408d79128a56efaa5888b8f
+
+[selinux-python-3.3-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.3-rc3/selinux-python-3.3-rc3.tar.gz) ecdb47024fb49092bffc25f28bd26c4ede4d006c9156645fb59ae3d754e21152
+
+[selinux-sandbox-3.3-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.3-rc3/selinux-sandbox-3.3-rc3.tar.gz) 802e2e78e5139dd27dd4b9c4fffec9e121ca4f5fc1e1d4e2e8fd5b9a9c4838d9
+
+[semodule-utils-3.3-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.3-rc3/semodule-utils-3.3-rc3.tar.gz) 4a6d2fed795c177f16502c89dc3d3dac52ef171c990e4cf4d8c218a5f7b6fb9f
+
+### Source repository snapshot
+
+[selinux-3.3-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.3-rc3/selinux-3.3-rc3.tar.gz) 667451baa9599dce10fe7b3543b497b0aabdee9a37021d4ebc7c57b44527aa7d
+
+
 ## Release 3.3-rc2
 
 [Release Notes](https://github.com/SELinuxProject/selinux/releases/download/3.3-rc2/RELEASE-3.3-rc2.txt)
