@@ -4,161 +4,57 @@ Releases from the SELinux userspace project are in the form of source
 tarballs. For binary packages please refer to your distribution. The
 sha256sum output for each tarball is provided below.
 
-## Release 3.4-rc3
+## Release 3.4
 
-[Release Notes](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/RELEASE-3.4-rc3.txt)
+[Release Notes](https://github.com/SELinuxProject/selinux/releases/download/3.4/RELEASE-3.4.txt)
 
-[full log](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/log-3.4-rc3.txt)
+[full log](https://github.com/SELinuxProject/selinux/releases/download/3.4/log-3.4.txt)
 
-[short log](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/shortlog-3.4-rc3.txt)
+[short log](https://github.com/SELinuxProject/selinux/releases/download/3.4/shortlog-3.4.txt)
 
-[checkpolicy-3.4-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/checkpolicy-3.4-rc3.tar.gz) sha256:070a0e710707c12a86133e296608af4d604d68a75ad6304d74951b935fafcbf4 \
-[checkpolicy-3.4-rc3.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/checkpolicy-3.4-rc3.tar.gz.asc)
+[checkpolicy-3.4.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4/checkpolicy-3.4.tar.gz) sha256:293851b97642cbdb1040b801a2ca6edd9f7e462031ceb472c97c2e095b9572d7 \
+[checkpolicy-3.4.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4/checkpolicy-3.4.tar.gz.asc)
 
-[libselinux-3.4-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/libselinux-3.4-rc3.tar.gz) sha256:56ce253b0f9286bbe3db40f63c2846dbf8a66e5bfa89f0344c706ce072035e92 \
-[libselinux-3.4-rc3.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/libselinux-3.4-rc3.tar.gz.asc)
+[libselinux-3.4.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4/libselinux-3.4.tar.gz) sha256:77c294a927e6795c2e98f74b5c3adde9c8839690e9255b767c5fca6acff9b779 \
+[libselinux-3.4.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4/libselinux-3.4.tar.gz.asc)
 
-[libsemanage-3.4-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/libsemanage-3.4-rc3.tar.gz) sha256:8a5561815c577daa503f2b65d24b4ea47e4457b597e23557374de8c5b0f4c979 \
-[libsemanage-3.4-rc3.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/libsemanage-3.4-rc3.tar.gz.asc)
+[libsemanage-3.4.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4/libsemanage-3.4.tar.gz) sha256:93b423a21600b8e3fb59bb925d4583d1258f45bebf63c29bde304dfd3d52efd6 \
+[libsemanage-3.4.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4/libsemanage-3.4.tar.gz.asc)
 
-[libsepol-3.4-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/libsepol-3.4-rc3.tar.gz) sha256:e87ff22e03d13e1d0083fd9a14c768c77f5693f1aea56a0389b5e9ce7b67cc3a \
-[libsepol-3.4-rc3.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/libsepol-3.4-rc3.tar.gz.asc)
+[libsepol-3.4.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4/libsepol-3.4.tar.gz) sha256:fc277ac5b52d59d2cd81eec8b1cccd450301d8b54d9dd48a993aea0577cf0336 \
+[libsepol-3.4.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4/libsepol-3.4.tar.gz.asc)
 
-[mcstrans-3.4-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/mcstrans-3.4-rc3.tar.gz) sha256:aaa12df96ac1e72a15dd366b8528ba61ffafc69d1e8292873e306321039fb0f5 \
-[mcstrans-3.4-rc3.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/mcstrans-3.4-rc3.tar.gz.asc)
+[mcstrans-3.4.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4/mcstrans-3.4.tar.gz) sha256:4fc497fae7b80901100b58528eb198fb243daf621a6f4dbc5f391e810dc8c384 \
+[mcstrans-3.4.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4/mcstrans-3.4.tar.gz.asc)
 
-[policycoreutils-3.4-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/policycoreutils-3.4-rc3.tar.gz) sha256:c23c130acd40c63202eec4ca30824cf5f5c988e14dd136e6715dbc7c961eb2cb \
-[policycoreutils-3.4-rc3.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/policycoreutils-3.4-rc3.tar.gz.asc)
+[policycoreutils-3.4.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4/policycoreutils-3.4.tar.gz) sha256:bf049f31a7572a65cb796fa575f56c53327c839027d57782965c1682b33a7108 \
+[policycoreutils-3.4.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4/policycoreutils-3.4.tar.gz.asc)
 
-[restorecond-3.4-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/restorecond-3.4-rc3.tar.gz) sha256:bd70f2f2ed4d438b4b7d337af25cccc8ed46cb3978ad8e6c38560c2b99a658c2 \
-[restorecond-3.4-rc3.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/restorecond-3.4-rc3.tar.gz.asc)
+[restorecond-3.4.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4/restorecond-3.4.tar.gz) sha256:c7ace37dde5aed1eaebfcf43efc32f29a9babb93a430b666c4a5801f0211f5c2 \
+[restorecond-3.4.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4/restorecond-3.4.tar.gz.asc)
 
-[secilc-3.4-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/secilc-3.4-rc3.tar.gz) sha256:1f40a455afa05feb26de2aa9bd9cb00e6dad11f8d21bf288efd21dfc76dbbdd1 \
-[secilc-3.4-rc3.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/secilc-3.4-rc3.tar.gz.asc)
+[secilc-3.4.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4/secilc-3.4.tar.gz) sha256:4e3e17bb54d5dd2fcd3bb2e528ad6571c5ad159f0c119172dd70c9514e962d33 \
+[secilc-3.4.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4/secilc-3.4.tar.gz.asc)
 
-[selinux-dbus-3.4-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/selinux-dbus-3.4-rc3.tar.gz) sha256:d1f577e5c6cbecd77dc7bf82cbb5f403fea255d500b7f93f81baabb161adce4d \
-[selinux-dbus-3.4-rc3.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/selinux-dbus-3.4-rc3.tar.gz.asc)
+[selinux-dbus-3.4.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4/selinux-dbus-3.4.tar.gz) sha256:b8282554199b31f5cd31b3fa25fcf4dbc8d4cb93026dffe91e61a97c4580e58b \
+[selinux-dbus-3.4.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4/selinux-dbus-3.4.tar.gz.asc)
 
-[selinux-gui-3.4-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/selinux-gui-3.4-rc3.tar.gz) sha256:53b67b7f8884f01218fd768b37b655830d7a4f58c96d51c2205e7c4c66fd89f9 \
-[selinux-gui-3.4-rc3.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/selinux-gui-3.4-rc3.tar.gz.asc)
+[selinux-gui-3.4.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4/selinux-gui-3.4.tar.gz) sha256:cebd28d16fbd2cd4f21e5a9dd0f4de122c2014b5b00d8d351eec0890a3488637 \
+[selinux-gui-3.4.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4/selinux-gui-3.4.tar.gz.asc)
 
-[selinux-python-3.4-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/selinux-python-3.4-rc3.tar.gz) sha256:3f6a3ad4609094fbcc844bd6a137162ee2ed173f011fccb1f845151bdb275c06 \
-[selinux-python-3.4-rc3.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/selinux-python-3.4-rc3.tar.gz.asc)
+[selinux-python-3.4.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4/selinux-python-3.4.tar.gz) sha256:1731065a58293b8a598c0f8b182fdd1a278959b1288747fcb17af392496bac32 \
+[selinux-python-3.4.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4/selinux-python-3.4.tar.gz.asc)
 
-[selinux-sandbox-3.4-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/selinux-sandbox-3.4-rc3.tar.gz) sha256:6b518ec14920b4753c5b016b5c57722dca0c98e5bdd02a30d45e45496dbc62cf \
-[selinux-sandbox-3.4-rc3.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/selinux-sandbox-3.4-rc3.tar.gz.asc)
+[selinux-sandbox-3.4.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4/selinux-sandbox-3.4.tar.gz) sha256:544792c6b63b5b5be299296dfc33ed324f2ad40db5a21628259d30d299cf733e \
+[selinux-sandbox-3.4.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4/selinux-sandbox-3.4.tar.gz.asc)
 
-[semodule-utils-3.4-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/semodule-utils-3.4-rc3.tar.gz) sha256:a12ccd87de221158d9202732b6183816e7e72e8d560e0de867b177e67cc7aca2 \
-[semodule-utils-3.4-rc3.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/semodule-utils-3.4-rc3.tar.gz.asc)
-
-### Source repository snapshot
-
-[selinux-3.4-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/selinux-3.4-rc3.tar.gz) sha256:2ef7203616a96f03034542fb35010d6ae975e8fbe041c5f5ec0e3a91d6ccb51a \
-[selinux-3.4-rc3.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc3/selinux-3.4-rc3.tar.gz.asc)
-
-## Release 3.4-rc2
-
-[Release Notes](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/RELEASE-3.4-rc2.txt)
-
-[full log](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/log-3.4-rc2.txt)
-
-[short log](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/shortlog-3.4-rc2.txt)
-
-[checkpolicy-3.4-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/checkpolicy-3.4-rc2.tar.gz) sha256:dd30a4a6d9e092708ea99f6ebb3b53ee606c308f64d88674527efa37943e8fb8 \
-[checkpolicy-3.4-rc2.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/checkpolicy-3.4-rc2.tar.gz.asc) 
-
-[libselinux-3.4-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/libselinux-3.4-rc2.tar.gz) sha256:84fcdc21aa5f11af4188f134e404068315e52271a78d0e8da98ae780515d9aa8 \
-[libselinux-3.4-rc2.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/libselinux-3.4-rc2.tar.gz.asc) 
-
-[libsemanage-3.4-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/libsemanage-3.4-rc2.tar.gz) sha256:479f4b40df6f327ec27dabb3a9d6743bf29ee99deb9d04e6942b430f16ed059e \
-[libsemanage-3.4-rc2.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/libsemanage-3.4-rc2.tar.gz.asc) 
-
-[libsepol-3.4-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/libsepol-3.4-rc2.tar.gz) sha256:1482736f06aa41e68caadd0ba42ad8208ebcca555d47a094ba45acf3a37666bb \
-[libsepol-3.4-rc2.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/libsepol-3.4-rc2.tar.gz.asc) 
-
-[mcstrans-3.4-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/mcstrans-3.4-rc2.tar.gz) sha256:645f4e5fc1c9321c7b001df1c98910ea5e703ef31f28a3b6008e3ca2d0d5542c \
-[mcstrans-3.4-rc2.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/mcstrans-3.4-rc2.tar.gz.asc) 
-
-[policycoreutils-3.4-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/policycoreutils-3.4-rc2.tar.gz) sha256:529a03d374e0ffd7abc74fe7c29b47468add8f0d4a178841457a31371e972e56 \
-[policycoreutils-3.4-rc2.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/policycoreutils-3.4-rc2.tar.gz.asc) 
-
-[restorecond-3.4-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/restorecond-3.4-rc2.tar.gz) sha256:921359d143489cf08c1e78240a5bf7c25159ac4893320e3bd48996c74b011e8c \
-[restorecond-3.4-rc2.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/restorecond-3.4-rc2.tar.gz.asc) 
-
-[secilc-3.4-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/secilc-3.4-rc2.tar.gz) sha256:1bd6c35c4da9281f58152097b8773b5d0649647c9bcda47e4356961910eea948 \
-[secilc-3.4-rc2.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/secilc-3.4-rc2.tar.gz.asc) 
-
-[selinux-dbus-3.4-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/selinux-dbus-3.4-rc2.tar.gz) sha256:022964a89df44ab639a5058782bcc6701ef6d9647457e8eee9e880139a4263d5 \
-[selinux-dbus-3.4-rc2.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/selinux-dbus-3.4-rc2.tar.gz.asc) 
-
-[selinux-gui-3.4-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/selinux-gui-3.4-rc2.tar.gz) sha256:cc94a4ba8d7bde53bf2e83666d13c3484e76930894ad8fae71e4ccc51860397f \
-[selinux-gui-3.4-rc2.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/selinux-gui-3.4-rc2.tar.gz.asc) 
-
-[selinux-python-3.4-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/selinux-python-3.4-rc2.tar.gz) sha256:7e763c7eff4e173fc5b2228db7dfaa9e04bec4564c14b5395e1ae15317ecbe3d \
-[selinux-python-3.4-rc2.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/selinux-python-3.4-rc2.tar.gz.asc) 
-
-[selinux-sandbox-3.4-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/selinux-sandbox-3.4-rc2.tar.gz) sha256:0af0f2f487d27ff99407b90399d1aed9381186c20467d144abe030e74af4f459 \
-[selinux-sandbox-3.4-rc2.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/selinux-sandbox-3.4-rc2.tar.gz.asc) 
-
-[semodule-utils-3.4-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/semodule-utils-3.4-rc2.tar.gz) sha256:0e3ce1d4e0ff575d00ddc72a640f37e2bb10643b4ecd5a8e5a2a0905461e0832 \
-[semodule-utils-3.4-rc2.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/semodule-utils-3.4-rc2.tar.gz.asc) 
+[semodule-utils-3.4.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4/semodule-utils-3.4.tar.gz) sha256:b0cac665f2d38f1fa9bbcd80ea3418c84dd822692a98475176ff22c92fb38d3a \
+[semodule-utils-3.4.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4/semodule-utils-3.4.tar.gz.asc)
 
 ### Source repository snapshot
 
-[selinux-3.4-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/selinux-3.4-rc2.tar.gz) sha256:0837ac73b04ebf78aa881ee22ed5501ad6a3d3ac04ea84c16ac902d8b91dfeef \
-[selinux-3.4-rc2.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc2/selinux-3.4-rc2.tar.gz.asc)
-
-## Release 3.4-rc1
-
-[Release Notes](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/RELEASE-3.4-rc1.txt)
-
-[full log](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/log-3.4-rc1.txt)
-
-[short log](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/shortlog-3.4-rc1.txt)
-
-[checkpolicy-3.4-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/checkpolicy-3.4-rc1.tar.gz) sha256:a7a2a444664e3581f401510caac2fff0d8e24d142822ea9ab7f4b4bdb7363c8e \
-[checkpolicy-3.4-rc1.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/checkpolicy-3.4-rc1.tar.gz.asc) 
-
-[libselinux-3.4-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/libselinux-3.4-rc1.tar.gz) sha256:d08e3d88f7a3c586715d7bb0ceb330ea2262a6ea6e21459583de923808872b31 \
-[libselinux-3.4-rc1.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/libselinux-3.4-rc1.tar.gz.asc) 
-
-[libsemanage-3.4-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/libsemanage-3.4-rc1.tar.gz) sha256:84b8b560db317d8ab3a10c54f2b79dc7b04f6e2e91db48a97123b59dfa0497d6 \
-[libsemanage-3.4-rc1.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/libsemanage-3.4-rc1.tar.gz.asc) 
-
-[libsepol-3.4-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/libsepol-3.4-rc1.tar.gz) sha256:8312d5b2e2511615b35757eed09c0abab33a264abdc51ee02784f405fcd9697b \
-[libsepol-3.4-rc1.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/libsepol-3.4-rc1.tar.gz.asc) 
-
-[mcstrans-3.4-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/mcstrans-3.4-rc1.tar.gz) sha256:9f634023ee1efc1bd7dad06c84a60775156fc9e83e9ea57b90efef10eadd12d9 \
-[mcstrans-3.4-rc1.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/mcstrans-3.4-rc1.tar.gz.asc) 
-
-[policycoreutils-3.4-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/policycoreutils-3.4-rc1.tar.gz) sha256:edaa0d11dd802686ba7e677f58373dd125d01949c2e38b4ad0b4c098057ad00a \
-[policycoreutils-3.4-rc1.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/policycoreutils-3.4-rc1.tar.gz.asc) 
-
-[restorecond-3.4-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/restorecond-3.4-rc1.tar.gz) sha256:2c509ce994917d765cf2ed667226c1ba1ae495ef11387f24e47473263ac9695c \
-[restorecond-3.4-rc1.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/restorecond-3.4-rc1.tar.gz.asc) 
-
-[secilc-3.4-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/secilc-3.4-rc1.tar.gz) sha256:c02e826ed336b1cb834e66f18209405328eb011c0af7d1db9c02e5bf0f87f5f8 \
-[secilc-3.4-rc1.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/secilc-3.4-rc1.tar.gz.asc) 
-
-[selinux-dbus-3.4-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/selinux-dbus-3.4-rc1.tar.gz) sha256:a95d2fd1bb4635ee0eaa8a1a1dcb458aed5f25e1328722b9f6e3b3afa1b73626 \
-[selinux-dbus-3.4-rc1.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/selinux-dbus-3.4-rc1.tar.gz.asc) 
-
-[selinux-gui-3.4-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/selinux-gui-3.4-rc1.tar.gz) sha256:99f6010c0b5c24ab81bd5f4be9a1b04b607b474a23866f2fc7295afbc79f1fce \
-[selinux-gui-3.4-rc1.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/selinux-gui-3.4-rc1.tar.gz.asc) 
-
-[selinux-python-3.4-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/selinux-python-3.4-rc1.tar.gz) sha256:c328801c6860637659d352fa085b2184710b4fbcacc7ebbbf52a74f6262eca79 \
-[selinux-python-3.4-rc1.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/selinux-python-3.4-rc1.tar.gz.asc) 
-
-[selinux-sandbox-3.4-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/selinux-sandbox-3.4-rc1.tar.gz) sha256:af15f39931244e2359fd27c005b57dea86945d5a68fff1a9c3dde2221eaf4857 \
-[selinux-sandbox-3.4-rc1.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/selinux-sandbox-3.4-rc1.tar.gz.asc) 
-
-[semodule-utils-3.4-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/semodule-utils-3.4-rc1.tar.gz) sha256:9149a96604929a3dd7157ac498831ed90f934ae2a6328c160bdd68bd20716d35 \
-[semodule-utils-3.4-rc1.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/semodule-utils-3.4-rc1.tar.gz.asc) 
-
-### Source repository snapshot
-
-[selinux-3.4-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/selinux-3.4-rc1.tar.gz) sha256:59e23d9318ef7da6d260bfa1ff82732dadbb814dd6f9da2eb8af8fe545fc03ca \
-[selinux-3.4-rc1.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4-rc1/selinux-3.4-rc1.tar.gz.asc)
+[selinux-3.4.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.4/selinux-3.4.tar.gz) sha256:d138b47c0e8f4de25f321bf2d3be3c957c0b0552f618074188af23963afc4ad0 \
+[selinux-3.4.tar.gz.asc](https://github.com/SELinuxProject/selinux/releases/download/3.4/selinux-3.4.tar.gz.asc)
 
 ## Release 3.3
 
