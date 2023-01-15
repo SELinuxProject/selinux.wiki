@@ -34,7 +34,9 @@
 
 3. Bump the */VERSION files (e.g. to 3.1-rc1) and commit them
 
-        find . -name VERSION | xargs sed -i 's/.*/3.0-rc1/'
+        find . -name VERSION | xargs sed -i 's/.*/3.5-rc2/'
+        find . -name setup.py | xargs sed -i 's/version=".*"/version="3.5-rc2"/'
+        git commit -s -S -m "Update VERSIONs to 3.5-rc2 for release."
 	
 4. Run `scripts/release`` to generate the tags and tarballs
 
