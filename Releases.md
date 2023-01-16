@@ -4,6 +4,44 @@ Releases from the SELinux userspace project are in the form of source
 tarballs. For binary packages please refer to your distribution. The
 sha256sum output for each tarball is provided below.
 
+## Release 3.5-rc2
+
+[Release Notes](https://github.com/SELinuxProject/selinux/releases/download/3.5-rc2/RELEASE-3.5-rc2.txt)
+
+[full log](https://github.com/SELinuxProject/selinux/releases/download/3.5-rc2/log-3.5-rc2.txt)
+
+[short log](https://github.com/SELinuxProject/selinux/releases/download/3.5-rc2/shortlog-3.5-rc2.txt)
+
+[checkpolicy-3.5-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.5-rc2/checkpolicy-3.5-rc2.tar.gz) 5fc1124a56ceb5bc4c5bba64db540139b1035b391128481471bd6c26690af493
+
+[libselinux-3.5-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.5-rc2/libselinux-3.5-rc2.tar.gz) 33b4d31994b28bcd65bfb471e9362bdd17670e3495f673a7e1ff984dea72975f
+
+[libsemanage-3.5-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.5-rc2/libsemanage-3.5-rc2.tar.gz) 3195fe0c4430aebd3d1a04bdd98916a85f19a5a99219d6ba715c77dbd67360ae
+
+[libsepol-3.5-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.5-rc2/libsepol-3.5-rc2.tar.gz) c77e3c1605a10c757072c78bc2a72082548f129ac84f560da6d54532cd546642
+
+[mcstrans-3.5-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.5-rc2/mcstrans-3.5-rc2.tar.gz) bc2c00243c654c8cea7fa135c3a46882ca816735e02ea397336542f7b66ff682
+
+[policycoreutils-3.5-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.5-rc2/policycoreutils-3.5-rc2.tar.gz) e4da39adc852edb8affbcb95515e0b93d6006c8ec9309e9dea0cce9183652288
+
+[restorecond-3.5-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.5-rc2/restorecond-3.5-rc2.tar.gz) ad4ea83ae1dbe312468c98448f95440a5f742250608965d52b504c33688ce076
+
+[secilc-3.5-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.5-rc2/secilc-3.5-rc2.tar.gz) 8c3793ee5045f7a1d144950accc450d3790dd8561ddb8111a30f6df7dc445701
+
+[selinux-dbus-3.5-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.5-rc2/selinux-dbus-3.5-rc2.tar.gz) 11aaa56326404f061e3a4666d9298776cb6d4ea9305cedaa5821a872a1030d83
+
+[selinux-gui-3.5-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.5-rc2/selinux-gui-3.5-rc2.tar.gz) 37246edd35972420f4d91dc0f743edeb30fbbb2f8cf0e476268b41c114ef9c9e
+
+[selinux-python-3.5-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.5-rc2/selinux-python-3.5-rc2.tar.gz) 29a7509bc11f785b0a89e88eed2bfc39f35324c240073871eff8690ae6f7a854
+
+[selinux-sandbox-3.5-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.5-rc2/selinux-sandbox-3.5-rc2.tar.gz) 2b87721296b99278120787a01c20dc675372f0173c5f38a2524f5457d47b611b
+
+[semodule-utils-3.5-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.5-rc2/semodule-utils-3.5-rc2.tar.gz) 89f305c1b342449e6d5e87e34e5084f27bc82bd428569c76c727e99f66afb645
+
+### Source repository snapshot
+
+[selinux-3.5-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.5-rc2/selinux-3.5-rc2.tar.gz) 1de6d2c3bfec9fae1e667defb5c1d12b8ebca74be1a96fe671519ca52fd27e33
+
 ## Release 3.5-rc1
 
 [Release Notes](https://github.com/SELinuxProject/selinux/releases/download/3.5-rc1/RELEASE-3.5-rc1.txt)
