@@ -4,6 +4,44 @@ Releases from the SELinux userspace project are in the form of source
 tarballs. For binary packages please refer to your distribution. The
 sha256sum output for each tarball is provided below.
 
+## Release 3.6-rc1
+
+[Release Notes](https://github.com/SELinuxProject/selinux/releases/download/3.6-rc1/RELEASE-3.6-rc1.txt)
+
+[full log](https://github.com/SELinuxProject/selinux/releases/download/3.6-rc1/log-3.6-rc1.txt)
+
+[short log](https://github.com/SELinuxProject/selinux/releases/download/3.6-rc1/shortlog-3.6-rc1.txt)
+
+[checkpolicy-3.6-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.6-rc1/checkpolicy-3.6-rc1.tar.gz) e61d94e1973ff2e41d83d7ff84d324f98cd93ec0af71176c130929cb83192832
+
+[libselinux-3.6-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.6-rc1/libselinux-3.6-rc1.tar.gz) d7098592a08c294fc627506e0694a8af1356b5f51d9b72c861580d6e40d8c0af
+
+[libsemanage-3.6-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.6-rc1/libsemanage-3.6-rc1.tar.gz) 08b8215b5c31ad7f4a9e6823686c2dd43b193c4654064a409d4e2691a355ffdc
+
+[libsepol-3.6-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.6-rc1/libsepol-3.6-rc1.tar.gz) 94be3ee30d162b7de2d320e9e9a3a4b1b8928a835b2967976ae9c059a36bcc45
+
+[mcstrans-3.6-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.6-rc1/mcstrans-3.6-rc1.tar.gz) a0e0f39ee2b811d1364ebdcf8e388299f66ffcf6a1f6d399d4eb399761d9d5af
+
+[policycoreutils-3.6-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.6-rc1/policycoreutils-3.6-rc1.tar.gz) 51943f99e337f7cc1c748b61b99d6971aa075e60b0ece729e23e9f9b1616e0aa
+
+[restorecond-3.6-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.6-rc1/restorecond-3.6-rc1.tar.gz) 4d8e8dcd36fb03cf1675f93fb952794d48b53c9577cd5b7d1ce5ba00e59363cb
+
+[secilc-3.6-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.6-rc1/secilc-3.6-rc1.tar.gz) 1bd8db13aab0fd19f66c3175608513569d6afa2e768f720f637a7355a95854ee
+
+[selinux-dbus-3.6-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.6-rc1/selinux-dbus-3.6-rc1.tar.gz) a0da5e555e0470f3fa309de2afd515b12dc7d6b861be9048794bf48d0e1c1358
+
+[selinux-gui-3.6-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.6-rc1/selinux-gui-3.6-rc1.tar.gz) 86df99e280c99478458df86b4f6b5b9aba9f347fa8902c23068632f9fd036ec6
+
+[selinux-python-3.6-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.6-rc1/selinux-python-3.6-rc1.tar.gz) 44a280b5f779a15e8c1f1707bceac48f0dce88ad5b2d6dd7458bf3e99e2fcebc
+
+[selinux-sandbox-3.6-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.6-rc1/selinux-sandbox-3.6-rc1.tar.gz) efa6b438321823aa7c717aaa4f667720a2bad8a754ee4195e31eb813b6ca2fec
+
+[semodule-utils-3.6-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.6-rc1/semodule-utils-3.6-rc1.tar.gz) ddd3d2f3081811ffe9e882ccd947ad24ed08fb171d5fc5ef6989dce3cb569f15
+
+### Source repository snapshot
+
+[selinux-3.6-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.6-rc1/selinux-3.6-rc1.tar.gz) 02b1dc018b574d833147651e2ea65b962e99514e89ae698b556db40ba3ac7026
+
 ## Release 3.5
 
 [Release Notes](https://github.com/SELinuxProject/selinux/releases/download/3.5/RELEASE-3.5.txt)
