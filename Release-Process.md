@@ -10,15 +10,15 @@
 
         TEMPDIR=$(mktemp -d)
         cd $TEMPDIR
-        git clone https://github.com/SELinuxProject/selinux.git selinux-master
-        cd selinux-master
+        git clone https://github.com/SELinuxProject/selinux.git selinux-main
+        cd selinux-main
         VERSION=$(cat libsepol/VERSION)
         git worktree add ../selinux-$VERSION libsepol-$VERSION
         cd ..
         
         export CFLAGS="-g -Og -pipe -Wall -Werror=format-security -Wp,-D_FORTIFY_SOURCE=2 -Wp,-D_GLIBCXX_ASSERTIONS -fexceptions -fstack-protector-strong -grecord-gcc-switches -specs=/usr/lib/rpm/redhat/redhat-hardened-cc1 -specs=/usr/lib/rpm/redhat/redhat-annobin-cc1 -m64 -mtune=generic -fasynchronous-unwind-tables -fstack-clash-protection -fcf-protection -fcommon"
         
-        for i in $VERSION master; do
+        for i in $VERSION main; do
           cd selinux-$i
           make DESTDIR=$TEMPDIR/build-$i install install-rubywrap install-pywrap
           cd ..
@@ -26,11 +26,11 @@
         
         for i in libsepol libselinux libsemanage; do
           abi-dumper -o $i-$VERSION.dump build-$VERSION/usr/lib/$i.so -lver $VERSION -public-headers selinux-$VERSION/$i/include
-          abi-dumper -o $i-master.dump build-master/usr/lib/$i.so -lver master -public-headers selinux-master/$i/include
-          abi-compliance-checker -l $i -old $i-$VERSION.dump -new $i-master.dump
+          abi-dumper -o $i-main.dump build-main/usr/lib/$i.so -lver main -public-headers selinux-main/$i/include
+          abi-compliance-checker -l $i -old $i-$VERSION.dump -new $i-main.dump
         done
 
-    Results are stored in `compat_reports/{libsepol,libselinux,libsemanage}/$VERSION_to_master/compat_report.html` files
+    Results are stored in `compat_reports/{libsepol,libselinux,libsemanage}/$VERSION_to_main/compat_report.html` files
 
 3. Bump the */VERSION files (e.g. to 3.1-rc1) and commit them
 
