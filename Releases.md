@@ -4,6 +4,44 @@ Releases from the SELinux userspace project are in the form of source
 tarballs. For binary packages please refer to your distribution. The
 sha256sum output for each tarball is provided below.
 
+## Release 3.7-rc2
+
+[Release Notes](https://github.com/SELinuxProject/selinux/releases/download/3.7-rc2/RELEASE-3.7-rc2.txt)
+
+[full log](https://github.com/SELinuxProject/selinux/releases/download/3.7-rc2/log-3.7-rc2.txt)
+
+[short log](https://github.com/SELinuxProject/selinux/releases/download/3.7-rc2/shortlog-3.7-rc2.txt)
+
+[checkpolicy-3.7-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.7-rc2/checkpolicy-3.7-rc2.tar.gz) 8ab7254bc3aab958b436266fcb7f44ffff73aa338d19f07cb87ac76afc2243c5
+
+[libselinux-3.7-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.7-rc2/libselinux-3.7-rc2.tar.gz) b7b5bd06fca99f788315d737c34a907883f2d836e20961fe0ed4a62593c28883
+
+[libsemanage-3.7-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.7-rc2/libsemanage-3.7-rc2.tar.gz) cf82170c9fd0d9242078313056ce286e8d8bfd1a3f987cc92ab9f32144b6f242
+
+[libsepol-3.7-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.7-rc2/libsepol-3.7-rc2.tar.gz) dd1d1c41b5f744af50adf9fac4de675e058dbf84f5f3973d7207e465c0e6f532
+
+[mcstrans-3.7-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.7-rc2/mcstrans-3.7-rc2.tar.gz) 32c99b711cc09df6119dd42afb4541709cc1e6a1775863a6920af703904e183d
+
+[policycoreutils-3.7-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.7-rc2/policycoreutils-3.7-rc2.tar.gz) 1a6e89b37ea0d0caf9c9e308cb3e9be55a9f0b00dca864ab3de1e829a9440275
+
+[restorecond-3.7-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.7-rc2/restorecond-3.7-rc2.tar.gz) 0ed76f2fc2819a01e1a7c2ab0d870269c5a3fa187efa566c0965ceb93dd02d8c
+
+[secilc-3.7-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.7-rc2/secilc-3.7-rc2.tar.gz) 3403658458dc083ae6f9cbe5d1a747ef3c1be2b789a48fa901ff7e7321f14e45
+
+[selinux-dbus-3.7-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.7-rc2/selinux-dbus-3.7-rc2.tar.gz) d8c6a2dd3be9a0a179ae3b85738a0b51d47aabcf548ceb7504b04f21d5a8eb02
+
+[selinux-gui-3.7-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.7-rc2/selinux-gui-3.7-rc2.tar.gz) 2c8a264e391eef9cfff584250f626050939960a8e4be04d7371c0508260ede46
+
+[selinux-python-3.7-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.7-rc2/selinux-python-3.7-rc2.tar.gz) b4ce5fc8a75e359b42975528510128a726fafe15e4d1e271b41c6236c04de2ce
+
+[selinux-sandbox-3.7-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.7-rc2/selinux-sandbox-3.7-rc2.tar.gz) fade3a2f25900348eaa1bf123100fff8d07d4bb01dae2f6ce94604c46141f66c
+
+[semodule-utils-3.7-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.7-rc2/semodule-utils-3.7-rc2.tar.gz) 0d60586c1444d0118d9f9265705c6ab33177631563b51eaa1a8b857269e515e2
+
+### Source repository snapshot
+
+[selinux-3.7-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.7-rc2/selinux-3.7-rc2.tar.gz) 370bfd199eb3fa95754340c5ae7893eb6db4a324b12675e526c4c896ad628bd9
+
 ## Release 3.7-rc1
 
 [Release Notes](https://github.com/SELinuxProject/selinux/releases/download/3.7-rc1/RELEASE-3.7-rc1.txt)
