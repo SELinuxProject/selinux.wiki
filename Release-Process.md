@@ -1,12 +1,14 @@
 # SELinux Userspace release process
 
-1. Make sure everything builds and works to the best of your ability
+1. Review Github permissions for team members & roll Github Actions secrets for [testing-farm](https://testing-farm.io).
+
+2. Make sure everything builds and works to the best of your ability
 
     Follow [README.md](README.md) and try to build and install sources to a private directory, or/and as the default system libraries and binaries. 
 
     Run `make test` on system with installed sources, or/and using `./scripts/env_use_destdir`
 
-2. Check [abi-compliance-checker](http://lvc.github.io/abi-compliance-checker/) results
+3. Check [abi-compliance-checker](http://lvc.github.io/abi-compliance-checker/) results
 
         TEMPDIR=$(mktemp -d)
         cd $TEMPDIR
@@ -32,35 +34,35 @@
 
     Results are stored in `compat_reports/{libsepol,libselinux,libsemanage}/$VERSION_to_main/compat_report.html` files
 
-3. Bump the */VERSION files (e.g. to 3.1-rc1) and commit them
+4. Bump the */VERSION files (e.g. to 3.1-rc1) and commit them
 
         find . -name VERSION | xargs sed -i 's/.*/3.5-rc2/'
         find . -name setup.py | xargs sed -i 's/version=".*"/version="3.5-rc2"/'
         git commit -s -S -m "Update VERSIONs to 3.5-rc2 for release."
 	
-4. Run `scripts/release`` to generate the tags and tarballs
+5. Run `scripts/release`` to generate the tags and tarballs
 
-5. Push changes
+6. Push changes
 
         git push && git push --tags
 
-6. Create release changelog and shortlog
+7. Create release changelog and shortlog
 
         git shortlog <prior-release-tag>..<new-release-tag> > shortlog-<new-release-tag>.txt
 	
 	    git log <prior-release-tag>..<new-release-tag> > log-<new-release-tag>.txt
 
-7. Create release notes document
+8. Create release notes document
 
     Call it `RELEASE-<newrelease>.txt** and fill it with release notes summarizing
     user-visible changes, important fixes, etc. 
 
-8. Update Releases.md page
+9. Update Releases.md page
 
     Use the output from the release script. After   commit the updated page and
     tarballs and push selinux.wiki 
 
-9. Create a new GitHub release
+10. Create a new GitHub release
 
     Upload the manually-created tarballs along with the shortlog, log and RELEASE
     files - these show up as Assets under the release, see the last one at
