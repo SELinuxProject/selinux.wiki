@@ -40,7 +40,7 @@ sha256sum output for each tarball is provided below.
 
 ### Source repository snapshot
 
-[selinux-3.8-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.8-rc3/selinux-rc3.tar.gz) 3f66a60faaf326f5f5933bfedd3263872cead1c0dd986f0e3bcac121312ecf87
+[selinux-3.8-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.8-rc3/selinux-3.8-rc3.tar.gz) 3f66a60faaf326f5f5933bfedd3263872cead1c0dd986f0e3bcac121312ecf87
 
 ## Release 3.8-rc1
 
