@@ -8,8 +8,7 @@ You can find a list of open issues where you might contribute to the SELinux ker
 https://github.com/SELinuxProject/selinux-kernel/issues or to the SELinux userspace code at
 https://github.com/SELinuxProject/selinux/issues.
 
-See the selinuxproject.org [user resources
-page](http://selinuxproject.org/page/User_Resources) for more
+See the SELinux kernel wiki [Getting Started](https://github.com/selinuxproject/selinux-kernel/wiki/Getting-Started) for more
 information on mailing lists, documentation, and other resources.
 
 ## IRC
@@ -62,6 +61,4 @@ about Git please see the Git website.
 To get an anonymous checkout of the SELinux userland repository you can
 run:
 
-```
-$ git clone <https://github.com/SELinuxProject/selinux>
-```
+    $ git clone https://github.com/SELinuxProject/selinux
