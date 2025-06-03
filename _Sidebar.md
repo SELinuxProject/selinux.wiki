@@ -3,5 +3,4 @@
 * [[Releases]]
 * [[Userspace Todo]]
 * [[Userspace Packages]]
-* [[Kernel Todo]]
 * [[Tools]]
