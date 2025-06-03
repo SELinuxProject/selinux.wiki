@@ -1,7 +1,8 @@
 #SELinux Userspace
 
 This is the upstream repository for the [Security Enhanced Linux
-(SELinux)](http://selinuxproject.org) userland libraries and tools. The
+(SELinux)](http://selinuxproject.org) userland libraries and tools. A separate repo and wiki
+exists for the kernel, see https://github.com/selinuxproject/selinux-kernel/wiki. The
 software provided by this project complements the SELinux features
 integrated into the Linux kernel and is used by Linux distributions. The
 tools provide the following capabilities:
