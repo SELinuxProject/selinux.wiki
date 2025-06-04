@@ -50,21 +50,17 @@ userspace SELinux releases.
 
 This list is historical and very out of date. You can use your favorite package manager to query for all the packages that depend on libselinux as an approximation of which ones have been modified for SELinux.
 
--   SysVinit - load initial policy
--   pam - set security context for user sessions, preserve security
-    context on /etc/shadow, check SELinux permissions
--   util-linux - preserve security contexts on /etc/shadow, check
-    SELinux permissions
+-   SysVinit, systemd, or other init programs - load initial policy, set enforcing mode
+-   pam - set security context for user sessions, check SELinux permissions for privileged operations
+-   util-linux - preserve security contexts on /etc/shadow, check SELinux permissions
 -   openssh - set security context for user sessions
--   vixie-cron - set security context for cron jobs, check permission
--   at - similar to vixie-cron
+-   cron - set security context for cron jobs, check SELinux permissions
 -   sudo - set security context
 -   shadow-utils - preserve security context on /etc/shadow
 -   libuser - preserve security context on /etc/shadow, check permission
 -   passwd - preserve security context on /etc/shadow, check permission
 -   logrotate - preserve security context on logs
 -   coreutils - get and set process and file security contexts
--   findutils - find files with specific security contexts or display
-    them
+-   findutils - find files with specific security contexts or display them
 -   procps - display process contexts
 -   psmisc - display process contexts
