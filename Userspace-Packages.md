@@ -48,6 +48,8 @@ userspace SELinux releases.
 
 ##Userspace Packages with modifications for SELinux
 
+This list is historical and very out of date. You can use your favorite package manager to query for all the packages that depend on libselinux as an approximation of which ones have been modified for SELinux.
+
 -   SysVinit - load initial policy
 -   pam - set security context for user sessions, preserve security
     context on /etc/shadow, check SELinux permissions
