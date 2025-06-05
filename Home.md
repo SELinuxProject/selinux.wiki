@@ -23,7 +23,7 @@ must be aware of SELinux or enforce access control decisions using
 SELinux (e.g., Dbus).
 
 \* SELinux utilities - low-level utilities (e.g., setenforce and
-restorecon) for administering and SELinux-enabled system.
+restorecon) for administering and using SELinux-enabled system.
 
 The software can be obtained as tested [releases](Releases)
 or from the [development repository](Contributing)
