@@ -13,6 +13,8 @@ Intros, Tutorials, and Retrospectives
 
 * [Demystifying SELinux Part Two](https://youtu.be/3YMSG-lfPfg), OSCON 2014.
 
+* [Security-Enhanced Linux for Mere Mortals](https://www.youtube.com/watch?v=_WOKRaM-HI4), 2018 Red Hat Summit.
+
 * Retrospective: 26 Years of Flexible MAC, Linux Security Summit North America 2019, [Slides](https://static.sched.com/hosted_files/lssna19/e5/LSS2019-Retrospective-16-9.pdf) [Video](https://www.youtube.com/watch?v=AKWFbxbsU3o)
 
 SELinux for Android
