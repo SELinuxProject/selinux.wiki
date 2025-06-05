@@ -19,6 +19,8 @@ Intros, Tutorials, and Retrospectives
 
 * Retrospective: 26 Years of Flexible MAC, Linux Security Summit North America 2019, [Slides](https://static.sched.com/hosted_files/lssna19/e5/LSS2019-Retrospective-16-9.pdf) [Video](https://www.youtube.com/watch?v=AKWFbxbsU3o)
 
+* [Retrospective: 30 Years of Cybersecurity R&D](https://www.sos-vo.org/node/106936), Hot Topics in the Science of Security (HotSOS) 2024
+
 SELinux for Android
 
 * [Laying a Secure Foundation for Mobile Devices](https://www.ndss-symposium.org/wp-content/uploads/2017/09/Presentation_Smalley.pdf), 2013 Network and Distributed System Security (NDSS) Symposium.
