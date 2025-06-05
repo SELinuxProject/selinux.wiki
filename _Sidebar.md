@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Contributing]]
 * [[Releases]]
-* [[Presentation and Papers]]
+* [[Presentations and Papers]]
 * [[Userspace Todo]]
 * [[Userspace Packages]]
 * [[Tools]]
