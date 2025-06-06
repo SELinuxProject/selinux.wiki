@@ -2,6 +2,7 @@
  
 * [Presentations and Papers](https://github.com/SELinuxProject/selinux/wiki/Presentations-and-Papers)
 * [The SELinux Notebook](https://github.com/selinuxproject/selinux-notebook)
+* [The SELinux Coloring Book](https://github.com/mairin/selinux-coloring-book)
 
 # Kernel
 
