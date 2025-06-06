@@ -9,7 +9,7 @@ of the SELinux kernel features.
 The userspace packages that are specific to SELinux are included in the
 userspace SELinux releases.
 
-##Userland Packages Specific to SELinux
+## Userland Packages Specific to SELinux
 
 -   libsepol is the binary policy manipulation library. It doesn't
     depend upon or use any of the other components.
@@ -46,7 +46,7 @@ userspace SELinux releases.
     non-persistent boolean changes (via the kernel interface) and uses
     libsemanage to make persistent boolean changes.
 
-##Userspace Packages with modifications for SELinux
+## Userspace Packages with modifications for SELinux
 
 This list is historical and very out of date. You can use your favorite package manager to query for all the packages that depend on libselinux as an approximation of which ones have been modified for SELinux.
 
