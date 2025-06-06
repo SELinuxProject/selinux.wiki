@@ -7,6 +7,8 @@ Analysis tools are primarily used to analyze the on-disk policy for certain crit
 | sediff | perform a semantic difference between two policies | setools |
 | sesearch | query a policy file for various parts of the policy such as te rules, symbols, etc | setools |
 | seinfo | query the components of a SELinux policy | setools | 
+| sedta | perform domain transition analysis on a policy | setools | 
+| seinfoflow | perform information flow analysis on a policy | setools | 
 
 = Build time =
 
