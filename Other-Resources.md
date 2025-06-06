@@ -1,17 +1,17 @@
 # General
  
-* Presentations and Papers - https://github.com/SELinuxProject/selinux/wiki/Presentations-and-Papers
-* The SELinux Notebook - https://github.com/selinuxproject/selinux-notebook
+* [Presentations and Papers](https://github.com/SELinuxProject/selinux/wiki/Presentations-and-Papers)
+* [The SELinux Notebook](https://github.com/selinuxproject/selinux-notebook)
 
 # Kernel
 
-* The SELinux kernel README - https://github.com/SELinuxProject/selinux-kernel/blob/main/README.md
-* SELinux kernel wiki - https://github.com/selinuxproject/selinux-kernel/wiki
-* Paul Moore's blog (SELinux kernel maintainer), https://www.paul-moore.com/blog/
+* [SELinux kernel README](https://github.com/SELinuxProject/selinux-kernel/blob/main/README.md)
+* [SELinux kernel wiki](https://github.com/selinuxproject/selinux-kernel/wiki)
+* [Paul Moore's blog (SELinux kernel maintainer)](https://www.paul-moore.com/blog/)
 
 # Userspace
 
-* The SELinux userspace README - https://github.com/SELinuxProject/selinux/blob/main/README.md
+* [SELinux userspace README](https://github.com/SELinuxProject/selinux/blob/main/README.md)
 
 # Android
 
