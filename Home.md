@@ -1,4 +1,4 @@
-#SELinux Userspace
+# SELinux Userspace
 
 This is the upstream repository for the [Security Enhanced Linux
 (SELinux)](http://github.com/SELinuxProject) userland libraries and tools. A separate repo and wiki
