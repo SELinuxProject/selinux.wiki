@@ -13,6 +13,7 @@
 # Userspace
 
 * [SELinux userspace README](https://github.com/SELinuxProject/selinux/blob/main/README.md)
+* [SELinux userspace wiki](https://github.com/selinuxproject/selinux/wiki)
 
 # Android
 
