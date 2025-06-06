@@ -33,6 +33,8 @@ SELinux for Android
 
 * [SELinux in Android Lollipop and Marshmallow](https://kernsec.org/files/lss2015/lss2015_selinuxinandroidlollipopandm_smalley.pdf), 2015 Linux Security Summit.
 
+* [Honey, I Shrunk the Attack Surface - Adventures in Android Security Hardening](https://www.youtube.com/watch?v=EkL1sDMXRVk), 2017 Black Hat USA.
+
 State of SELinux semi-annual presentations from Linux Security Summit (LSS)
 * https://paul-moore.com/presentations
 
