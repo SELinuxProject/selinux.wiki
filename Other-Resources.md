@@ -3,7 +3,8 @@
 * [Presentations and Papers](https://github.com/SELinuxProject/selinux/wiki/Presentations-and-Papers)
 * [The SELinux Notebook](https://github.com/selinuxproject/selinux-notebook)
 * [The SELinux Coloring Book](https://github.com/mairin/selinux-coloring-book)
-* [Using SELinux](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/html/using_selinux/index)
+* [Red Hat Enterprise Linux Using SELinux Guide](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/html/using_selinux/index)
+* [Fedora SELinux Getting Started](https://docs.fedoraproject.org/en-US/quick-docs/selinux-getting-started/)
 
 # Kernel
 
