@@ -15,11 +15,13 @@ Intros, Tutorials, and Retrospectives
 
 * [Demystifying SELinux Part Two](https://youtu.be/3YMSG-lfPfg), OSCON 2014.
 
-* [Security-Enhanced Linux for Mere Mortals](https://www.youtube.com/watch?v=_WOKRaM-HI4), 2018 Red Hat Summit.
+* [Security-Enhanced Linux for Mere Mortals](https://www.youtube.com/watch?v=_WOKRaM-HI4), Red Hat Summit 2018.
 
 * Retrospective: 26 Years of Flexible MAC [Slides](https://static.sched.com/hosted_files/lssna19/e5/LSS2019-Retrospective-16-9.pdf) [Video](https://www.youtube.com/watch?v=AKWFbxbsU3o), Linux Security Summit North America 2019.
 
 * [Retrospective: 30 Years of Cybersecurity R&D](https://www.sos-vo.org/node/106936), Hot Topics in the Science of Security (HotSOS) 2024.
+
+* [SELinux All the Way Down: Namespaces for SELinux](https://lssna2025.sched.com/event/1zam6/selinux-all-the-way-down-namespaces-for-selinux-stephen-smalley-national-security-agency), Linux Security Summit North America 2025.
 
 SELinux for Android
 
