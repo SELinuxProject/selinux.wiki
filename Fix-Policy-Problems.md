@@ -13,10 +13,8 @@ If you find (or suspect) that SELinux is preventing something from working corre
 
 3. Check for SELinux-related audit messages that occurred while you reproduced the problem. NB If you ran the selinux-testsuite earlier, make sure you exclude any audit messages from running it so that you don't add any rules on the test domains / types.
 
-    # If running auditd; can change today to any desired start time to narrow the search
-    sudo ausearch -m avc,selinux_err,user_avc -ts today -i
-    # If not running auditd; can change today to any desired start time to narrow the search
-    sudo journalctl -k -S today | grep 'type=14[0-9][0-9]'
+    sudo ausearch -m avc,selinux_err,user_avc -ts today -i # if running auditd
+    sudo journalctl -k -S today | grep 'type=14[0-9][0-9]' # if not running auditd
 
 4. If you don't get any SELinux-related audit messages that seem relevant to the problem, then turn on auditing of ALL denials by rebuilding the SELinux policy modules with dontaudit rules removed.  SELinux dontaudit rules silence noise from common library and application attempts to access something that they do not require for their operation. Removing the dontaudit rules will generate a lot of SELinux audit messages, most of which are irrelevant and can be ignored. You don't need to do this if you already saw relevant audit messages that would explain the problem in the previous step.
 
