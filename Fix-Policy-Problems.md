@@ -1,5 +1,3 @@
-# Fix Policy Problems
-
 If you find (or suspect) that SELinux is preventing something from working correctly, then here are steps to diagnose and fix. NB These instructions only describe how to allow permissions between existing SELinux domains and types; creating new domains and/or types for new services/applications requires additional steps a priori; for that, see [sepolicy-generate.8](https://man7.org/linux/man-pages/man8/sepolicy-generate.8.html) or look at an existing example from the [refpolicy](https://github.com/SELinuxProject/refpolicy/tree/main/policy/modules).
 
 1. Confirm that SELinux is actually enabled and enforcing; if not, then SELinux isn't the problem so you don't need to proceed any further.
