@@ -21,8 +21,6 @@ Intros, Tutorials, and Retrospectives
 
 * [Retrospective: 30 Years of Cybersecurity R&D](https://www.sos-vo.org/node/106936), Hot Topics in the Science of Security (HotSOS) 2024.
 
-* [SELinux All the Way Down: Namespaces for SELinux](https://lssna2025.sched.com/event/1zam6/selinux-all-the-way-down-namespaces-for-selinux-stephen-smalley-national-security-agency), Linux Security Summit North America 2025.
-
 SELinux for Android
 
 * [Laying a Secure Foundation for Mobile Devices](https://www.ndss-symposium.org/wp-content/uploads/2017/09/Presentation_Smalley.pdf), 2013 Network and Distributed System Security (NDSS) Symposium.
@@ -41,6 +39,9 @@ SELinux for Android
 
 State of SELinux semi-annual presentations from Linux Security Summit (LSS)
 * https://paul-moore.com/presentations
+
+Other SELinux talks from Linux Security Summit (LSS)
+* [SELinux All the Way Down: Namespaces for SELinux](https://lssna2025.sched.com/event/1zam6/selinux-all-the-way-down-namespaces-for-selinux-stephen-smalley-national-security-agency), Linux Security Summit North America 2025.
 
 # Papers
 
