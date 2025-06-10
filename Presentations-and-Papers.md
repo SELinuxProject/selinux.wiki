@@ -1,6 +1,6 @@
 # Presentations
 
-2001 Linux Kernel Summit
+2001 Linux Kernel Summit (first public presentation to Linux kernel developers)
 * [Security-Enhanced Linux](https://www.nsa.gov/portals/75/documents/what-we-do/research/selinux/documentation/presentations/2001-kernel-summit-selinux-presentation.pdf), 2001.
 
 Intros, Tutorials, and Retrospectives
@@ -11,15 +11,15 @@ Intros, Tutorials, and Retrospectives
 
 * [Introduction to SELinux](https://drive.google.com/file/d/1Cy1TvBbk0bNZnoSRSrHYKUaxKRolF0GQ/view?usp=drivesdk), 2010.
 
-* [Demystifying SELinux](https://major.io/wp-content/uploads/2013/05/demystifying_selinux.pdf), OSCON 2013.
+* [Demystifying SELinux](https://major.io/wp-content/uploads/2013/05/demystifying_selinux.pdf), 2013 OSCON.
 
-* [Demystifying SELinux Part Two](https://youtu.be/3YMSG-lfPfg), OSCON 2014.
+* [Demystifying SELinux Part Two](https://youtu.be/3YMSG-lfPfg), 2014 OSCON.
 
-* [Security-Enhanced Linux for Mere Mortals](https://www.youtube.com/watch?v=_WOKRaM-HI4), Red Hat Summit 2018.
+* [Security-Enhanced Linux for Mere Mortals](https://www.youtube.com/watch?v=_WOKRaM-HI4), 2018 Red Hat Summit.
 
-* Retrospective: 26 Years of Flexible MAC [Slides](https://static.sched.com/hosted_files/lssna19/e5/LSS2019-Retrospective-16-9.pdf) [Video](https://www.youtube.com/watch?v=AKWFbxbsU3o), Linux Security Summit North America 2019.
+* Retrospective: 26 Years of Flexible MAC [Slides](https://static.sched.com/hosted_files/lssna19/e5/LSS2019-Retrospective-16-9.pdf) [Video](https://www.youtube.com/watch?v=AKWFbxbsU3o), 2019 Linux Security Summit North America.
 
-* [Retrospective: 30 Years of Cybersecurity R&D](https://www.sos-vo.org/node/106936), Hot Topics in the Science of Security (HotSOS) 2024.
+* [Retrospective: 30 Years of Cybersecurity R&D](https://www.sos-vo.org/node/106936), 2024 Hot Topics in the Science of Security (HotSOS).
 
 SELinux for Android
 
@@ -41,7 +41,7 @@ State of SELinux semi-annual presentations from Linux Security Summit (LSS)
 * https://paul-moore.com/presentations
 
 Other SELinux talks from Linux Security Summit (LSS)
-* [SELinux All the Way Down: Namespaces for SELinux](https://lssna2025.sched.com/event/1zam6/selinux-all-the-way-down-namespaces-for-selinux-stephen-smalley-national-security-agency), Linux Security Summit North America 2025.
+* [SELinux All the Way Down: Namespaces for SELinux](https://lssna2025.sched.com/event/1zam6/selinux-all-the-way-down-namespaces-for-selinux-stephen-smalley-national-security-agency), 2025 Linux Security Summit North America.
 
 # Papers
 
