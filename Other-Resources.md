@@ -4,14 +4,6 @@
 * [The SELinux Notebook](https://github.com/selinuxproject/selinux-notebook)
 * [The SELinux Coloring Book](https://github.com/mairin/selinux-coloring-book)
 
-# Distribution-specific
-
-* [Fedora SELinux Getting Started Guide](https://docs.fedoraproject.org/en-US/quick-docs/selinux-getting-started/)
-* [Gentoo SELinux documentation](https://wiki.gentoo.org/wiki/SELinux)
-* [openSUSE SELinux documentation](https://doc.opensuse.org/documentation/leap/security/html/book-security/cha-selinux.html)
-* [Red Hat Enterprise Linux Using SELinux Guide](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/html/using_selinux/index)
-* [SUSE Linux Enterprise Server SELinux documentation](https://documentation.suse.com/sles/15-SP6/html/SLES-all/cha-selinux.html)
-
 # Kernel
 
 * [SELinux kernel README](https://github.com/SELinuxProject/selinux-kernel/blob/main/README.md)
@@ -24,6 +16,14 @@
 
 * [SELinux userspace README](https://github.com/SELinuxProject/selinux/blob/main/README.md)
 * [SELinux userspace wiki](https://github.com/selinuxproject/selinux/wiki)
+
+# Distribution-specific
+
+* [Fedora SELinux Getting Started Guide](https://docs.fedoraproject.org/en-US/quick-docs/selinux-getting-started/)
+* [Gentoo SELinux documentation](https://wiki.gentoo.org/wiki/SELinux)
+* [openSUSE SELinux documentation](https://doc.opensuse.org/documentation/leap/security/html/book-security/cha-selinux.html)
+* [Red Hat Enterprise Linux Using SELinux Guide](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/html/using_selinux/index)
+* [SUSE Linux Enterprise Server SELinux documentation](https://documentation.suse.com/sles/15-SP6/html/SLES-all/cha-selinux.html)
 
 # Android
 
