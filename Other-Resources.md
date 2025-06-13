@@ -6,6 +6,7 @@
 * [Red Hat Enterprise Linux Using SELinux Guide](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/html/using_selinux/index)
 * [Fedora SELinux Getting Started Guide](https://docs.fedoraproject.org/en-US/quick-docs/selinux-getting-started/)
 * [Gentoo SELinux documentation](https://wiki.gentoo.org/wiki/SELinux)
+* [OpenSUSE SELinux documentation](https://doc.opensuse.org/documentation/leap/security/html/book-security/cha-selinux.html)
 
 # Kernel
 
