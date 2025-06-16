@@ -20,8 +20,10 @@
 # Distribution-specific
 
 * [Security-Enhanced Linux in Android](https://source.android.com/docs/security/features/selinux)
+* [Debian SELinux documentation](https://wiki.debian.org/SELinux)
 * [Fedora SELinux Getting Started Guide](https://docs.fedoraproject.org/en-US/quick-docs/selinux-getting-started/)
 * [Gentoo SELinux documentation](https://wiki.gentoo.org/wiki/SELinux)
 * [openSUSE SELinux documentation](https://doc.opensuse.org/documentation/leap/security/html/book-security/cha-selinux.html)
 * [Red Hat Enterprise Linux Using SELinux Guide](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/html/using_selinux/index)
 * [SUSE Linux Enterprise Server SELinux documentation](https://documentation.suse.com/sles/15-SP6/html/SLES-all/cha-selinux.html)
+* [Ubuntu SELinux documentation](https://wiki.ubuntu.com/SELinux)
