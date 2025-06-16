@@ -19,7 +19,7 @@
 
 # Distribution-specific
 
-* [Security-Enhanced Linux in Android](https://source.android.com/docs/security/features/selinux)
+* [Android SELinux documentation](https://source.android.com/docs/security/features/selinux)
 * [Debian SELinux documentation](https://wiki.debian.org/SELinux)
 * [Fedora SELinux Getting Started Guide](https://docs.fedoraproject.org/en-US/quick-docs/selinux-getting-started/)
 * [Gentoo SELinux documentation](https://wiki.gentoo.org/wiki/SELinux)
