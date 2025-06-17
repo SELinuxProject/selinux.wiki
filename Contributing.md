@@ -27,8 +27,8 @@ using a custom policy please include it as well.
 ## Compiling
 
 There are a number of dependencies required to build the userspace
-tools/libraries. Consult the README.md for the current list of dependencies
-and how to build the userspace code.
+tools/libraries. Consult the [README.md](https://github.com/SELinuxProject/selinux/blob/main/README.md)
+for the current list of dependencies and how to build the userspace code.
 
 ## Contributing Code
 
