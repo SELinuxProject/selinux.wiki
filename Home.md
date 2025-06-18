@@ -29,4 +29,4 @@ SELinux (e.g., Dbus).
 restorecon) for administering and using SELinux-enabled system.
 
 The software can be obtained as tested [releases](Releases)
-or from the [development repository](Contributing)
+or from the [development repository](https://github.com/SELinuxProject/selinux)
