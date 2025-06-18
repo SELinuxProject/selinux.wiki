@@ -17,7 +17,7 @@ Intros, Tutorials, and Retrospectives
 
 * [Security-Enhanced Linux for Mere Mortals](https://www.youtube.com/watch?v=_WOKRaM-HI4), 2018 Red Hat Summit.
 
-* Retrospective: 26 Years of Flexible MAC [Slides](https://static.sched.com/hosted_files/lssna19/e5/LSS2019-Retrospective-16-9.pdf) [Video](https://www.youtube.com/watch?v=AKWFbxbsU3o), 2019 Linux Security Summit North America.
+* Retrospective: 26 Years of Flexible MAC, [Slides](https://static.sched.com/hosted_files/lssna19/e5/LSS2019-Retrospective-16-9.pdf) [Video](https://www.youtube.com/watch?v=AKWFbxbsU3o), 2019 Linux Security Summit North America.
 
 * [Retrospective: 30 Years of Cybersecurity R&D](https://www.sos-vo.org/node/106936), 2024 Hot Topics in the Science of Security (HotSOS).
 
