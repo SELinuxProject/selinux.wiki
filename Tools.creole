@@ -29,15 +29,24 @@ Development tools are used when writing or debugging SELinux policy and are typi
 | Tool name | Description | Package |
 | audit2allow | used to read SELinux denials and show corresponding rules | selinux-python (upstream) or policycoreutils-python-utils (Fedora)|
 | audit2why | determine why a denial occured, for example if it was caused by a constraint, requires a kernel policy | selinux-python (upstream) or policycoreutils-python-utils (Fedora) |
+| dismod | query various parts of a compiled policy module or policy package | checkpolicy (as sedismod in Fedora) |
+| dispol | query various parts of a compiled kernel policy | checkpolicy (as sedispol in Fedora) |
 | getconlist | list all SELinux contexts reachable for the specified user from the current or specified context | libselinux-utils (as selinuxconlist in Fedora) |
 | getdefaultcon | display the default SELinux context for the specified user from the specified context | libselinux-utils (as selinuxdefcon in Fedora) |
 | getpolicyload | display the maximum policy version supported by the kernel for loading | libselinux-utils |
-| matchpathcon | query the active filecontext file for how a particular path should be labeled | libselinux-utils |
-| dismod | query various parts of a compiled policy module or policy package (distributed as sedismod on Fedora and RHEL) | checkpolicy |
-| dispol | query various parts of a compiled kernel policy (distributed as sedispol on Fedora and RHEL)| checkpolicy |
+| matchpathcon | query the active file_contexts file for how a particular path should be labeled | libselinux-utils |
+| selabel_compare | compare two label configuration files | libselinux-utils |
+| selabel_digest | compute digests for a label configuration | libselinux-utils |
+| selabel_get_digests_all_partial_matches | check directory digest xattr against digest from labeling configuration | libselinux-utils |
+| selabel_lookup | look up the label for a given key in a label configuration | libselinux-utils |
+| selabel_lookup_best_match | look up the best matching context for a path with multiple links | libselinux-utils |
+| selabel_partial_match | determine whether a partial match is possible for a path | libselinux-utils |
+| selinux_check_access | check whether the specified permission is allowed | libselinux-utils |
+| selinuxexeccon | display the SELinux context that would be used for an executable from the current or specified context | libselinux-utils |
 | semodule_expand | expand a base policy module into a kernel policy | semodule-utils (upstream) or policycoreutils (Fedora) |
 | semodule_link | link a list of policy modules together | semodule-utils (upstream) or policycoreutils (Fedora) |
 | sepolgen-ifgen | generate the interface file that audit2allow uses to match interfaces to rules when generating refpolicy style policy modules | selinux-python (upstream) or policycoreutils-devel (Fedora) |
+| validatetrans | validate a context transition against policy | libselinux-utils |
 
 = Relabeling =
 
@@ -70,7 +79,7 @@ Runtime tools are used at runtime on end-systems to change or view the running b
 | secon | display the full context or its components for a specified object (file, process, key) | policycoreutils |
 | sefcontext_compile | compile file contexts configurations to a binary version for faster lookup | libselinux-utils |
 | selinuxenabled | Check whether SELinux is currently enabled | libselinux |
-| semanage | manage several aspects of SELinux including port, interface and node labeling, persistent file context and boolean settings, authorized roles and levels for SELinux users, authorized SELinux users and levels for seusers (login or Linux users), MLS translations and permissive types | selinux-python (2.7) or policycoreutils (<= 2.6) |
+| semanage | manage several aspects of SELinux including port, interface and node labeling, persistent file context and boolean settings, authorized roles and levels for SELinux users, authorized SELinux users and levels for seusers (login or Linux users), MLS translations and permissive types | selinux-python (upstream) or policycoreutils-python-utils (Fedora) |
 | semodule | insert, delete and list SELinux policy modules on the running system | policycoreutils |
 | sestatus | get several pieces of information about the running state of SELinux including enabled status, enforcing/permissive, policy name and contexts of various important processes and files | policycoreutils |
 | setenforce | set the enforcing state of the kernel access vector cache | libselinux |
