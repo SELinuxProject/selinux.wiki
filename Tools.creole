@@ -33,14 +33,12 @@ Development tools are used when writing SELinux policy and are typically install
 | getdefaultcon | display the default SELinux context for the specified user from the specified context | libselinux-utils (as selinuxdefcon) |
 | getpolicyload | display the maximum policy version supported by the kernel for loading | libselinux-utils |
 | matchpathcon | query the active filecontext file for how a particular path should be labeled | libselinux |
-
-| secon | see the context of an selinux object (file, process, key) | policycoreutils |
 | dismod | query various parts of a compiled policy module or policy package (distributed as sedismod on Fedora and RHEL) | checkpolicy |
 | dispol | query various parts of a compiled kernel policy (distributed as sedispol on Fedora and RHEL)| checkpolicy |
 | selinux_check_secure_tty_context | Check whether a tty context is a securetty context | libselinux |
 | semodule_expand | expand a base policy module into a kernel policy | semodule-utils (2.7 upstream) or policycoreutils (<= 2.6 upstream or any version Fedora) |
 | semodule_link | link a list of policy modules together | semodule-utils (>= 2.7 upstream) or policycoreutils (<= 2.6 upstream or any version Fedora) |
-| sepolgen-ifgen | generate the interface file that audit2allow uses to match interfaces to rules when generating refpolicy style policy modules | selinux-python (>= 2.7 upstream) or policycoreutils-devel (<= 2.6 or Fedora) |
+| sepolgen-ifgen | generate the interface file that audit2allow uses to match interfaces to rules when generating refpolicy style policy modules | selinux-python (>= 2.7 upstream) or policycoreutils-devel (<= 2.6 or any version Fedora) |
 
 = Relabeling =
 
@@ -53,7 +51,7 @@ Relabeling tools are used to relabel files given different kinds of inputs. Some
 | rlpkg | relabel files based on gentoo package (gentoo specific) | gentoo |
 | restorecon | relabel files based on path | policycoreutils |
 | restorecond | daemon that uses inotify to relabel files at runtime | restorecond (2.7) or policycoreutils-restorecond (<= 2.6 upstream or any version Fedora) |
-| setfiles | relabel files based on path, must provide file_contexts file or verify file context file validity against binary policy | policycoreutils |
+| setfiles | relabel files based on file_contexts configuration or verify file_contexts validity against binary policy | policycoreutils |
 
 = Runtime =
 
@@ -70,6 +68,7 @@ Runtime tools are used at runtime on end-systems to change or view the running b
 | open_init_pty | used by run_init to run a process under a new pty | policycoreutils |
 | runcon | run a command with a specified SELinux context, does not re-authenticate, suitable for use in scripts to run a service in a different domain | coreutils |
 | run_init | run an init script in the appropriate domain | policycoreutils |
+| secon | display the full context or its components for a specified object (file, process, key) | policycoreutils |
 | sefcontext_compile | compile file contexts configurations to a binary version for faster lookup | libselinux-utils |
 | selinuxenabled | Check whether SELinux is currently enabled | libselinux |
 | semanage | manage several aspects of SELinux including port, interface and node labeling, persistent file context and boolean settings, authorized roles and levels for SELinux users, authorized SELinux users and levels for seusers (login or Linux users), MLS translations and permissive types | selinux-python (2.7) or policycoreutils (<= 2.6) |
