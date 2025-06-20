@@ -17,7 +17,8 @@ Build time tools are used during building a policy from source into modules or a
 | Tool name | Description | Source |
 | checkmodule | compile a binary policy module from a module source file | checkpolicy |
 | checkpolicy | compile a kernel policy from a policy source file | checkpolicy |
-| semodule_package | create a binary policy package from a binary module and optionally zero or more of file contexts, seusers, user_extra, and/or netfilter_contexts file | semodule-utils (upstream since 2.7) or policycoreutils (Fedora) |
+| semodule_package | create a binary policy package from a binary module and optionally zero or more of file contexts, seusers, user_extra, and/or netfilter_contexts file | semodule-utils (since 2.7) or policycoreutils (< 2.7 or any version in Fedora) |
+| semodule_unpackage | extract the binary policy module and optionally the file contexts file from a binary policy package | semodule-utils (since 2.7) or policycoreutils (< 2.7 or any version in Fedora) |
 | secilc | compile a binary kernel policy from a Common Intermediate Language (CIL) policy module | secilc |
 
 = Debugging = 
