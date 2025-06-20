@@ -67,7 +67,7 @@ Relabeling tools are used to relabel files given different kinds of inputs. Some
 
 = Runtime =
 
-Runtime tools are used at runtime on end-systems to change or view the running behavior of SELinux. Some may not be installed on end-systems such as setroubleshootd (only useful if end users need help debugging policy denials beyond audit2why/audit2allow) and mctransd (only needed on systems employing MCS/MLS label translation configurations).
+Runtime tools are used at runtime on end-systems to change or view the running behavior of SELinux. Some might not be installed on end-systems such as setroubleshootd (only needed if end users need notifications of and help with policy denials), system-config-selinux (only needed if a GUI is required to manage SELinux), and mctransd (only needed on systems employing MCS/MLS label translation configurations). These should be omitted from hardened systems that do not require them.
 
 | Tool name | Description | Package |
 | avcstat | give statistics about the in-kernel access vector cache, such as number of lookups, hits and misses | libselinux-utils |
@@ -89,3 +89,4 @@ Runtime tools are used at runtime on end-systems to change or view the running b
 | setenforce | set the enforcing state of the kernel access vector cache | libselinux-utils |
 | setroubleshootd | a daemon that watches for denials and offers suggestions on fixing them (has multiple frontends including a gnome tray interface) | Red Hat |
 | setsebool | set the state of an SELinux boolean either temporarilly or persistently | policycoreutils |
+| system-config-selinux | GUI for managing SELinux | selinux-gui (upstream) or policycoreutils-gui (Fedora) |
