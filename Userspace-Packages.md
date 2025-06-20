@@ -77,7 +77,7 @@ You can use your favorite package manager to query for all the packages that dep
 
     sudo dnf repoquery --disablerepo=\* --enablerepo=fedora --whatrequires='libselinux.so.1()(64bit)' --qf '%{sourcerpm}\n'
 
-A historical list of userspace packages modified for SELinux is below, but this list is quite out of date so it mostly serves to document why specific programs were modified for SELinux.
+A historical list of userspace packages modified for SELinux is below, but this list is quite out of date so it mostly serves to document why specific programs were modified for SELinux originally. Use a command like the one above to check for an up-to-date list.
 
 -   SysVinit, systemd, or other init programs - load initial policy, set enforcing mode
 -   pam - set security context for user sessions, check SELinux permissions for privileged operations
