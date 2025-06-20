@@ -7,7 +7,7 @@ code, additional tools, or updated documentation are all welcome.
 You can find a list of open issues to the SELinux userspace code at
 https://github.com/SELinuxProject/selinux/issues
 
-See the SELinux kernel [Getting Started](https://github.com/selinuxproject/selinux-kernel/wiki/Getting-Started) guide if you want to contribute to SELinux kernel development.
+See the SELinux kernel [Getting Started](https://github.com/selinuxproject/selinux-kernel/wiki/Getting-Started) guide if you want to contribute to SELinux kernel development instead.
 
 ## Mailing list
 
@@ -47,9 +47,6 @@ When adding new, large features or tools it is best to discuss the
 design on the mailing list prior to submitting the patch.
 
 ## Development Repository
-
-Git is a modern source code management system. For more information
-about Git please see the Git website.
 
 To get a copy of the SELinux userland repository you can
 run:
