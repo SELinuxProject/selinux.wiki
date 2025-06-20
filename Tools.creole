@@ -1,33 +1,33 @@
 = Analysis =
 
-Analysis tools are primarily used to analyze the on-disk policy for certain criteria, for example information flow. These tools form the basis on which we can make claims concerning the security properties of an SELinux system. They are required on development systems being used to analyze a target policy, and are rarely installed on the target production systems.
+Analysis tools are primarily used to analyze the kernel policy (either the on-disk policy file or the kernel's in-memory policy via /sys/fs/selinux/policy) for certain criteria, for example information flow. These tools form the basis on which we can make claims concerning the security properties of an SELinux system. They are required on development systems being used to analyze a target policy, and are rarely installed on the target production systems.
 
 | Tool name | Description | Source |
-| apol | perform many analyses on the target policy including domain transition, information flow, standard queries, filesystem analysis and so on | setools |
-| sediff | perform a semantic difference between two policies | setools |
-| sesearch | query a policy file for various parts of the policy such as te rules, symbols, etc | setools |
-| seinfo | query the components of a SELinux policy | setools | 
-| sedta | perform domain transition analysis on a policy | setools | 
-| seinfoflow | perform information flow analysis on a policy | setools | 
+| apol | perform many analyses on the target policy including domain transition, information flow, standard queries, filesystem analysis and so on | setools-gui |
+| sediff | perform a semantic difference between two policies | setools-console |
+| sesearch | query a policy file for various parts of the policy such as te rules, symbols, etc | setools-console |
+| seinfo | query the components of a SELinux policy | setools-console | 
+| sedta | perform domain transition analysis on a policy | setools-console-analyses | 
+| seinfoflow | perform information flow analysis on a policy | setools-console-analyses | 
 
 = Build time =
 
 Build time tools are used during building a policy from source into modules or a monolithic kernel policy. They are required on systems that intend to build policies from source, including production systems that use tools such as audit2allow to add new policy rules at runtime. They are not required on typical non-developer end-systems.
 
 | Tool name | Description | Source |
-| checkmodule | create a policy module from a module source file | checkpolicy |
-| checkpolicy | create a kernel policy from a policy source file | checkpolicy |
-| semodule_package | create a policy package from a compiled module and optionally file context, seuser, userextra, and netfilter context file | semodule-utils (2.7) or policycoreutils (<= 2.6) |
-| secilc | create a kernel policy from a Common Intermediate Language (CIL) policy module | secilc |
+| checkmodule | compile a binary policy module from a module source file | checkpolicy |
+| checkpolicy | compile a kernel policy from a policy source file | checkpolicy |
+| semodule_package | create a binary policy package from a binary module and optionally zero or more of file contexts, seusers, user_extra, and/or netfilter_contexts file | semodule-utils (upstream since 2.7) or policycoreutils (Fedora) |
+| secilc | compile a binary kernel policy from a Common Intermediate Language (CIL) policy module | secilc |
 
 = Debugging = 
 
-Debugging tools give policy developers and SELinux toolchain developers information useful in finding or troubleshooting a problem related to SELinux. They may be installed on end-systems during development and testing but not typically during production.
+Debugging tools provide policy developers and SELinux toolchain developers with information useful in finding or troubleshooting a problem related to SELinux. They may be installed on end-systems during development and testing but not typically used during production.
 
 | Tool name | Description | Source |
 | compute_av | query the kernel security server for an access vector decision | libselinux |
 | compute_create | query the kernel security server for a transition decision | libselinux |
-| compute_member | query the kernel security server for a labeling decision on a polyinstanciated object | libselinux |
+| compute_member | query the kernel security server for a labeling decision on a polyinstantiated object | libselinux |
 | compute_relabel | query the kernel security server for a relabel decision | libselinux |
 | compute_user | query the kernel security server for a set of reachable user contexts from a source context | libselinux |
 | getconlist | uses security_compute_user(3) and orders the resulting list based on default_contexts file and per-user context files | libselinux |
@@ -41,7 +41,7 @@ Debugging tools give policy developers and SELinux toolchain developers informat
 
 = Development =
 
-Development tools are used when writing SELinux policy and are typically installed on development systems or end-systems during development and testing. Some tools are more focused on typical end-users while others are more focused on experienced policy developers. For example audit2allow can be used by typical users to create policies from denials while sedispol would only be used by experienced developers to understand the ramifications of rules added to the source policy.
+Development tools are used when writing SELinux policy and are typically installed on development systems or end-systems during development and testing. Some tools are more focused on typical end-users while others are more focused on experienced policy developers. For example audit2allow may be used by typical users to create policies from audit messages while sedispol would generally only be used by kernel or policy developers to inspect specific components of a kernel policy.
 
 | Tool name | Description | Source |
 | audit2allow | used to read SELinux denials and show corresponding rules | selinux-python (2.7) or policycoreutils (<= 2.6)|
@@ -58,11 +58,13 @@ Development tools are used when writing SELinux policy and are typically install
 
 = Relabeling =
 
-Relabeling tools are used to relabel files given different kinds of inputs. Some tools simply take a context while others query the active file_context file on the system. Some are able to look at the package data of the distribution they are using to get a list of files to be relabeled. Not included in this list is the init script used on some systems to relabel a filesystem automatically at boot time when necessary.
+Relabeling tools are used to relabel files given different kinds of inputs. Some tools simply take a context while others query the active file_contexts file on the system. Some are able to look at the package data of the distribution they are using to get a list of files to be relabeled. Not included in this list is the init script or systemd unit file used on some systems to relabel a filesystem automatically at boot time when necessary.
 
 | Tool name | Description | Source |
 | chcon | change the context or part of a context on a file | coreutils |
+| chcat | change the categories on a file, or the authorized categories for a user | selinux-python (2.7) or policycoreutils (<= 2.6) |
 | fixfiles | relabel files or verify file labels based on rpm package name or path; uses active file_context file | policycoreutils |
+| genhomedircon | generate user home directory file contexts based on template file contexts (HOMEDIR, HOMEROOT, etc) | policycoreutils |
 | rlpkg | relabel files based on gentoo package (gentoo specific) | gentoo |
 | restorecon | relabel files based on path | policycoreutils |
 | restorecond | daemon that uses inotify to relabel files at runtime | restorecond (2.7) or policycoreutils (<= 2.6) |
@@ -70,19 +72,16 @@ Relabeling tools are used to relabel files given different kinds of inputs. Some
 
 = Runtime =
 
-Runtime tools are used at runtime on end-systems to change or view the running behavior of SELinux. Some may not be used on secure end-systems such as setroubleshootd.
+Runtime tools are used at runtime on end-systems to change or view the running behavior of SELinux. Some may not be installed on end-systems such as setroubleshootd (only useful if end users need help debugging policy denials beyond audit2why/audit2allow) and mctransd (only needed on systems employing MCS/MLS label translation configurations).
 
 | Tool name | Description | Source |
 | avcstat | give statistics about the in-kernel access vector cache, such as number of lookups, hits and misses | libselinux |
-| chcat | change the categories on a file, or the authorized categories for a user | selinux-python (2.7) or policycoreutils (<= 2.6) |
-| genhomedircon | generate user home directory file contexts based on template file contexts (HOMEDIR, HOMEROOT, etc) | policycoreutils |
 | getenforce | get the enforcing state of the kernel access vector cache | libselinux |
 | getsebool | get the current state of an SELinux boolean in the SELinux security server | libselinux |
 | load_policy | load the active kernel policy | policycoreutils |
 | mcstransd | daemon that provides translations for levels and categories | mcstrans |
 | newrole | change your role, type or level, requires re-authentication, suitable for use by user domains | policycoreutils |
 | open_init_pty | used by run_init to run a process under a new pty | policycoreutils |
-| replcon | replace all or some of a file context, supports globbing and regex in search fields | setools |
 | runcon | run a command with a specified SELinux context, does not re-authenticate, suitable for use in scripts to run a service in a different domain | coreutils |
 | run_init | run an init script in the appropriate domain | policycoreutils |
 | selinuxenabled | Check whether SELinux is currently enabled | libselinux |
