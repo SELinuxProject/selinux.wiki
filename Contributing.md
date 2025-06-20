@@ -5,7 +5,7 @@ other open source projects. Bug reports, new features to the existing
 code, additional tools, or updated documentation are all welcome.
 
 You can find a list of open issues to the SELinux userspace code at
-https://github.com/SELinuxProject/selinux/issues.
+https://github.com/SELinuxProject/selinux/issues
 
 See the SELinux kernel [Getting Started](https://github.com/selinuxproject/selinux-kernel/wiki/Getting-Started) guide if you want to contribute to SELinux kernel development.
 
