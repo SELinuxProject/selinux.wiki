@@ -48,7 +48,11 @@ userspace SELinux releases.
 
 ## Userspace Packages with modifications for SELinux
 
-This list is historical and very out of date. You can use your favorite package manager to query for all the packages that depend on libselinux as an approximation of which ones have been modified for SELinux.
+You can use your favorite package manager to query for all the packages that depend on libselinux as an approximation of which ones have been modified for SELinux. For example, on Fedora, you can run the following command:
+
+    sudo dnf repoquery --disablerepo=\* --enablerepo=fedora --whatrequires='libselinux.so.1()(64bit)' --qf '%{sourcerpm}\n'
+
+A historical list of userspace packages modified for SELinux is below, but this list is quite out of date so it mostly serves to document why specific programs were modified for SELinux.
 
 -   SysVinit, systemd, or other init programs - load initial policy, set enforcing mode
 -   pam - set security context for user sessions, check SELinux permissions for privileged operations
