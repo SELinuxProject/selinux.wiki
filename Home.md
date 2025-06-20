@@ -18,12 +18,12 @@ kernel for enforcement.
 (e.g., libsemanage) used to install, remove, and update SELinux policies
 on running systems.
 
-* Policy development - tools to aid in the creation and updating of
-policies (e.g., audit2why and audit2allow).
+* Policy development - tools to aid in the debugging and generation of
+policies (e.g., audit2why, audit2allow, sepolgen).
 
 * SELinux services - libraries (e.g., libselinux) for applications that
 must be aware of SELinux or enforce access control decisions using
-SELinux (e.g., Dbus).
+SELinux (e.g., D-Bus, systemd).
 
 * SELinux utilities - low-level utilities (e.g., setenforce and
 restorecon) for administering and using SELinux-enabled system.
