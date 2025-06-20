@@ -7,6 +7,8 @@ code, additional tools, or updated documentation are all welcome.
 You can find a list of open issues to the SELinux userspace code at
 https://github.com/SELinuxProject/selinux/issues.
 
+See the SELinux kernel [Getting Started](https://github.com/selinuxproject/selinux-kernel/wiki/Getting-Started) guide if you want to contribute to SELinux kernel development.
+
 ## Mailing list
 
 SELinux has a public mailing list for developers, subscribe by sending an email to [selinux+subscribe@vger.kernel.org](mailto:selinux+subscribe@vger.kernel.org). It is generally wise to read relevant postings to the list before beginning any area of new work. Searchable mailing list archives are available externally at https://lore.kernel.org/selinux/ . Patches for SELinux are tracked via https://patchwork.kernel.org/project/selinux/list/ .
