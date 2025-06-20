@@ -66,10 +66,14 @@ userspace SELinux releases.
 
 -   selinux-gui provides a GUI for managing SELinux, originally contributed by Red Hat. This is generally
     unnecessary since one can use semanage and other command-line utilities or can use cockpit-selinux
-    for management.
+    for management. Fedora packages this as policycoreutils-gui.
 
 -   selinux-dbus provides a D-Bus-based service and configuration for managing SELinux,
     likewise originally contributed by Red Hat. This is also generally unnecessary.
+    Fedora packages this as policycoreutils-dbus.
+
+-   selinux-sandbox provides a SELinux-based sandbox originally contributed by Red Hat. This
+    is optional. Fedora packages this as policycoreutils-sandbox.
 
 ## Userspace Packages with modifications for SELinux
 
