@@ -54,7 +54,6 @@ Development tools are used when writing SELinux policy and are typically install
 | semodule_expand | expand a base policy module into a kernel policy | semodule-utils (2.7) or policycoreutils (<= 2.6) |
 | semodule_link | link a list of policy modules together | semodule-utils (2.7) or policycoreutils (<= 2.6) |
 | sepolgen-ifgen | generate the interface file that audit2allow uses to match interfaces to rules when generating refpolicy style policy modules | selinux-python (2.7) or policycoreutils (<= 2.6) |
-| SLIDE | SELinux policy IDE based off eclipse | eclipse-slide | 
 
 = Relabeling =
 
