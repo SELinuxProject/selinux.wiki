@@ -85,5 +85,5 @@ Runtime tools are used at runtime on end-systems to change or view the running b
 | sestatus | get several pieces of information about the running state of SELinux including enabled status, enforcing/permissive, policy name and contexts of various important processes and files | policycoreutils |
 | setenforce | set the enforcing state of the kernel access vector cache | libselinux-utils |
 | setroubleshoot | a daemon that watches for denials and offers suggestions on fixing them (has multiple frontends including a gnome tray interface) | setroubleshoot-server (Fedora) |
-| setsebool | set the state of an SELinux boolean either temporarilly or persistently | policycoreutils |
+| setsebool | set one or more SELinux booleans | policycoreutils |
 | system-config-selinux | GUI for managing SELinux | selinux-gui (upstream) or policycoreutils-gui (Fedora) |
