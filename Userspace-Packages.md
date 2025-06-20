@@ -1,7 +1,6 @@
 While the kernel changes to Linux are the basis of SELinux, there are a
 few userspace packages that are specific to SELinux and there are a few
-system applications (primarily authentication applications such as login
-and ssh) that must be modified to properly set SELinux security
+system applications that must be modified to properly set SELinux security
 contexts. A number of additional applications can provide additional
 security or help maintain a SELinux system if modified to take advantage
 of the SELinux kernel features.
