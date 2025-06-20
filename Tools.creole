@@ -27,8 +27,8 @@ Build time tools are used during building a policy from source into modules or a
 Development tools are used when writing or debugging SELinux policy and are typically installed on development systems or end-systems during development and testing. Some tools are more focused on typical end-users while others are more focused on experienced kernel or policy developers. For example, audit2allow may be used by typical end users to create policies from audit messages, while sedispol would generally only be used by kernel or policy developers to inspect specific components of a kernel policy.
 
 | Tool name | Description | Package |
-| audit2allow | used to read SELinux denials and show corresponding rules | selinux-python (upstream) or policycoreutils-python-utils (Fedora)|
-| audit2why | determine why a denial occured, for example if it was caused by a constraint, requires a kernel policy | selinux-python (upstream) or policycoreutils-python-utils (Fedora) |
+| audit2allow | generate allow rules from SELinux AVC audit messages | selinux-python (upstream) or policycoreutils-python-utils (Fedora)|
+| audit2why | diagnose the cause of SELinux AVC audit messages via policy analysis | selinux-python (upstream) or policycoreutils-python-utils (Fedora) |
 | dismod | query various parts of a compiled policy module or policy package | checkpolicy (as sedismod in Fedora) |
 | dispol | query various parts of a compiled kernel policy | checkpolicy (as sedispol in Fedora) |
 | getconlist | list all SELinux contexts reachable for the specified user from the current or specified context | libselinux-utils (as selinuxconlist in Fedora) |
@@ -84,6 +84,6 @@ Runtime tools are used at runtime on end-systems to change or view the running b
 | semodule | insert, delete and list SELinux policy modules on the running system | policycoreutils |
 | sestatus | get several pieces of information about the running state of SELinux including enabled status, enforcing/permissive, policy name and contexts of various important processes and files | policycoreutils |
 | setenforce | set the enforcing state of the kernel access vector cache | libselinux-utils |
-| setroubleshootd | a daemon that watches for denials and offers suggestions on fixing them (has multiple frontends including a gnome tray interface) | Red Hat |
+| setroubleshoot | a daemon that watches for denials and offers suggestions on fixing them (has multiple frontends including a gnome tray interface) | setroubleshoot-server (Fedora) |
 | setsebool | set the state of an SELinux boolean either temporarilly or persistently | policycoreutils |
 | system-config-selinux | GUI for managing SELinux | selinux-gui (upstream) or policycoreutils-gui (Fedora) |
