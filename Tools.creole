@@ -49,7 +49,6 @@ Development tools are used when writing or debugging SELinux policy and are typi
 | sepolgen | generate a policy module | selinux-python (upstream) or policycoreutils-devel (Fedora) |
 | sepolgen-ifgen | generate the interface file that audit2allow uses to match interfaces to rules when generating refpolicy style policy modules | selinux-python (upstream) or policycoreutils-devel (Fedora) |
 | sepolicy | front-end for inspecting or generating policy | selinux-python (upstream) or policycoreutils-devel (Fedora) |
-| system-config-selinux | GUI for configuring SELinux | policycoreutils-gui |
 | validatetrans | validate a context transition against policy | libselinux-utils |
 
 = Relabeling =
@@ -67,7 +66,7 @@ Relabeling tools are used to relabel files given different kinds of inputs. Some
 
 = Runtime =
 
-Runtime tools are used at runtime on end-systems to change or view the running behavior of SELinux. Some might not be installed on end-systems such as setroubleshootd (only needed if end users need notifications of and help with policy denials), system-config-selinux (only needed if a GUI is required to manage SELinux), and mctransd (only needed on systems employing MCS/MLS label translation configurations). These should be omitted from hardened systems that do not require them.
+Runtime tools are used at runtime on end-systems to change or view the running behavior of SELinux. Some might not be installed on end-systems such as setroubleshootd (only needed if end users need notifications of and help with policy denials), system-config-selinux (only needed if a GUI is required to manage SELinux), and mctransd (only needed on systems requiring MCS/MLS human-readable label translation configurations). These three tools should be omitted from systems that do not require them.
 
 | Tool name | Description | Package |
 | avcstat | give statistics about the in-kernel access vector cache, such as number of lookups, hits and misses | libselinux-utils |
@@ -77,9 +76,7 @@ Runtime tools are used at runtime on end-systems to change or view the running b
 | load_policy | load the active kernel policy | policycoreutils |
 | mcstransd | daemon that provides translations for levels and categories | mcstrans |
 | newrole | change your role, type or level, requires re-authentication, suitable for use by user domains | policycoreutils |
-| open_init_pty | used by run_init to run a process under a new pty | policycoreutils |
 | runcon | run a command with a specified SELinux context, does not re-authenticate, suitable for use in scripts to run a service in a different domain | coreutils |
-| run_init | run an init script in the appropriate domain | policycoreutils |
 | secon | display the full context or its components for a specified object (file, process, key) | policycoreutils |
 | sefcontext_compile | compile file contexts configurations to a binary version for faster lookup | libselinux-utils |
 | selinuxenabled | Check whether SELinux is currently enabled | libselinux-utils |
