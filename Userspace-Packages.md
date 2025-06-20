@@ -14,10 +14,15 @@ userspace SELinux releases.
 -   libsepol is the binary policy manipulation library. It doesn't
     depend upon or use any of the other components.
 
--   checkpolicy is the policy compiler. It uses libsepol to generate the
-    binary policy. checkpolicy uses the static libsepol since it deals
-    with low level details of the policy that have not been
-    encapsulated/abstracted by a proper shared library interface.
+-   checkpolicy is the SELinux policy compiler (for the original SELinux
+    policy.conf language). It uses libsepol to generate the binary policy.
+    checkpolicy uses the static libsepol since it deals with low level details
+    of the policy that have not been encapsulated/abstracted by a proper shared
+    library interface.
+
+-   secilc is the SELinux Common Intermediate Language (CIL) compiler. Like
+    checkpolicy, it uses libsepol to generate the binary policy, but unlike
+    checkpolicy, it can use the shared library.
 
 -   libselinux is the runtime SELinux library that provides interfaces
     (e.g. library functions for the SELinux kernel APIs like getcon(),
@@ -30,11 +35,10 @@ userspace SELinux releases.
     binary policy manipulation and libselinux for interacting with the
     SELinux system. It also exec's helper programs for loading policy
     and for checking whether the file\_contexts configuration is valid
-    (load\_policy and setfiles from policycoreutils) presently, although
-    this may change at least for the bootstrapping case (for rpm).
+    (load\_policy and setfiles, respectively, from policycoreutils).
 
 -   sepolgen is a python module/library that forms the core of the
-    modern audit2allow (a rewrite).
+    audit2allow and sepolicy programs.
 
 -   policycoreutils is a collection of policy utilities (originally the
     "core" set of utilities needed to use SELinux, although it has grown
@@ -45,6 +49,28 @@ userspace SELinux releases.
     libselinux as well). setsebool uses libselinux to make
     non-persistent boolean changes (via the kernel interface) and uses
     libsemanage to make persistent boolean changes.
+
+-   The python-based modules and utilities deemed non-essential to base SELinux operation
+    were later migrated from policycoreutils to a separate selinux-python package
+    upstream, with some distributions like Fedora instead splitting them up into
+    python3-policycoreutils, policycoreutils-python-utils, and policycoreutils-devel
+    depending on the particular component.
+
+-   The set of semodule utility programs that are only required on development
+    systems were likewise later migrated to a separate semodule-utils package
+    upstream, with some distributions like Fedora leaving them in policycoreutils.
+
+-   mcstrans is a label translation daemon to support MLS systems, originally contributed by Joe Nall.
+    It links with the static libsepol in order to leverage private data structures and
+    functions for efficient mapping of category sets. mcstrans is only required when one
+    needs to translate between the internal SELinux MCS/MLS labels and human-readable labels.
+
+-   selinux-gui provides a GUI for managing SELinux, originally contributed by Red Hat. This is generally
+    unnecessary since one can use semanage and other command-line utilities or can use cockpit-selinux
+    for management.
+
+-   selinux-dbus provides a D-Bus-based service and configuration for managing SELinux,
+    likewise originally contributed by Red Hat. This is also generally unnecessary.
 
 ## Userspace Packages with modifications for SELinux
 
