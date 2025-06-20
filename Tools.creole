@@ -41,11 +41,15 @@ Development tools are used when writing or debugging SELinux policy and are typi
 | selabel_lookup | look up the label for a given key in a label configuration | libselinux-utils |
 | selabel_lookup_best_match | look up the best matching context for a path with multiple links | libselinux-utils |
 | selabel_partial_match | determine whether a partial match is possible for a path | libselinux-utils |
-| selinux_check_access | check whether the specified permission is allowed | libselinux-utils |
 | selinuxexeccon | display the SELinux context that would be used for an executable from the current or specified context | libselinux-utils |
+| selinux-polgengui | GUI for policy generation | selinux-gui (upstream) or policycoreutils-gui (Fedora) |
+| selinux_check_access | check whether the specified permission is allowed | libselinux-utils |
 | semodule_expand | expand a base policy module into a kernel policy | semodule-utils (upstream) or policycoreutils (Fedora) |
 | semodule_link | link a list of policy modules together | semodule-utils (upstream) or policycoreutils (Fedora) |
+| sepolgen | generate a policy module | selinux-python (upstream) or policycoreutils-devel (Fedora) |
 | sepolgen-ifgen | generate the interface file that audit2allow uses to match interfaces to rules when generating refpolicy style policy modules | selinux-python (upstream) or policycoreutils-devel (Fedora) |
+| sepolicy | front-end for inspecting or generating policy | selinux-python (upstream) or policycoreutils-devel (Fedora) |
+| system-config-selinux | GUI for configuring SELinux | policycoreutils-gui |
 | validatetrans | validate a context transition against policy | libselinux-utils |
 
 = Relabeling =
@@ -78,12 +82,10 @@ Runtime tools are used at runtime on end-systems to change or view the running b
 | run_init | run an init script in the appropriate domain | policycoreutils |
 | secon | display the full context or its components for a specified object (file, process, key) | policycoreutils |
 | sefcontext_compile | compile file contexts configurations to a binary version for faster lookup | libselinux-utils |
-| selinuxenabled | Check whether SELinux is currently enabled | libselinux |
+| selinuxenabled | Check whether SELinux is currently enabled | libselinux-utils |
 | semanage | manage several aspects of SELinux including port, interface and node labeling, persistent file context and boolean settings, authorized roles and levels for SELinux users, authorized SELinux users and levels for seusers (login or Linux users), MLS translations and permissive types | selinux-python (upstream) or policycoreutils-python-utils (Fedora) |
 | semodule | insert, delete and list SELinux policy modules on the running system | policycoreutils |
 | sestatus | get several pieces of information about the running state of SELinux including enabled status, enforcing/permissive, policy name and contexts of various important processes and files | policycoreutils |
-| setenforce | set the enforcing state of the kernel access vector cache | libselinux |
+| setenforce | set the enforcing state of the kernel access vector cache | libselinux-utils |
 | setroubleshootd | a daemon that watches for denials and offers suggestions on fixing them (has multiple frontends including a gnome tray interface) | Red Hat |
 | setsebool | set the state of an SELinux boolean either temporarilly or persistently | policycoreutils |
-| system-config-selinux | Red Hat GUI that wraps most semanage functionality | Red Hat |
-| togglesebool | Toggles an SELinux Boolean, only runtime, not persistently | libselinux |
