@@ -18,46 +18,45 @@ Build time tools are used during building a policy from source into modules or a
 | Tool name | Description | Package |
 | checkmodule | compile a binary policy module from a module source file | checkpolicy |
 | checkpolicy | compile a kernel policy from a policy source file | checkpolicy |
-| semodule_package | create a binary policy package from a binary module and optionally zero or more of file contexts, seusers, user_extra, and/or netfilter_contexts file | semodule-utils (since 2.7 upstream) or policycoreutils (< 2.7 upstream or any version in Fedora) |
-| semodule_unpackage | extract the binary policy module and optionally the file contexts file from a binary policy package | semodule-utils (since 2.7 upstream) or policycoreutils (< 2.7 upstream or any version in Fedora) |
+| semodule_package | create a binary policy package from a binary module and optionally zero or more of file contexts, seusers, user_extra, and/or netfilter_contexts file | semodule-utils (upstream) or policycoreutils (Fedora) |
+| semodule_unpackage | extract the binary policy module and optionally the file contexts file from a binary policy package | semodule-utils (upstream) or policycoreutils (Fedora) |
 | secilc | compile a binary kernel policy from a Common Intermediate Language (CIL) policy module | secilc |
 
 = Development =
 
-Development tools are used when writing SELinux policy and are typically installed on development systems or end-systems during development and testing. Some tools are more focused on typical end-users while others are more focused on experienced kernel or policy developers. For example audit2allow may be used by typical end users to create policies from audit messages while sedispol would generally only be used by kernel or policy developers to inspect specific components of a kernel policy.
+Development tools are used when writing or debugging SELinux policy and are typically installed on development systems or end-systems during development and testing. Some tools are more focused on typical end-users while others are more focused on experienced kernel or policy developers. For example, audit2allow may be used by typical end users to create policies from audit messages, while sedispol would generally only be used by kernel or policy developers to inspect specific components of a kernel policy.
 
-| Tool name | Description | Source |
+| Tool name | Description | Package |
 | audit2allow | used to read SELinux denials and show corresponding rules | selinux-python (upstream) or policycoreutils-python-utils (Fedora)|
 | audit2why | determine why a denial occured, for example if it was caused by a constraint, requires a kernel policy | selinux-python (upstream) or policycoreutils-python-utils (Fedora) |
-| getconlist | list all SELinux contexts reachable for the specified user from the current or specified context | libselinux-utils (as selinuxconlist) |
-| getdefaultcon | display the default SELinux context for the specified user from the specified context | libselinux-utils (as selinuxdefcon) |
+| getconlist | list all SELinux contexts reachable for the specified user from the current or specified context | libselinux-utils (as selinuxconlist in Fedora) |
+| getdefaultcon | display the default SELinux context for the specified user from the specified context | libselinux-utils (as selinuxdefcon in Fedora) |
 | getpolicyload | display the maximum policy version supported by the kernel for loading | libselinux-utils |
-| matchpathcon | query the active filecontext file for how a particular path should be labeled | libselinux |
+| matchpathcon | query the active filecontext file for how a particular path should be labeled | libselinux-utils |
 | dismod | query various parts of a compiled policy module or policy package (distributed as sedismod on Fedora and RHEL) | checkpolicy |
 | dispol | query various parts of a compiled kernel policy (distributed as sedispol on Fedora and RHEL)| checkpolicy |
-| selinux_check_secure_tty_context | Check whether a tty context is a securetty context | libselinux |
-| semodule_expand | expand a base policy module into a kernel policy | semodule-utils (2.7 upstream) or policycoreutils (<= 2.6 upstream or any version Fedora) |
-| semodule_link | link a list of policy modules together | semodule-utils (>= 2.7 upstream) or policycoreutils (<= 2.6 upstream or any version Fedora) |
-| sepolgen-ifgen | generate the interface file that audit2allow uses to match interfaces to rules when generating refpolicy style policy modules | selinux-python (>= 2.7 upstream) or policycoreutils-devel (<= 2.6 or any version Fedora) |
+| semodule_expand | expand a base policy module into a kernel policy | semodule-utils (upstream) or policycoreutils (Fedora) |
+| semodule_link | link a list of policy modules together | semodule-utils (upstream) or policycoreutils (Fedora) |
+| sepolgen-ifgen | generate the interface file that audit2allow uses to match interfaces to rules when generating refpolicy style policy modules | selinux-python (upstream) or policycoreutils-devel (Fedora) |
 
 = Relabeling =
 
 Relabeling tools are used to relabel files given different kinds of inputs. Some tools simply take a context while others query the active file_contexts file on the system. Some are able to look at the package data of the distribution they are using to get a list of files to be relabeled. Not included in this list is the init script or systemd unit file used on some systems to relabel a filesystem automatically at boot time when necessary.
 
-| Tool name | Description | Source |
+| Tool name | Description | Package |
 | chcon | change the context or part of a context on a file | coreutils |
-| chcat | change the categories on a file, or the authorized categories for a user | selinux-python (2.7) or policycoreutils-python-utils (<= 2.6 upstream or any version Fedora) |
-| fixfiles | relabel files or verify file labels based on rpm package name or path; uses active file_context file | policycoreutils |
+| chcat | change the categories on a file, or the authorized categories for a user | selinux-python (upstream) or policycoreutils-python-utils (Fedora) |
+| fixfiles | fix file labels based on active policy file_contexts files | policycoreutils |
 | rlpkg | relabel files based on gentoo package (gentoo specific) | gentoo |
-| restorecon | relabel files based on path | policycoreutils |
-| restorecond | daemon that uses inotify to relabel files at runtime | restorecond (2.7) or policycoreutils-restorecond (<= 2.6 upstream or any version Fedora) |
+| restorecon | restore files to the contexts specified by the file_contexts files | policycoreutils |
+| restorecond | daemon that watches for new files to be created and labels them at runtime | restorecond (upstream) or policycoreutils-restorecond (Fedora) |
 | setfiles | relabel files based on file_contexts configuration or verify file_contexts validity against binary policy | policycoreutils |
 
 = Runtime =
 
 Runtime tools are used at runtime on end-systems to change or view the running behavior of SELinux. Some may not be installed on end-systems such as setroubleshootd (only useful if end users need help debugging policy denials beyond audit2why/audit2allow) and mctransd (only needed on systems employing MCS/MLS label translation configurations).
 
-| Tool name | Description | Source |
+| Tool name | Description | Package |
 | avcstat | give statistics about the in-kernel access vector cache, such as number of lookups, hits and misses | libselinux-utils |
 | genhomedircon | generate user home directory file contexts based on template file contexts (HOMEDIR, HOMEROOT, etc) | policycoreutils |
 | getenforce | get the enforcing state of the kernel access vector cache | libselinux-utils |
