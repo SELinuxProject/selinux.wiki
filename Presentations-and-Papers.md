@@ -35,6 +35,8 @@ SELinux for Android
 
 * [SELinux in Android Lollipop and Marshmallow](https://kernsec.org/files/lss2015/lss2015_selinuxinandroidlollipopandm_smalley.pdf), 2015 Linux Security Summit.
 
+* [ioctl command whitelisting in SELinux](https://kernsec.org/files/lss2015/vanderstoep.pdf), 2015 Linux Security Summit.
+
 * [Honey, I Shrunk the Attack Surface - Adventures in Android Security Hardening](https://www.youtube.com/watch?v=EkL1sDMXRVk), 2017 Black Hat USA.
 
 * [SELinux in Android Oreo or: How I Learned to Stop Worrying and Love Attributes](http://events17.linuxfoundation.org/sites/events/files/slides/LSS%20-%20Treble%20%27n%27%20SELinux_0.pdf), 2017 Linux Security Summit.
