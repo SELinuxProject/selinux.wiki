@@ -23,6 +23,8 @@ Intros, Tutorials, and Retrospectives
 
 SELinux for Android
 
+* [The Case for Security Enhanced (SE) Android](https://events.static.linuxfound.org/images/stories/pdf/lf_abs12_smalley.pdf), 2012 Android Builders Summit.
+
 * [Laying a Secure Foundation for Mobile Devices](https://www.ndss-symposium.org/wp-content/uploads/2017/09/Presentation_Smalley.pdf), 2013 Network and Distributed System Security (NDSS) Symposium.
 
 * [Security Enhanced Android: Bringing Flexible MAC to Android](https://www.ndss-symposium.org/wp-content/uploads/2017/09/Presentation02_4.pdf), 2013 Network and Distributed System Security (NDSS) Symposium. 
