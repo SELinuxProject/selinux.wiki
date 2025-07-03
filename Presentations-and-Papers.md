@@ -47,7 +47,7 @@ State of SELinux semi-annual presentations from Linux Security Summit (LSS)
 * https://paul-moore.com/presentations
 
 Other SELinux talks
-* [SELinux All the Way Down: Namespaces for SELinux](https://lssna2025.sched.com/event/1zam6/selinux-all-the-way-down-namespaces-for-selinux-stephen-smalley-national-security-agency), [Slides](https://static.sched.com/hosted_files/lssna2025/27/NamespacesforSELinux.pdf), 2025 Linux Security Summit North America.
+* [SELinux All the Way Down: Namespaces for SELinux](https://lssna2025.sched.com/event/1zam6/selinux-all-the-way-down-namespaces-for-selinux-stephen-smalley-national-security-agency), [Slides](https://static.sched.com/hosted_files/lssna2025/27/NamespacesforSELinux.pdf) [Video](https://youtu.be/AwzGCOwxLoM), 2025 Linux Security Summit North America.
 
 # Papers
 
