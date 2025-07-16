@@ -4,120 +4,43 @@ Releases from the SELinux userspace project are in the form of source
 tarballs. For binary packages please refer to your distribution. The
 sha256sum output for each tarball is provided below.
 
-## Release 3.9-rc3
+## Release 3.9
 
-[Release Notes](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc3/RELEASE-3.9-rc3.txt)
+[Release Notes](https://github.com/SELinuxProject/selinux/releases/download/3.9/RELEASE-3.9.txt)
 
-[full log](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc3/log-3.9-rc3.txt)
+[full log](https://github.com/SELinuxProject/selinux/releases/download/3.9/log-3.9.txt)
 
-[short log](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc3/shortlog-3.9-rc3.txt)
+[short log](https://github.com/SELinuxProject/selinux/releases/download/3.9/shortlog-3.9.txt)
 
-[checkpolicy-3.9-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc3/checkpolicy-3.9-rc3.tar.gz) f168e9b7041ce9ae4565877901cbafe06a1064f99cab670c4f5656bc23b22eb2
+[checkpolicy-3.9.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9/checkpolicy-3.9.tar.gz) dd85b0173ca6e96b22ebf472bcbccf04eb10e1aa07add8f1b7e0e9e8e995e027
 
-[libselinux-3.9-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc3/libselinux-3.9-rc3.tar.gz) 2995b95e22b4de0ded89fee73389149d2377a3fb4754436a106483e954fa8a06
+[libselinux-3.9.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9/libselinux-3.9.tar.gz) e7ee2c01dba64a0c35c9d7c9c0e06209d8186b325b0638a0d83f915cc3c101e8
 
-[libsemanage-3.9-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc3/libsemanage-3.9-rc3.tar.gz) 28b90f499024e0d27c880de17f3acb755a7262aef303158fed48b82a419c2661
+[libsemanage-3.9.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9/libsemanage-3.9.tar.gz) ec05850aef48bfb8e02135a7f4f3f7edba3670f63d5e67f2708d4bd80b9a4634
 
-[libsepol-3.9-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc3/libsepol-3.9-rc3.tar.gz) dd2d3318e4f4c513a854be68f6d1b358f2b2cab9e36541ca1aab7cb54ac4979a
+[libsepol-3.9.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9/libsepol-3.9.tar.gz) ba630b59e50c5fbf9e9dd45eb3734f373cf78d689d8c10c537114c9bd769fa2e
 
-[mcstrans-3.9-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc3/mcstrans-3.9-rc3.tar.gz) d92927a04778dab7b2a139f035761240d0af71bd53fb1322e219c27502ac766a
+[mcstrans-3.9.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9/mcstrans-3.9.tar.gz) 898b07d2867d4f1821c494bcf6994104d39723679ce1edf32f2952b314032d91
 
-[policycoreutils-3.9-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc3/policycoreutils-3.9-rc3.tar.gz) aa977f30fcebd0d2e33acf43e498db4e53f5c881f98678bc33b5295c777a897b
+[policycoreutils-3.9.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9/policycoreutils-3.9.tar.gz) 44a294139876cf4c7969cb6a75d1932cb42543d74a7661760ded44a20bf7ebe8
 
-[restorecond-3.9-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc3/restorecond-3.9-rc3.tar.gz) 7f6fa2d1eb6bfe03833f73512f409e94a882be1ff6d95350815b8ae6d4700cd3
+[restorecond-3.9.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9/restorecond-3.9.tar.gz) d57b6ffe7eafd01af58e5efa50f8522eca73c0b3cb2955ca3f33397ba074a1a7
 
-[secilc-3.9-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc3/secilc-3.9-rc3.tar.gz) 7908cca5c4d79042762ad974b87fcae57ecc25ef8ff8adc2ac43f1be9a937aec
+[secilc-3.9.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9/secilc-3.9.tar.gz) c53fb7218ac158c05f28de186e48404857eb191bd4f9415802f85449fdf6da7f
 
-[selinux-dbus-3.9-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc3/selinux-dbus-3.9-rc3.tar.gz) a0931bb1442aa0fe01ba798fb273c682e5c6c7754c3729d24d45defee74d3f11
+[selinux-dbus-3.9.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9/selinux-dbus-3.9.tar.gz) 1eb4ae3eeb8c84bf6f12dcfbdb9f19fef47e903faf7bcf93d18d2cf562429652
 
-[selinux-gui-3.9-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc3/selinux-gui-3.9-rc3.tar.gz) a9d9a2f0e6ff11d243978658777e4e7c3569f07ca1cbfedbc2d03be7b81727a3
+[selinux-gui-3.9.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9/selinux-gui-3.9.tar.gz) 2a2af398aef51d7d392c0f4b4cca0780d5ac575466927c1b09c306888a8a2c65
 
-[selinux-python-3.9-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc3/selinux-python-3.9-rc3.tar.gz) 1507b4ce30492b6fc46a2ee759ee8516e537236990c05b2669ad63b34871ada2
+[selinux-python-3.9.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9/selinux-python-3.9.tar.gz) dcfa5f1919dcb7e7b775851994eb5c83b7580dc496cd2d1f73867dfa074d2339
 
-[selinux-sandbox-3.9-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc3/selinux-sandbox-3.9-rc3.tar.gz) e087934a3dd08a485abdac04862a9bee1091ee59124b9890208b3da0cde0ff52
+[selinux-sandbox-3.9.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9/selinux-sandbox-3.9.tar.gz) ada92f43664e0429eb8ebc8dd1d23516c42727f248d44e1373cb35923504cb7f
 
-[semodule-utils-3.9-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc3/semodule-utils-3.9-rc3.tar.gz) e1143507e8b263969fdd458860c879ddeb9d35872367400a5cb88c819d7c1158
-
-### Source repository snapshot
-
-[selinux-3.9-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc3/selinux-3.9-rc3.tar.gz) 0a838e6629ab6622afced15a94bd582f7d90b58585e5cbf24be3625597d67545
-
-
-## Release 3.9-rc2
-
-[Release Notes](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc2/RELEASE-3.9-rc2.txt)
-
-[full log](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc2/log-3.9-rc2.txt)
-
-[short log](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc2/shortlog-3.9-rc2.txt)
-
-[checkpolicy-3.9-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc2/checkpolicy-3.9-rc2.tar.gz) 66121798b40f30515156947e0e01cdf1752d4d7a9eb68bd6c6d15c589f53755e
-
-[libselinux-3.9-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc2/libselinux-3.9-rc2.tar.gz) 8cff1b544e8a01e0120831a93120e4a632898488ab1b5ae7700d1d041a74e6fd
-
-[libsemanage-3.9-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc2/libsemanage-3.9-rc2.tar.gz) df6f7a27dd4e147b01ff7fa1d4b5c4067e76fe320d15366e1d47acba851afa4f
-
-[libsepol-3.9-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc2/libsepol-3.9-rc2.tar.gz) 43cedce06f2eae79c858d24a738a17e7aa52b3a7186d0a97216e153ff9e13d9a
-
-[mcstrans-3.9-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc2/mcstrans-3.9-rc2.tar.gz) 6b1edc13d55cdfa1f103c2a20767a5654dfc16b292684f3ccfaee3e8c94d1680
-
-[policycoreutils-3.9-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc2/policycoreutils-3.9-rc2.tar.gz) cde5a52c2bceb5d23d8fb6a4697b035c8ddfaeeb350472b0b39f5ba7aca5e7e5
-
-[restorecond-3.9-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc2/restorecond-3.9-rc2.tar.gz) dd8d339e79d0ae190f8dbffa01facdf130a07178167208e973aaaef9de8941f5
-
-[secilc-3.9-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc2/secilc-3.9-rc2.tar.gz) 44b6b9c9961eeaa1361b2e460dcb07d6c728417d1c122cd537c26898d2ff47f4
-
-[selinux-dbus-3.9-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc2/selinux-dbus-3.9-rc2.tar.gz) d1583e39d257b2d38300ed97fe2f99a601572c6b82e2b4b966d2a4f95db0a177
-
-[selinux-gui-3.9-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc2/selinux-gui-3.9-rc2.tar.gz) 65f9af380922871db71dc20716e1aea0ea786579ad54230e3d115d01ecb85dfc
-
-[selinux-python-3.9-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc2/selinux-python-3.9-rc2.tar.gz) 8df688806026cde545dc32bc77d200bf4132c11b4f0bd9ba7a8449464517f8af
-
-[selinux-sandbox-3.9-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc2/selinux-sandbox-3.9-rc2.tar.gz) dff39a461a922fc3712a27f306b2eb9e77c612bac12d854aea6373978c49e57b
-
-[semodule-utils-3.9-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc2/semodule-utils-3.9-rc2.tar.gz) d482d06ee6b8395f0a40e53ac47506aaaee3e9284fbb766011f0e6a4db7bff27
+[semodule-utils-3.9.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9/semodule-utils-3.9.tar.gz) 729be36e4726c5d0833732681a94b2e0e4aff973c076504e41f8547abb6c5424
 
 ### Source repository snapshot
 
-[selinux-3.9-rc2.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc2/selinux-3.9-rc2.tar.gz) d1c00be7e2a73f251752fcf8ccebd28cc1cb80700fb4e7cb364b4f82b0d900ec
-
-## Release 3.9-rc1
-
-[Release Notes](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc1/RELEASE-3.9-rc1.txt)
-
-[full log](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc1/log-3.9-rc1.txt)
-
-[short log](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc1/shortlog-3.9-rc1.txt)
-
-[checkpolicy-3.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc1/checkpolicy-3.9-rc1.tar.gz) d5ec138f5704675e9ad1b6318f7e25dcba7a151bdc62f2cdddf5a174759399b3
-
-[libselinux-3.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc1/libselinux-3.9-rc1.tar.gz) 985b96f1f56321155d61e3f0a1e06ec835909ead3d4e54ef5ae30ca8d1e132b5
-
-[libsemanage-3.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc1/libsemanage-3.9-rc1.tar.gz) 11a9fa1b8455ba2e0afd299a70134b99767d63a8fdf7ae788767b4f5c4738bd2
-
-[libsepol-3.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc1/libsepol-3.9-rc1.tar.gz) b484bafb800dc00b10e839cb9c684b46d56f7e693e7c3a0f445ec0de9ce78e28
-
-[mcstrans-3.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc1/mcstrans-3.9-rc1.tar.gz) 79400d6632b50d7d60117bdde9dcc182cf62574efaf4a03df0f45cbf8e425be0
-
-[policycoreutils-3.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc1/policycoreutils-3.9-rc1.tar.gz) 2f017604018a3f1b5d607442dfe6edd9205e012bd2fd7043b43d13cab20d281f
-
-[restorecond-3.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc1/restorecond-3.9-rc1.tar.gz) 90cf6ddc35a5236bf2bd1ece456766ad8cdfaaa8ed2b527515f67f152104764f
-
-[secilc-3.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc1/secilc-3.9-rc1.tar.gz) 6ec31e07fd6e99281be40605132405cd2a30a0414a668c9ab480023e598a7a74
-
-[selinux-dbus-3.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc1/selinux-dbus-3.9-rc1.tar.gz) 333f6660a54430160d3112b8988dac72a66f288871dda24fc97c59715269bfe2
-
-[selinux-gui-3.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc1/selinux-gui-3.9-rc1.tar.gz) 72dc8d27fd469f73428f18260887b547dc4dfdf08b31fda94c086e86d6625435
-
-[selinux-python-3.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc1/selinux-python-3.9-rc1.tar.gz) e78e0a51e393ca6d1186bdcd97133ebd86b8d4cff0630deaa9589bfe212aa5a7
-
-[selinux-sandbox-3.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc1/selinux-sandbox-3.9-rc1.tar.gz) 053a6c0c14c66333f04571b2994954502b924c06fca5029d831b64d01c54fc14
-
-[semodule-utils-3.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc1/semodule-utils-3.9-rc1.tar.gz) f880f1546e35478ea4b17ca23def0a4e14c015cef4f7c704764371b7cfe03db2
-
-### Source repository snapshot
-
-[selinux-3.9-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9-rc1/selinux-3.9-rc1.tar.gz) 136aa40cf94907cdd1e3087bcab8cac9f104eb5af1447b6145b5b0ac8b520f75
+[selinux-3.9.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.9/selinux-3.9.tar.gz) 655c92bbff31c14814fa2005edeb8067808103baca938cd38c98273d0ec3d99f
 
 
 ## Release 3.8.1
