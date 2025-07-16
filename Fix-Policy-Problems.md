@@ -8,6 +8,8 @@ If not, then SELinux is not the problem so you do not need to proceed any furthe
     Enforcing
 
 Output of "Disabled" or "Permissive" means SELinux is unlikely to be the culprit. Blame something else!
+One exception to this rule is that if the problem you are encountering is that your logs are filling up and SELinux is permissive, then it may be the cause and you may need to still follow the steps below to fix
+your policy.
 
 ## Confirm that the problem doesn't still happen if SELinux is permissive.
 
