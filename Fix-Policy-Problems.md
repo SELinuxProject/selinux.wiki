@@ -13,7 +13,8 @@ your policy.
 
 ## Confirm that the problem doesn't still happen if SELinux is permissive.
 
-If it still happens, then SELinux isn't the problem so you don't need to proceed any further. If this is a production system and you don't want to put the entire system into permissive mode, try making just the failing process domain(s) permissive via semanage permissive.
+If it still happens, then SELinux isn't the problem so you don't need to proceed any further
+(again, with the one exception listed above). If this is a production system and you don't want to put the entire system into permissive mode, try making just the failing process domain(s) permissive via semanage permissive.
 
     sudo setenforce 0 # or semanage permissive -a <name-of-domain>
     <try to reproduce problem>
