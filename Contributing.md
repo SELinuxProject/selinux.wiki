@@ -3,6 +3,7 @@
 Contributing to the SELinux userspace project is a similar process to
 other open source projects. Bug reports, new features to the existing
 code, additional tools, or updated documentation are all welcome.
+Before undertaking a new task, it is a good idea to first post to the selinux@vger.kernel.org mailing list to see if anyone else is already working on it.
 
 You can find a list of open issues to the SELinux userspace code at
 https://github.com/SELinuxProject/selinux/issues
