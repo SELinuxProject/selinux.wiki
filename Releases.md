@@ -4,6 +4,45 @@ Releases from the SELinux userspace project are in the form of source
 tarballs. For binary packages please refer to your distribution. The
 sha256sum output for each tarball is provided below.
 
+## Release 3.10-rc1
+
+[Release Notes](https://github.com/SELinuxProject/selinux/releases/download/3.10-rc1/RELEASE-3.10-rc1.txt)
+
+[full log](https://github.com/SELinuxProject/selinux/releases/download/3.10-rc1/log-3.10-rc1.txt)
+
+[short log](https://github.com/SELinuxProject/selinux/releases/download/3.10-rc1/shortlog-3.10-rc1.txt)
+
+[checkpolicy-3.10-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.10-rc1/checkpolicy-3.10-rc1.tar.gz) 377f1ee64d5672dec75e385573c43ddbdba6734207f393e6e4c206810c3d03f7
+
+[libselinux-3.10-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.10-rc1/libselinux-3.10-rc1.tar.gz) 3dbf61b92322c2bc0b72db5a3cd1c4f1e8632dafdb461707f237f3574aa092c3
+
+[libsemanage-3.10-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.10-rc1/libsemanage-3.10-rc1.tar.gz) 77b04448ee1c4bd820c32b0d9816a98b02d3b5d4454e9f968bcac7f20a0203fb
+
+[libsepol-3.10-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.10-rc1/libsepol-3.10-rc1.tar.gz) d66970d4bb2cbef618ba21260fe8db4b37a2c3a50a3349a28bc411329eed4af7
+
+[mcstrans-3.10-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.10-rc1/mcstrans-3.10-rc1.tar.gz) 16106d4aaab14747d190a5f826ac765b270ec0f3372ee50a1f68880cadf6b417
+
+[policycoreutils-3.10-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.10-rc1/policycoreutils-3.10-rc1.tar.gz) 16ee5c2bf8d731100cb72b48e565b0b3847140292a634d23a6977124750a1922
+
+[restorecond-3.10-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.10-rc1/restorecond-3.10-rc1.tar.gz) 700a2cdac71e04037a63b4b759863b7a704ad7c97b44a466d1aa1feecff7b86e
+
+[secilc-3.10-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.10-rc1/secilc-3.10-rc1.tar.gz) e571e80eb5855b647d0f4797baf88570fd62fa4472addc477312939b74ce0e84
+
+[selinux-dbus-3.10-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.10-rc1/selinux-dbus-3.10-rc1.tar.gz) 78a0ab4059ddc6825dcd61c3cce5439dcb62b69ed74006e1a569dee20ca6488b
+
+[selinux-gui-3.10-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.10-rc1/selinux-gui-3.10-rc1.tar.gz) 10c0c87cafc180ef4cbdb6f82fe5aaff01c17b0dad14e57d3d59f6c369c565c7
+
+[selinux-python-3.10-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.10-rc1/selinux-python-3.10-rc1.tar.gz) 1dc4419b79c6523660ea3bce4f509f6943ffda425060ccf00e28a6dbe97985d2
+
+[selinux-sandbox-3.10-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.10-rc1/selinux-sandbox-3.10-rc1.tar.gz) c5f775a9a2115ad31f936156690be0ca3c38fa6142ee6e08beb93fdc5d54591e
+
+[semodule-utils-3.10-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.10-rc1/semodule-utils-3.10-rc1.tar.gz) a750d4c1c217cc1850aeb6acd89d2b9021f3117bdee5f221a6c431c686d18402
+
+### Source repository snapshot
+
+[selinux-3.10-rc1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.10-rc1/selinux-3.10-rc1.tar.gz) 8b36e4ed956798eb4c809c778aa8f5c3d3ad4a193df2e592ea64e4deb8445f7f
+
+
 ## Release 3.9
 
 [Release Notes](https://github.com/SELinuxProject/selinux/releases/download/3.9/RELEASE-3.9.txt)
