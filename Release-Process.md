@@ -40,7 +40,7 @@
         find . -name setup.py | xargs sed -i 's/version=".*"/version="3.5-rc2"/'
         git commit -s -S -m "Update VERSIONs to 3.5-rc2 for release."
 	
-5. Run `scripts/release`` to generate the tags and tarballs
+5. Run `scripts/release` to generate the tags and tarballs
 
 6. Push changes
 
