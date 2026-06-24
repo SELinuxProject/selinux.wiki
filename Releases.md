@@ -4,6 +4,45 @@ Releases from the SELinux userspace project are in the form of source
 tarballs. For binary packages please refer to your distribution. The
 sha256sum output for each tarball is provided below.
 
+
+## Release 3.11-rc3
+
+[Release Notes](https://github.com/SELinuxProject/selinux/releases/download/3.11-rc3/RELEASE-3.11-rc3.txt)
+
+[full log](https://github.com/SELinuxProject/selinux/releases/download/3.11-rc3/log-3.11-rc3.txt)
+
+[short log](https://github.com/SELinuxProject/selinux/releases/download/3.11-rc3/shortlog-3.11-rc3.txt)
+
+[checkpolicy-3.11-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.11-rc3/checkpolicy-3.11-rc3.tar.gz) 0dc093bd4b171da21f1adcbd4ed7c4af4e579f18244adb8188deee121a4216f9
+
+[libselinux-3.11-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.11-rc3/libselinux-3.11-rc3.tar.gz) 37a7403cd5b78398f4e5f276503cd9b1fcc4e11602b3c1192cca0768757207b1
+
+[libsemanage-3.11-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.11-rc3/libsemanage-3.11-rc3.tar.gz) 29fa5a0c361ced986803ddbd7eb0398c44e4e2eb2677384f51568eb89109deca
+
+[libsepol-3.11-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.11-rc3/libsepol-3.11-rc3.tar.gz) 1d8c29fbd63dc1a57c4a8b49b2d8101cdc78a29de61fb4328da7d470305fd83b
+
+[mcstrans-3.11-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.11-rc3/mcstrans-3.11-rc3.tar.gz) a26d2a1e40fc65a20205dce869ebf733d7b31311b8fc4a895aa4cf810995a963
+
+[policycoreutils-3.11-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.11-rc3/policycoreutils-3.11-rc3.tar.gz) d65ddc0416ff1a91fc3ea742ca265c323cea5ff7ff80167d72e6ac5ebd54475a
+
+[restorecond-3.11-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.11-rc3/restorecond-3.11-rc3.tar.gz) 294e2224c8b57ad5dc6e9726fcae74b71fd7ec854f1e940d9208ed86039e10d0
+
+[secilc-3.11-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.11-rc3/secilc-3.11-rc3.tar.gz) 2782954806845d7759c4dd1eb48996618d15632591067579f40c762ebf9d09d8
+
+[selinux-dbus-3.11-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.11-rc3/selinux-dbus-3.11-rc3.tar.gz) 43cce69ad0178d46cb6a944c44edf75c1fb2a95180b4fd02378bb939cadeb7cb
+
+[selinux-gui-3.11-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.11-rc3/selinux-gui-3.11-rc3.tar.gz) b9eb7d46b5ed058c906ea9910e4497a8864c18d76968a884555c6e54d06f4ce8
+
+[selinux-python-3.11-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.11-rc3/selinux-python-3.11-rc3.tar.gz) 980281e019430ce5ff95b6b334744e35ae348f43a6394837c06cd1517674f0ae
+
+[selinux-sandbox-3.11-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.11-rc3/selinux-sandbox-3.11-rc3.tar.gz) ca09be5f2ee7b0bb7fd77ccf1842ed40ad8c11619fa57a38291d92101495beb3
+
+[semodule-utils-3.11-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.11-rc3/semodule-utils-3.11-rc3.tar.gz) 7c0ddfd7addd0557cb789752f927a80cda2e59c6ac0d0709aac12ba800b00e38
+
+### Source repository snapshot
+
+[selinux-3.11-rc3.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.11-rc3/selinux-3.11-rc3.tar.gz) a759063c62fdac1c67612c44db1fc4f83b3e2a4455b8ca4b9aa7a5d1b46814ca
+
 ## Release 3.11-rc2
 
 [Release Notes](https://github.com/SELinuxProject/selinux/releases/download/3.11-rc2/RELEASE-3.11-rc2.txt)
