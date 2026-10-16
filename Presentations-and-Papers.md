@@ -21,6 +21,8 @@ Intros, Tutorials, and Retrospectives
 
 * [Retrospective: 30 Years of Cybersecurity R&D](https://www.sos-vo.org/node/106936), [Slides](https://www.sos-vo.org/system/files/2024-04/HotSOS2024KeynoteSmalley.pdf), 2024 Hot Topics in the Science of Security (HotSOS).
 
+* [SELinux / SE for Android Tutorial](https://docs.google.com/presentation/d/1TAxEQOOS1iQk-uaBm3Jn6O0DsJliz-3Nl488hO8pcws/edit?usp=sharing)
+
 SELinux for Android
 
 * [The Case for Security Enhanced (SE) Android](https://events.static.linuxfound.org/images/stories/pdf/lf_abs12_smalley.pdf), 2012 Android Builders Summit.
@@ -42,6 +44,8 @@ SELinux for Android
 * [Honey, I Shrunk the Attack Surface - Adventures in Android Security Hardening](https://www.youtube.com/watch?v=EkL1sDMXRVk), 2017 Black Hat USA.
 
 * [SELinux in Android Oreo or: How I Learned to Stop Worrying and Love Attributes](http://events17.linuxfoundation.org/sites/events/files/slides/LSS%20-%20Treble%20%27n%27%20SELinux_0.pdf), 2017 Linux Security Summit.
+
+* [SELinux / SE for Android Tutorial](https://docs.google.com/presentation/d/1TAxEQOOS1iQk-uaBm3Jn6O0DsJliz-3Nl488hO8pcws/edit?usp=sharing)
 
 State of SELinux semi-annual presentations from Linux Security Summit (LSS)
 * https://paul-moore.com/presentations
