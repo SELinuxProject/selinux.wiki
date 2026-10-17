@@ -45,7 +45,7 @@ SELinux for Android
 
 * [SELinux in Android Oreo or: How I Learned to Stop Worrying and Love Attributes](http://events17.linuxfoundation.org/sites/events/files/slides/LSS%20-%20Treble%20%27n%27%20SELinux_0.pdf), 2017 Linux Security Summit.
 
-* [SELinux / SE for Android Tutorial](https://docs.google.com/presentation/d/1TAxEQOOS1iQk-uaBm3Jn6O0DsJliz-3Nl488hO8pcws/edit?usp=sharing), 2026. Also available in [PDF](https://drive.google.com/file/d/18UlC-Nzk_ShS6I9Pw2VB2x8zdRIV2Q-7/view?usp=sharing) and [OpenDocument](https://drive.google.com/file/d/1Wi2bBLvP479Wlwgnk8HyKB4Tblo-osxM/view?usp=sharing).
+* [SELinux / SE for Android Tutorial](https://docs.google.com/presentation/d/1TAxEQOOS1iQk-uaBm3Jn6O0DsJliz-3Nl488hO8pcws/edit?usp=sharing), 2026. Also available in [PDF](https://drive.google.com/file/d/18UlC-Nzk_ShS6I9Pw2VB2x8zdRIV2Q-7/view?usp=sharing), [OpenDocument](https://drive.google.com/file/d/1Wi2bBLvP479Wlwgnk8HyKB4Tblo-osxM/view?usp=sharing), and [PowerPoint](https://docs.google.com/presentation/d/1JMHvX3pYOosNzBlwxSbrVzQaKyQmy_Oz/edit?usp=drivesdk&ouid=113118159343698518507&rtpof=true&sd=true).
 
 State of SELinux semi-annual presentations from Linux Security Summit (LSS)
 * https://paul-moore.com/presentations
