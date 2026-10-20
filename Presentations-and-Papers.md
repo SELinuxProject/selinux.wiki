@@ -12,13 +12,13 @@
 
 * [SELinux / SE for Android Tutorial](https://docs.google.com/presentation/d/1TAxEQOOS1iQk-uaBm3Jn6O0DsJliz-3Nl488hO8pcws/edit?usp=sharing), 2026. Also available in [PDF](https://drive.google.com/file/d/18UlC-Nzk_ShS6I9Pw2VB2x8zdRIV2Q-7/view?usp=sharing), [OpenDocument](https://drive.google.com/file/d/1Wi2bBLvP479Wlwgnk8HyKB4Tblo-osxM/view?usp=sharing), and [PowerPoint](https://docs.google.com/presentation/d/1JMHvX3pYOosNzBlwxSbrVzQaKyQmy_Oz/edit?usp=drivesdk&ouid=113118159343698518507&rtpof=true&sd=true).
 
-## Retrospectives
+## State of SELinux semi-annual presentations from Linux Security Summit (LSS)
+* https://paul-moore.com/presentations
 
-* Retrospective: 26 Years of Flexible MAC, [Slides](https://static.sched.com/hosted_files/lssna19/e5/LSS2019-Retrospective-16-9.pdf) [Video](https://www.youtube.com/watch?v=AKWFbxbsU3o), 2019 Linux Security Summit North America.
+## Other SELinux talks
+* [SELinux All the Way Down: Namespaces for SELinux](https://lssna2025.sched.com/event/1zam6/selinux-all-the-way-down-namespaces-for-selinux-stephen-smalley-national-security-agency), [Slides](https://static.sched.com/hosted_files/lssna2025/27/NamespacesforSELinux.pdf) [Video](https://youtu.be/AwzGCOwxLoM), 2025 Linux Security Summit North America.
 
-* [Retrospective: 30 Years of Cybersecurity R&D](https://www.sos-vo.org/node/106936), [Slides](https://www.sos-vo.org/system/files/2024-04/HotSOS2024KeynoteSmalley.pdf), 2024 Hot Topics in the Science of Security (HotSOS).
-
-## SELinux for Android
+## SELinux for Android talks
 
 * [The Case for Security Enhanced (SE) Android](https://events.static.linuxfound.org/images/stories/pdf/lf_abs12_smalley.pdf), 2012 Android Builders Summit.
 
@@ -40,20 +40,20 @@
 
 * [SELinux in Android Oreo or: How I Learned to Stop Worrying and Love Attributes](http://events17.linuxfoundation.org/sites/events/files/slides/LSS%20-%20Treble%20%27n%27%20SELinux_0.pdf), 2017 Linux Security Summit.
 
-* [SELinux / SE for Android Tutorial](https://docs.google.com/presentation/d/1TAxEQOOS1iQk-uaBm3Jn6O0DsJliz-3Nl488hO8pcws/edit?usp=sharing), 2026. Also available in [PDF](https://drive.google.com/file/d/18UlC-Nzk_ShS6I9Pw2VB2x8zdRIV2Q-7/view?usp=sharing), [OpenDocument](https://drive.google.com/file/d/1Wi2bBLvP479Wlwgnk8HyKB4Tblo-osxM/view?usp=sharing), and [PowerPoint](https://docs.google.com/presentation/d/1JMHvX3pYOosNzBlwxSbrVzQaKyQmy_Oz/edit?usp=drivesdk&ouid=113118159343698518507&rtpof=true&sd=true).
-
-## State of SELinux semi-annual presentations from Linux Security Summit (LSS)
-* https://paul-moore.com/presentations
-
-## Other SELinux talks
-* [SELinux All the Way Down: Namespaces for SELinux](https://lssna2025.sched.com/event/1zam6/selinux-all-the-way-down-namespaces-for-selinux-stephen-smalley-national-security-agency), [Slides](https://static.sched.com/hosted_files/lssna2025/27/NamespacesforSELinux.pdf) [Video](https://youtu.be/AwzGCOwxLoM), 2025 Linux Security Summit North America.
-
-## Historical
+## Historical Talks
 
 2001 Linux Kernel Summit (first public presentation to Linux kernel developers)
 * [Security-Enhanced Linux](https://www.nsa.gov/portals/75/documents/what-we-do/research/selinux/documentation/presentations/2001-kernel-summit-selinux-presentation.pdf), 2001.
 
+* [Integrating Flexible Support for Security Policies into the Linux Operating System](https://www.nsa.gov/portals/75/documents/what-we-do/research/selinux/documentation/presentations/2005-flexible-support-for-security-policies-into-linux-os-presentation.pdf), 2005.
 
+* [Type Enforcement, Flask & SELinux](https://drive.google.com/file/d/1ioTAhQxv3ybtUTCkMBc_Qzom3yZ_H1gV/view?usp=drivesdk), 2007.
+
+## Retrospectives
+
+* Retrospective: 26 Years of Flexible MAC, [Slides](https://static.sched.com/hosted_files/lssna19/e5/LSS2019-Retrospective-16-9.pdf) [Video](https://www.youtube.com/watch?v=AKWFbxbsU3o), 2019 Linux Security Summit North America.
+
+* [Retrospective: 30 Years of Cybersecurity R&D](https://www.sos-vo.org/node/106936), [Slides](https://www.sos-vo.org/system/files/2024-04/HotSOS2024KeynoteSmalley.pdf), 2024 Hot Topics in the Science of Security (HotSOS).
 
 # Papers
 
