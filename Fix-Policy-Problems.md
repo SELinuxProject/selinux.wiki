@@ -34,10 +34,11 @@ NB If you ran the selinux-testsuite earlier, make sure you exclude any audit mes
 
 This can be done by rebuilding the SELinux policy modules with dontaudit rules removed. SELinux dontaudit rules silence noise from common library and application attempts to access something that they do not require for their operation. Removing the dontaudit rules will generate a lot of SELinux audit messages, most of which are irrelevant and can be ignored. You don't need to do this if you already saw relevant audit messages that would explain the problem in the previous step.
 
-    sudo semodule -DB
-    setenforce 0 # or semanage permissive -a <name-of-domain>
+    sudo semodule -DB # disable the dontaudit rules
+    sudo setenforce 0 # or semanage permissive -a <name-of-domain>
     <retry the failing operation>
-    setenforce 1 # or semanage permissive -d <name-of-domain>
+    sudo setenforce 1 # or semanage permissive -d <name-of-domain>
+    sudo semodule -B # re-enable the dontaudit rules
 
 ## Generate a local policy module that allows all the permissions that were audited.
 
