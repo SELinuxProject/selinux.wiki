@@ -1,15 +1,6 @@
 # Presentations
 
-## First public presentation
-
-2001 Linux Kernel Summit (first public presentation to Linux kernel developers)
-* [Security-Enhanced Linux](https://www.nsa.gov/portals/75/documents/what-we-do/research/selinux/documentation/presentations/2001-kernel-summit-selinux-presentation.pdf), 2001.
-
 ## Intros and Tutorials
-
-* [Integrating Flexible Support for Security Policies into the Linux Operating System](https://www.nsa.gov/portals/75/documents/what-we-do/research/selinux/documentation/presentations/2005-flexible-support-for-security-policies-into-linux-os-presentation.pdf), 2005.
-
-* [Type Enforcement, Flask & SELinux](https://drive.google.com/file/d/1ioTAhQxv3ybtUTCkMBc_Qzom3yZ_H1gV/view?usp=drivesdk), 2007.
 
 * [Introduction to SELinux](https://drive.google.com/file/d/1Cy1TvBbk0bNZnoSRSrHYKUaxKRolF0GQ/view?usp=drivesdk), 2010.
 
@@ -56,6 +47,13 @@
 
 ## Other SELinux talks
 * [SELinux All the Way Down: Namespaces for SELinux](https://lssna2025.sched.com/event/1zam6/selinux-all-the-way-down-namespaces-for-selinux-stephen-smalley-national-security-agency), [Slides](https://static.sched.com/hosted_files/lssna2025/27/NamespacesforSELinux.pdf) [Video](https://youtu.be/AwzGCOwxLoM), 2025 Linux Security Summit North America.
+
+## Historical
+
+2001 Linux Kernel Summit (first public presentation to Linux kernel developers)
+* [Security-Enhanced Linux](https://www.nsa.gov/portals/75/documents/what-we-do/research/selinux/documentation/presentations/2001-kernel-summit-selinux-presentation.pdf), 2001.
+
+
 
 # Papers
 
