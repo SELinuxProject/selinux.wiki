@@ -1,8 +1,6 @@
 # Presentations
 
-## Intros and Tutorials
-
-* [Introduction to SELinux](https://drive.google.com/file/d/1Cy1TvBbk0bNZnoSRSrHYKUaxKRolF0GQ/view?usp=drivesdk), 2010.
+## Tutorials
 
 * [Demystifying SELinux](https://major.io/wp-content/uploads/2013/05/demystifying_selinux.pdf), 2013 OSCON.
 
@@ -47,6 +45,8 @@
 * [Integrating Flexible Support for Security Policies into the Linux Operating System](https://www.nsa.gov/portals/75/documents/what-we-do/research/selinux/documentation/presentations/2005-flexible-support-for-security-policies-into-linux-os-presentation.pdf), 2005.
 
 * [Type Enforcement, Flask & SELinux](https://drive.google.com/file/d/1ioTAhQxv3ybtUTCkMBc_Qzom3yZ_H1gV/view?usp=drivesdk), 2007.
+
+* [Introduction to SELinux](https://drive.google.com/file/d/1Cy1TvBbk0bNZnoSRSrHYKUaxKRolF0GQ/view?usp=drivesdk), 2010.
 
 ## Retrospectives
 
