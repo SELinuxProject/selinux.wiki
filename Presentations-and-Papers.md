@@ -42,8 +42,7 @@
 
 ## Historical Talks
 
-2001 Linux Kernel Summit (first public presentation to Linux kernel developers)
-* [Security-Enhanced Linux](https://www.nsa.gov/portals/75/documents/what-we-do/research/selinux/documentation/presentations/2001-kernel-summit-selinux-presentation.pdf), 2001.
+* [Security-Enhanced Linux](https://www.nsa.gov/portals/75/documents/what-we-do/research/selinux/documentation/presentations/2001-kernel-summit-selinux-presentation.pdf), 2001 Linux Kernel Summit (first public presentation to Linux kernel developers).
 
 * [Integrating Flexible Support for Security Policies into the Linux Operating System](https://www.nsa.gov/portals/75/documents/what-we-do/research/selinux/documentation/presentations/2005-flexible-support-for-security-policies-into-linux-os-presentation.pdf), 2005.
 
