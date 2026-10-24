@@ -2,9 +2,11 @@
 
 ## Tutorials
 
-* [Demystifying SELinux](https://major.io/wp-content/uploads/2013/05/demystifying_selinux.pdf), 2013 OSCON. Sources available at this [link](https://github.com/dpquigl/demystifying-selinux).
+* [Demystifying SELinux Part 1](https://youtu.be/3YMSG-lfPfg), 2014 OSCON. Sources available at this [link](https://github.com/dpquigl/demystifying-selinux).
 
-* [Demystifying SELinux Part Two](https://youtu.be/3YMSG-lfPfg), 2014 OSCON.  Sources available at this [link](https://github.com/dpquigl/demystifying-selinux).
+* [Demystifying SELinux Part 2](https://youtu.be/xGvjRpVhkIE), 2014 OSCON.  Sources available at this [link](https://github.com/dpquigl/demystifying-selinux).
+
+* [Demystifying SELinux Part 3](https://youtu.be/5iyCq7WhvOQ), 2014 OSCON.  Sources available at this [link](https://github.com/dpquigl/demystifying-selinux)
 
 * [Security-Enhanced Linux for Mere Mortals](https://www.youtube.com/watch?v=_WOKRaM-HI4), 2018 Red Hat Summit.
 
