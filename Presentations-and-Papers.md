@@ -24,10 +24,6 @@
 
 * [Security Enhancements for Android](https://events.static.linuxfound.org/sites/events/files/slides/abs2014_seforandroid_smalley.pdf), 2014 Android Builders Summit.
 
-* [Protecting the Android TCB with SELinux](https://www.researchgate.net/profile/Stephen-Smalley/publication/337224077_Protecting_the_Android_TCB_with_SELinux/links/5dcc1596299bf1a47b3640c8/Protecting-the-Android-TCB-with-SELinux.pdf), 2014 Linux Security Summit.
-
-* [SELinux in Android Lollipop and Marshmallow](https://www.researchgate.net/profile/Stephen-Smalley/publication/337224070_SELinux_in_Android_Lollipop_and_Marshmallow/links/5dcc14dc92851c81804bf38e/SELinux-in-Android-Lollipop-and-Marshmallow.pdf), 2015 Linux Security Summit.
-
 * [ioctl command whitelisting in SELinux](https://kernsec.org/files/lss2015/vanderstoep.pdf), 2015 Linux Security Summit.
 
 * [Android: protecting the kernel](https://events.static.linuxfound.org/sites/events/files/slides/Android-%20protecting%20the%20kernel.pdf), 2016 Linux Security Summit.
