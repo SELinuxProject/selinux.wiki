@@ -8,6 +8,8 @@
 
 * [SELinux / SE for Android Tutorial](https://docs.google.com/presentation/d/1TAxEQOOS1iQk-uaBm3Jn6O0DsJliz-3Nl488hO8pcws/edit?usp=sharing), 2026. Also available in [PDF](https://selinuxproject.github.io/tutorials/selinux-seforandroid-tutorial-2026.pdf), [OpenDocument](https://selinuxproject.github.io/tutorials/selinux-seforandroid-tutorial-2026.odp) and [PowerPoint](https://selinuxproject.github.io/tutorials/selinux-seforandroid-tutorial-2026.pptx).
 
+* [Writing Targeted Policies for SELinux on Red Hat Enterprise Linux](https://redhatquickcourses.github.io/selinux-policies/selinux-policies/1/index.html).
+
 ## State of SELinux semi-annual presentations from Linux Security Summit (LSS)
 * https://paul-moore.com/presentations
 
