@@ -2,13 +2,20 @@
 
 1. Review Github permissions for team members & roll Github Actions secrets for [testing-farm](https://testing-farm.io).
 
-2. Make sure everything builds and works to the best of your ability
+2. For an async release prepare a release branch
+
+    If the main branch contains new features but it's necessary to create an async/security release without them, prepare a release branch first.
+    E.g. for 3.12.1 release do:
+
+        git checkout -b 3.12 v3.12
+
+3. Make sure everything builds and works to the best of your ability
 
     Follow [README.md](README.md) and try to build and install sources to a private directory, or/and as the default system libraries and binaries. 
 
     Run `make test` on system with installed sources, or/and using `./scripts/env_use_destdir`
 
-3. Check [abi-compliance-checker](http://lvc.github.io/abi-compliance-checker/) results
+4. Check [abi-compliance-checker](http://lvc.github.io/abi-compliance-checker/) results
 
         TEMPDIR=$(mktemp -d)
         cd $TEMPDIR
@@ -34,35 +41,39 @@
 
     Results are stored in `compat_reports/{libsepol,libselinux,libsemanage}/$VERSION_to_main/compat_report.html` files
 
-4. Bump the */VERSION files (e.g. to 3.1-rc1) and commit them
+5. Bump the */VERSION files (e.g. to 3.12) and commit them
 
-        find . -name VERSION | xargs sed -i 's/.*/3.5-rc2/'
-        find . -name setup.py | xargs sed -i 's/version=".*"/version="3.5-rc2"/'
-        git commit -s -S -m "Update VERSIONs to 3.5-rc2 for release."
+        RELEASE=3.12   # for async release RELEASE=3.12.1
+        find . -name VERSION | xargs sed -i "s/.*/$RELEASE/"
+        find . -name setup.py | xargs sed -i "s/\(version *= *\)\".*\"/\1\"$RELEASE\"/"
+        find . -name pyproject.toml | xargs sed -i "s/\(version *= *\)\".*\"/\1\"$RELEASE\"/"
+        git commit -s -S -m "Update VERSIONs to $RELEASE for release."
 	
-5. Run `scripts/release` to generate the tags and tarballs
+6. Run `scripts/release` to generate the tags and tarballs
 
-6. Push changes
+7. Push changes
 
         git push && git push --tags
 
-7. Create release changelog and shortlog
+8. Create release changelog and shortlog
 
         git shortlog <prior-release-tag>..<new-release-tag> > shortlog-<new-release-tag>.txt
 	
 	    git log <prior-release-tag>..<new-release-tag> > log-<new-release-tag>.txt
 
-8. Create release notes document
+    Note: Since 3.12 release tags contain "v" prefix, e.g. "v3.12"
+
+9. Create release notes document
 
     Call it `RELEASE-<newrelease>.txt** and fill it with release notes summarizing
     user-visible changes, important fixes, etc. 
 
-9. Update Releases.md page
+10. Update Releases.md page
 
     Use the output from the release script. After   commit the updated page and
     tarballs and push selinux.wiki 
 
-10. Create a new GitHub release
+11. Create a new GitHub release
 
     Upload the manually-created tarballs along with the shortlog, log and RELEASE
     files - these show up as Assets under the release, see the last one at
