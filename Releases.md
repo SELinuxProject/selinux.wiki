@@ -4,6 +4,44 @@ Releases from the SELinux userspace project are in the form of source
 tarballs. For binary packages please refer to your distribution. The
 sha256sum output for each tarball is provided below.
 
+## Release 3.12.1
+
+[Release Notes](https://github.com/SELinuxProject/selinux/releases/download/3.12.1/RELEASE-3.12.1.txt)
+
+[full log](https://github.com/SELinuxProject/selinux/releases/download/3.12.1/log-3.12.1.txt)
+
+[short log](https://github.com/SELinuxProject/selinux/releases/download/3.12.1/shortlog-3.12.1.txt)
+
+[checkpolicy-3.12.1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.12.1/checkpolicy-3.12.1.tar.gz) 5f5767f431e7f97b0c1b5d66151e132254ce8c62906c13bdc284b22b915ac55d
+
+[libselinux-3.12.1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.12.1/libselinux-3.12.1.tar.gz) a486a071e7bac9034a0c406d7b50940b2f7f51ebea95a875fbed8a18ac1c1adc
+
+[libsemanage-3.12.1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.12.1/libsemanage-3.12.1.tar.gz) fa4ea501fa56490c67717997dfe06ae5184a5f9841a85cf46b0dea1d19ad9a89
+
+[libsepol-3.12.1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.12.1/libsepol-3.12.1.tar.gz) cbbbf484ae5f1f8c7ece2b044bf0122e9502684eb4a061f52a8ca2b49e402e63
+
+[mcstrans-3.12.1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.12.1/mcstrans-3.12.1.tar.gz) b2b3192a2d6a59bdca60b0d7ff9fe2d81fc233db68291e1815a687ba90edc574
+
+[policycoreutils-3.12.1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.12.1/policycoreutils-3.12.1.tar.gz) 3016bc60295f227617ab02e631e163619e7a5b2af38e2f8538786bc711c59820
+
+[restorecond-3.12.1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.12.1/restorecond-3.12.1.tar.gz) fedd36d367fe26b87862960a40e439f0d3e8f12a3c1ea24a69033d636cc751c1
+
+[secilc-3.12.1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.12.1/secilc-3.12.1.tar.gz) a9d2ecb0e1c651a6af18c3c35659a8c030a7227e10a8cfe8d78ac996311823d1
+
+[selinux-dbus-3.12.1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.12.1/selinux-dbus-3.12.1.tar.gz) c259bd3fbf4a94ae103521c80c0f75b0111c00f305aea4227fd763d05f8f9e33
+
+[selinux-gui-3.12.1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.12.1/selinux-gui-3.12.1.tar.gz) 7db447d7a9e8e3fe06a5847a25871f6e8d4b25911fd4713d08dfaeba3d5a8519
+
+[selinux-python-3.12.1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.12.1/selinux-python-3.12.1.tar.gz) 6d4dfd4893f54c6144db0de1cd6cacfc97f70bd30e312b866ddd2125e37d6950
+
+[selinux-sandbox-3.12.1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.12.1/selinux-sandbox-3.12.1.tar.gz) 3c1aee276b1f61ee098fd2a7cd3ac01c929ea7cdb1a15fec21b16c79eed2c95c
+
+[semodule-utils-3.12.1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.12.1/semodule-utils-3.12.1.tar.gz) d704d21f3308347b7a831efa6cbf3e50fe573bc21bf36ffba9df6286a516a803
+
+### Source repository snapshot
+
+[selinux-3.12.1.tar.gz](https://github.com/SELinuxProject/selinux/releases/download/3.12.1/selinux-3.12.1.tar.gz) 656452e4e5894091b8f8c7b67609b954d4be8526037b3c7fbb56ea121950e707
+
 
 ## Release 3.12
 
